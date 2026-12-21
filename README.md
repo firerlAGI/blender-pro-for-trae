@@ -6,17 +6,11 @@ Blender Pro for TRAE 是一款独立开发的 **TRAE CN 桌面端 IDE 扩展**�
 
 ## 在 TRAE CN 中安装
 
-1. 下载上方的 `.vsix` 文件，保留原后缀。GitHub 自动生成的 Source code 压缩包仅供查看源码。
-2. 在 TRAE CN 的 IDE 窗口打开左侧 **扩展 → ··· → 从 VSIX 安装**，选择下载的文件。安装后，在「已安装」里确认出现 **Blender Pro for TRAE**。[TRAE 官方图解](https://docs.trae.cn/ide_manage-extensions)
-3. 打开一个可信的本地项目文件夹。在 **设置 → 插件市场** 安装官方 **Blender** 插件，按提示连接 Blender。建议用 Blender 4.5 LTS 的空场景试用，已有工程请先备份。
-4. 按 `Ctrl+Shift+P`（macOS 用 `⌘⇧P`），运行 **Blender Pro for TRAE: 为当前项目启用美术增强**。每个新项目启用一次，已有同名技能会保留。
-5. 新建对话，选择官方 **Blender** 插件，输入 `/` 选择 `blender-pro-for-trae`。可以先试这句。
+把下面这句话发给 TRAE 即可。
 
-> /blender-pro-for-trae 做一台复古收音机，先给我看正面和侧面的白模。等我确认比例后再加材质。
-
-安装和基础建模无需自行编译、另装 Blender Pro Live 或配置项目 MCP。需要分析已保存的 `.blend` 文件时，可按[项目 MCP 说明](extension/README.md)配置。
-
-旧版试用用户请先在项目技能管理中停用旧技能，再运行启用命令。扩展会新建 `.trae/skills/blender-pro-for-trae/`，保留已有目录。历史实验记录沿用当时的指令。
+```text
+帮我安装这个仓库的插件，并在当前项目中启用它：https://github.com/firerlAGI/blender-pro-for-trae
+```
 
 ## 同题对照 · iPhone 17
 
