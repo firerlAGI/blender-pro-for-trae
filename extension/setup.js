@@ -23,9 +23,13 @@ function enable(root) {
     if(e.code==='EEXIST') throw Error('已有同名项目技能，已保留原件。请在新目录建立对照。');
     throw e;
   }
-  // Historical case sheets stay in the manual viewer, outside the active project.
-  fs.cpSync(source, dest, {recursive:true, force:false, errorOnExist:true,
-    filter: file=>path.basename(file)!=='canton-tower.json'});
+  // Copy into the reserved directory without asking cpSync to create it again.
+  for (const name of fs.readdirSync(source)) {
+    fs.cpSync(path.join(source, name), path.join(dest, name), {
+      recursive:true, force:false, errorOnExist:true,
+      filter: file=>path.basename(file)!=='canton-tower.json'
+    });
+  }
   return dest;
 }
 
