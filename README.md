@@ -18,11 +18,15 @@ Blender Pro for TRAE 是一款独立开发的 **TRAE CN 桌面端 IDE 扩展**�
 
 旧版试用用户请先在项目技能管理中停用旧技能，再运行启用命令。扩展会新建 `.trae/skills/blender-pro-for-trae/`，保留已有目录。历史实验记录沿用当时的指令。
 
-## 同题对照
+## 同题对照 · iPhone 17
 
-![同题复古收音机，左为官方插件，右为官方插件加美术技能](benchmarks/radio-03/preview/pair-2.png)
+![青雾蓝色 iPhone 17 正面和背面斜视图，左侧仅用 TRAE 官方 Blender 插件，右侧加用 Blender Pro for TRAE 并追加精修](benchmarks/iphone17/preview/overview.png)
 
-同一道收音机题目，右侧样本的面板有明显内凹，扬声器格栅与后方网格之间留出了间隙。三轮实验中没有一轮双方同时按预算完成，单张对比图无法说明稳定提效。[查看三轮耗时、网格检查与失败记录](benchmarks/radio-03/README.md)
+两组都用 MiniMax-M4，参考同一张产品照和同一份尺寸图，从空场景制作青雾蓝色 iPhone 17。左侧只用 TRAE 官方 Blender 插件，右侧加用 **Blender Pro for TRAE** 并追加精修。两组渲染时使用相同的机位和灯光。
+
+两个模型的机身尺寸相同，后置镜头环外径却相差 **1.20 毫米**，左侧为 14.80 毫米，右侧为 16.00 毫米。[查看双摄特写](benchmarks/iphone17/preview/lenses.png)
+
+两组提示词和返工次数不同，这次对照只能说明两个样本的差异。
 
 ## 0.9.2 角色验收与悬空部件检查
 
