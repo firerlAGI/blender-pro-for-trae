@@ -1,0 +1,125 @@
+{
+  "file": "Nailong-repaired.blend",
+  "sha256": "356b94495d7623ead9abbf8885758cc16045daeadf4fdc02226bc0511d8291dc",
+  "report": {
+    "decision": "review",
+    "failed": [],
+    "missing": [],
+    "checks": {
+      "crown_bulge": {
+        "metric": "width",
+        "at": [
+          0.8485,
+          0.9242,
+          0.9838
+        ],
+        "status": "within",
+        "value": 0.06689708055014981,
+        "correction": 0.0,
+        "delta": 0.0
+      },
+      "neck_pinch_front": {
+        "metric": "width",
+        "at": [
+          0.4479,
+          0.5346,
+          0.6645
+        ],
+        "status": "within",
+        "value": -0.1372568295385052,
+        "correction": 0.0,
+        "delta": 0.0
+      },
+      "belly_front_bulge": {
+        "metric": "width",
+        "at": [
+          0.026,
+          0.1558,
+          0.3506
+        ],
+        "status": "within",
+        "value": 0.15681666942859512,
+        "correction": 0.0,
+        "delta": 0.0
+      },
+      "belly_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.0368,
+          0.2532,
+          0.4805
+        ],
+        "status": "within",
+        "value": 0.13650703619428875,
+        "correction": 0.0,
+        "delta": 0.0
+      },
+      "head_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.6104,
+          0.7457,
+          0.881
+        ],
+        "status": "within",
+        "value": 0.01324481737166,
+        "correction": 0.0,
+        "delta": 0.0
+      },
+      "neck_pinch_side": {
+        "metric": "rear",
+        "at": [
+          0.4479,
+          0.54,
+          0.697
+        ],
+        "status": "within",
+        "value": -0.07072910105187322,
+        "correction": 0.0,
+        "delta": 0.0
+      },
+      "head_span_ratio": {
+        "metric": "width",
+        "at": [
+          0.6645
+        ],
+        "status": "within",
+        "value": 0.5181851644143214,
+        "correction": 0.0,
+        "delta": 0.0
+      }
+    },
+    "plan_id": "a13e30fa7b78bfba46dd8069ffd61ec267f755908a30ccad7afb670bfe88fa40",
+    "mesh_id": "3ef0baf3b12e3e46dc74006f92c3b48d9d033be0c549b646091203ac06e3eb3c",
+    "geometry_id": "b0618ac252e5c730e48e3439fc7ed0e5505c0cd466c579a3018d583bc4e61a19",
+    "contacts": {
+      "islands": 34,
+      "root": "Head",
+      "tolerance": 4.805509448051452e-07,
+      "detached": [],
+      "disconnected": []
+    }
+  },
+  "review": {
+    "front": {
+      "match": true,
+      "observation": "下颌、颈部、圆腹现在能区分，绿眼与小圆嘴读得清，保留单手挥手。"
+    },
+    "side": {
+      "match": true,
+      "observation": "前腹从胸口平滑向前伸出，下缘收回至双脚之间，腹片没有翘起。"
+    },
+    "three_quarter": {
+      "match": true,
+      "observation": "手爪根部埋进掌面，圆腹向前过渡，抬手姿势与另一侧手背可分辨。"
+    }
+  },
+  "claw_palm_intersections": {
+    "Claw_Hand_L1": 34,
+    "Claw_Hand_L2": 50,
+    "Claw_Hand_L3": 32,
+    "Claw_Hand_R1": 32,
+    "Claw_Hand_R2": 50,
+    "Claw_Hand_R3": 32
+  }
+}

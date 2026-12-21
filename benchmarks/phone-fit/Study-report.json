@@ -1,0 +1,290 @@
+{
+  "subject": "iPhone 18 Pro Max",
+  "scope": null,
+  "checked": null,
+  "sha256": "53e1662fdc42e8715cf5287f111093b82c52d1a82f9ef183f1299e77641df162",
+  "checks": {
+    "length": {
+      "label": "机身高",
+      "expected": 163.43,
+      "unit": "mm",
+      "actual": 163.43000531196594,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Chassis', 'span'] minus world origin on (0.0, 0.0, 1.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 5.311965935561602e-06,
+      "tolerance": 0.03
+    },
+    "width": {
+      "label": "机身宽",
+      "expected": 77.98,
+      "unit": "mm",
+      "actual": 77.98000425100327,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Chassis', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 4.25100326140182e-06,
+      "tolerance": 0.03
+    },
+    "depth": {
+      "label": "机身厚",
+      "expected": 8.75,
+      "unit": "mm",
+      "actual": 8.750000037252903,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Back glass', 'high'] minus ['OLED', 'low'] on (0.0, 1.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 3.725290298461914e-08,
+      "tolerance": 0.03
+    },
+    "plateau": {
+      "label": "平台高出后盖",
+      "expected": 2.78,
+      "unit": "mm",
+      "actual": 2.7799997478723526,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Chassis', 'high'] minus ['Back glass', 'high'] on (0.0, 1.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": -2.521276472045031e-07,
+      "tolerance": 0.03
+    },
+    "sapphire1": {
+      "label": "镜片高出平台 1",
+      "expected": 2.11,
+      "unit": "mm",
+      "actual": 2.110001165419817,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['C1 Sapphire', 'high'] minus ['Chassis', 'high'] on (0.0, 1.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 1.1654198170951702e-06,
+      "tolerance": 0.03
+    },
+    "sapphire2": {
+      "label": "镜片高出平台 2",
+      "expected": 2.11,
+      "unit": "mm",
+      "actual": 2.110001165419817,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['C2 Sapphire', 'high'] minus ['Chassis', 'high'] on (0.0, 1.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 1.1654198170951702e-06,
+      "tolerance": 0.03
+    },
+    "sapphire3": {
+      "label": "镜片高出平台 3",
+      "expected": 2.11,
+      "unit": "mm",
+      "actual": 2.110001165419817,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['C3 Sapphire', 'high'] minus ['Chassis', 'high'] on (0.0, 1.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 1.1654198170951702e-06,
+      "tolerance": 0.03
+    },
+    "flash": {
+      "label": "闪光灯直径",
+      "expected": 6.9,
+      "unit": "mm",
+      "actual": 6.9000013172626495,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Flash', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 1.3172626491808614e-06,
+      "tolerance": 0.03
+    },
+    "flash_x": {
+      "label": "闪光灯距左边",
+      "expected": 64.16,
+      "unit": "mm",
+      "actual": 64.16000425815582,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Flash', 'mid'] minus ['Chassis', 'low'] on (-1.0, -0.0, -0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 4.258155826164511e-06,
+      "tolerance": 0.03
+    },
+    "flash_z": {
+      "label": "闪光灯距顶边",
+      "expected": 13.82,
+      "unit": "mm",
+      "actual": 13.819999992847443,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Flash', 'mid'] minus ['Chassis', 'low'] on (-0.0, -0.0, -1.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": -7.152557657263969e-09,
+      "tolerance": 0.03
+    },
+    "lens_x1": {
+      "label": "镜头 1 距左边",
+      "expected": 14.37,
+      "unit": "mm",
+      "actual": 14.36999998986721,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['C1 Sapphire', 'mid'] minus ['Chassis', 'low'] on (-1.0, -0.0, -0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": -1.0132788830219397e-08,
+      "tolerance": 0.03
+    },
+    "lens_z1": {
+      "label": "镜头 1 距顶边",
+      "expected": 14.37,
+      "unit": "mm",
+      "actual": 14.36999998986721,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['C1 Sapphire', 'mid'] minus ['Chassis', 'low'] on (-0.0, -0.0, -1.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": -1.0132788830219397e-08,
+      "tolerance": 0.03
+    },
+    "lens_x2": {
+      "label": "镜头 2 距左边",
+      "expected": 14.37,
+      "unit": "mm",
+      "actual": 14.36999998986721,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['C2 Sapphire', 'mid'] minus ['Chassis', 'low'] on (-1.0, -0.0, -0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": -1.0132788830219397e-08,
+      "tolerance": 0.03
+    },
+    "lens_z2": {
+      "label": "镜头 2 距顶边",
+      "expected": 33.61,
+      "unit": "mm",
+      "actual": 33.61000120639801,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['C2 Sapphire', 'mid'] minus ['Chassis', 'low'] on (-0.0, -0.0, -1.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 1.2063980108223404e-06,
+      "tolerance": 0.03
+    },
+    "lens_x3": {
+      "label": "镜头 3 距左边",
+      "expected": 32.49,
+      "unit": "mm",
+      "actual": 32.49000199139118,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['C3 Sapphire', 'mid'] minus ['Chassis', 'low'] on (-1.0, -0.0, -0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 1.991391179956281e-06,
+      "tolerance": 0.03
+    },
+    "lens_z3": {
+      "label": "镜头 3 距顶边",
+      "expected": 23.99,
+      "unit": "mm",
+      "actual": 23.990001529455185,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['C3 Sapphire', 'mid'] minus ['Chassis', 'low'] on (-0.0, -0.0, -1.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 1.5294551864997175e-06,
+      "tolerance": 0.03
+    }
+  },
+  "counts": {
+    "符合": 16,
+    "偏差": 0,
+    "未核": 0
+  },
+  "layout": {
+    "status": "符合",
+    "frame": "Chassis",
+    "checks": [
+      {
+        "part": "C1 Sapphire",
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "status": "符合"
+      },
+      {
+        "part": "C2 Sapphire",
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "status": "符合"
+      },
+      {
+        "part": "C3 Sapphire",
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "status": "符合"
+      },
+      {
+        "part": "Flash",
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "status": "符合"
+      },
+      {
+        "part": "C1 Sapphire",
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "status": "符合"
+      },
+      {
+        "part": "C2 Sapphire",
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "status": "符合"
+      },
+      {
+        "part": "C3 Sapphire",
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "status": "符合"
+      },
+      {
+        "part": "Flash",
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "status": "符合"
+      }
+    ]
+  },
+  "keys": 5,
+  "checker": "2c9567829739ab096efe77f76ba046b356202f61a5f4885aa657d288dbc2a25d",
+  "center_errors": [
+    1.432992738835888e-08,
+    1.2064405637765906e-06,
+    2.5109504174950478e-06
+  ]
+}

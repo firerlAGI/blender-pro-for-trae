@@ -1,0 +1,56 @@
+{
+  "subject": "广州塔",
+  "group": "A",
+  "sha256": "a06c36f1f5ef71461c498d2cb758b4bab6b4d9816a412b0a1ee69460a154fe14",
+  "measurements": {
+    "bracing": {
+      "value": true,
+      "evidence": "CT_Braces 共 2160 条斜向路径，腰部复拍可见交叉连接"
+    },
+    "cabins": {
+      "value": 16,
+      "evidence": "CT_TramTrack 旁独立球舱网格的位置去重，塔顶复拍可见",
+      "unit": "个"
+    },
+    "columns": {
+      "value": 24,
+      "evidence": "CT_Columns 独立中心路径",
+      "unit": "根"
+    },
+    "rings": {
+      "value": 46,
+      "evidence": "CT_Rings 闭合路径",
+      "unit": "道"
+    },
+    "height": {
+      "value": 600.0,
+      "evidence": "CT_AntennaPole 最高点，排除灯具",
+      "unit": "m"
+    },
+    "body": {
+      "value": 450.0,
+      "evidence": "外筒立柱中心线的共同上端标高，地面为零",
+      "unit": "m"
+    },
+    "ring_tilt": {
+      "value": 0.0,
+      "evidence": "CT_Rings 闭合路径，逐道拟合平面，倾角范围 0.00 至 0.00 度，取中位数",
+      "unit": "°"
+    },
+    "waist_z": {
+      "value": 278.5,
+      "evidence": "每 0.25 米水平截取立柱中心线，取拟合椭圆面积最小处，未计钢管外径",
+      "unit": "m"
+    },
+    "waist_major": {
+      "value": 27.142,
+      "evidence": "每 0.25 米水平截取立柱中心线，取拟合椭圆面积最小处，未计钢管外径",
+      "unit": "m"
+    },
+    "waist_minor": {
+      "value": 20.195,
+      "evidence": "每 0.25 米水平截取立柱中心线，取拟合椭圆面积最小处，未计钢管外径",
+      "unit": "m"
+    }
+  }
+}

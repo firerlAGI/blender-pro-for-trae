@@ -1,0 +1,56 @@
+{
+  "subject": "广州塔",
+  "group": "A",
+  "sha256": "a06c36f1f5ef71461c498d2cb758b4bab6b4d9816a412b0a1ee69460a154fe14",
+  "measurements": {
+    "bracing": {
+      "value": true,
+      "evidence": "CT_Braces 共 2160 条斜向路径，腰部复拍可见交叉连接"
+    },
+    "cabins": {
+      "value": 16,
+      "evidence": "CT_TramTrack 旁独立球舱网格的位置去重，塔顶复拍可见",
+      "unit": "个"
+    },
+    "columns": {
+      "value": 24,
+      "evidence": "CT_Columns 独立曲线路径，逐根确认跨越 400 米以上",
+      "unit": "根"
+    },
+    "rings": {
+      "value": 46,
+      "evidence": "CT_Rings 闭合曲线的世界坐标控制点，逐环计数",
+      "unit": "道"
+    },
+    "height": {
+      "value": 600.0,
+      "evidence": "CT_AntennaPole 最高点，地面为零，排除灯具",
+      "unit": "m"
+    },
+    "body": {
+      "value": 450.0,
+      "evidence": "CT_Rings 闭合曲线的世界坐标控制点，最上层环梁中心标高近似主体顶部",
+      "unit": "m"
+    },
+    "ring_tilt": {
+      "value": 0.0,
+      "evidence": "CT_Rings 闭合曲线的世界坐标控制点，逐环拟合平面，倾角范围 0.000 至 0.000 度，取中位数",
+      "unit": "°"
+    },
+    "waist_z": {
+      "value": 280.0,
+      "evidence": "CT_Rings 闭合曲线的世界坐标控制点，取面积最小的环梁中心线椭圆，离散估计",
+      "unit": "m"
+    },
+    "waist_major": {
+      "value": 27.149,
+      "evidence": "CT_Rings 闭合曲线的世界坐标控制点，取面积最小的环梁中心线椭圆，离散估计",
+      "unit": "m"
+    },
+    "waist_minor": {
+      "value": 20.195,
+      "evidence": "CT_Rings 闭合曲线的世界坐标控制点，取面积最小的环梁中心线椭圆，离散估计",
+      "unit": "m"
+    }
+  }
+}

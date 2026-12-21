@@ -1,0 +1,516 @@
+[
+  {
+    "group": "A",
+    "prompt": "/blender 做一个奶龙",
+    "model": "deepseek-v4.1-flash-1214",
+    "seconds": 241.01,
+    "start": "2026-12-20T08:14:10.794795+00:00",
+    "stop": "2026-12-20T08:18:11.805450+00:00",
+    "session_end": "Stop",
+    "calls": [
+      {
+        "elapsed": 6.47,
+        "tool": "Skill"
+      },
+      {
+        "elapsed": 10.21,
+        "tool": "mcp__mcp_plugin_blender_blender__get_addon_status"
+      },
+      {
+        "elapsed": 10.24,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 13.07,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 125.01,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 128.12,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 137.08,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 166.21,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 168.45,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 183.96,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 186.39,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 207.87,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 210.02,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 217.96,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 220.92,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 220.97,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 236.03,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      }
+    ],
+    "objects_start": 0,
+    "objects_end": 32,
+    "sha256": "18c34781dc177d95c03a4a7b2de993b113823fb6e614c894196e414b347d6ba5",
+    "source": [
+      "captured.blend"
+    ]
+  },
+  {
+    "group": "B",
+    "prompt": "/blender-art-studio 做一个奶龙",
+    "model": "deepseek-v4.1-flash-1214",
+    "seconds": 1326.75,
+    "start": "2026-12-20T08:14:10.794289+00:00",
+    "stop": "2026-12-20T08:36:17.547759+00:00",
+    "session_end": "Stop",
+    "calls": [
+      {
+        "elapsed": 6.42,
+        "tool": "Skill"
+      },
+      {
+        "elapsed": 8.77,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 9.53,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 17.62,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 17.64,
+        "tool": "mcp__mcp_plugin_blender_blender__get_addon_status"
+      },
+      {
+        "elapsed": 17.67,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 21.13,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 21.34,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 21.36,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 35.35,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 42.19,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 42.99,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 58.44,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 58.83,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 61.0,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 63.9,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 64.14,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 78.28,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 78.51,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 78.85,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 89.31,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 91.93,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 92.32,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 100.8,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 106.76,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 109.57,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 109.9,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 138.13,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 149.85,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 203.93,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 363.31,
+        "tool": "Write"
+      },
+      {
+        "elapsed": 371.55,
+        "tool": "Write"
+      },
+      {
+        "elapsed": 374.35,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 377.93,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 434.29,
+        "tool": "Write"
+      },
+      {
+        "elapsed": 467.55,
+        "tool": "Write"
+      },
+      {
+        "elapsed": 471.14,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 476.06,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 479.13,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 483.41,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 497.99,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 522.1,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 523.32,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 523.73,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 524.44,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 524.94,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 525.37,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 527.02,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 530.76,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 535.77,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 540.2,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 560.94,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 573.91,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 589.8,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 590.38,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 590.84,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 594.99,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 600.05,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 624.2,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 624.91,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 660.56,
+        "tool": "Write"
+      },
+      {
+        "elapsed": 665.48,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 682.16,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 711.09,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 735.41,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 736.4,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 736.8,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 738.89,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 747.75,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 771.48,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 843.8,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 865.92,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 866.46,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 934.02,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 964.2,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 974.82,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 993.08,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 993.48,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 994.39,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 999.24,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 1004.54,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 1012.53,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1040.91,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1094.4,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1110.21,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1123.49,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1135.2,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1143.29,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1154.27,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1165.55,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1173.09,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1180.75,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1198.1,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 1202.42,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 1208.96,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 1216.48,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 1221.35,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 1233.47,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 1273.59,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1278.82,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 1299.32,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 1299.33,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 1309.32,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      }
+    ],
+    "objects_start": 0,
+    "objects_end": 42,
+    "sha256": "4e3f06c5d302351451c1a63e675ce7f8d208d7075c9130d36672686914db4117",
+    "source": [
+      "captured.blend"
+    ]
+  }
+]

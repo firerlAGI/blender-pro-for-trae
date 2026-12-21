@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一只杯子 · TRAE 建模对照</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:28px 3.4vw;max-width:1260px;background:#f8f8f5;color:#203531;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+header,nav,.tag,.bar,.tools{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{font-weight:600;letter-spacing:.14em;font-size:12px;color:#41645b;border-bottom:1px solid #cdd5d0;padding-bottom:12px}
+h1{font-size:clamp(25px,3.4vw,42px);letter-spacing:-.03em;line-height:1.2;margin:24px 0 6px}
+p,footer{color:#50635e;margin:4px 0 16px}nav{justify-content:flex-start;gap:6px}
+button{cursor:pointer;padding:6px 13px;font:inherit;font-size:14px;border:1px solid #bdcbc6;background:#fff9;border-radius:8px;color:#1d3d35}
+button:hover{border-color:#306350}button[aria-pressed=true],#blind{background:#164d43;color:white;border-color:#164d43}
+#pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+article{overflow:hidden;border-radius:14px;background:#e1eae5;min-width:0}
+.tag{padding:12px 16px;font-size:17px;gap:0}.tag span{font:13px ui-monospace,monospace;color:#37554e}
+.frame{aspect-ratio:1000/864;overflow:hidden;position:relative;touch-action:none;cursor:grab;background:#e3e7ea}
+img{display:block;width:100%;height:100%;object-fit:contain;transform-origin:center;user-select:none}
+#pair[data-view=section] .frame{background:#fafcfd}
+.bar{margin:12px 0 6px}.tools{justify-content:flex-start}input{accent-color:#164d43;width:120px;vertical-align:middle}
+#caption{margin:8px 0 18px;min-height:1.6em;font-size:14px}h2{margin:16px 0 6px;font-size:21px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+td,th{border-bottom:1px solid #d2dcd7;text-align:right;padding:9px 7px}td:first-child,th:first-child{text-align:left}
+th{background:#e5ebe7}summary{cursor:pointer;margin:16px 0 6px;font-weight:600}details,footer{font-size:13px}footer{border-top:1px solid #d2dcd7;margin-top:18px;padding-top:14px}
+@media(max-width:680px){body{padding:14px 2.5vw}.tag{display:block;padding:8px;font-size:14px}.tag span{display:block;font-size:10px}#pair{gap:4px}button{padding:5px 8px;font-size:13px}input{width:76px}td,th{padding:7px 3px;font-size:12px}nav,.bar,.tools{gap:4px}}
+</style>
+<header><span>TRAE CN　/　BLENDER</span><span>2026.12.18</span></header>
+<h1>做一个杯子</h1>
+<p>两边只收到这一句话。复拍使用同一机位、光照和比例尺，保留实际大小差异。</p>
+<nav></nav>
+<div id="pair"></div>
+<div class="bar"><div class="tools"><label>缩放 <input type="range" min="1" max="5" step=".05" value="1"></label><button id="reset">复位</button></div><div class="tools"><button id="swap">交换左右</button><button id="blind">随机盲看</button></div></div>
+<p id="caption"></p>
+<section id="facts">
+<h2>成品实测</h2>
+<table><thead></thead><tbody></tbody></table>
+<details><summary>怎样测量</summary>
+<p>从保存的 Blender 文件读取求值后的世界坐标。杯身高度、最大外径和把手外缘宽度均按毫米计。壁厚和把手净空在各自杯身半高处沿水平方向测量。底厚量杯底中心，圈足高度单独计算。</p>
+<p>沿旋转轴附近取竖直截面，按内径分 600 层积分到离杯沿 5 毫米处，得到容量估算。支撑直径采用最低一圈接触面的外缘。三角面相交检测独立核对把手和外壁、内壁的关系。两组均保留两个独立网格部分，未做融合处理。未进行物理承重或防漏测试。</p>
+</details></section>
+<footer>拖动任一画面可同步平移，双击恢复初始视图。灰模统一换用无色材质。拍摄只在副本内进行，原始场景均保留。每版各生成一次。</footer>
+<script>
+const data=__DATA__, $=s=>document.querySelector(s);
+const pair=$('#pair'),range=$('input');
+let view='angle',hidden=false,reverse=false,x=0,y=0,drag=null;
+for(let i=0;i<2;i++)pair.insertAdjacentHTML('beforeend','<article><div class="tag"><b></b><span></span></div><div class="frame"><img draggable="false"></div></article>');
+const pics=[...document.images];
+function transform(){for(const img of pics)img.style.transform='translate('+x+'px,'+y+'px) scale('+range.value+')'}
+function reset(){x=y=0;range.value=1;transform()}
+function display(){
+ const ids=reverse?[1,0]:[0,1];pair.dataset.view=view;
+ for(const b of $('nav').children)b.setAttribute('aria-pressed',String(view===b.value));
+ pics.forEach((im,i)=>{
+  const m=data.samples[ids[i]],t=im.closest('article').querySelector('.tag');
+  t.firstChild.textContent=hidden?'样本 '+(i+1):m.label;t.lastChild.textContent=hidden?'':m.cmd;
+  im.src=m.views[view];im.alt=t.firstChild.textContent+' · '+data.views[view];
+ });
+ $('#caption').textContent=view==='section'?'青色为杯身，橙色为把手。每格 10 毫米，轮廓直接来自三角网格。':'';
+ $('#facts').hidden=hidden;
+ $('thead').innerHTML='<tr><th>项目</th>'+ids.map(i=>'<th>'+data.samples[i].label+'</th>').join('')+'</tr>';
+ $('tbody').innerHTML=data.table.map(r=>'<tr><td>'+r[0]+'</td>'+ids.map(i=>'<td>'+r[i+1]+'</td>').join('')+'</tr>').join('');
+ $('#blind').textContent=hidden?'揭示版本':'随机盲看';reset()
+}
+for(const [id,s] of Object.entries(data.views)){
+ const b=document.createElement('button');b.textContent=s;b.value=id;b.onclick=()=>{view=id;display()};$('nav').append(b)
+}
+for(const im of pics){
+ const f=im.parentElement;f.onpointerdown=e=>{f.setPointerCapture(e.pointerId);drag=[e.clientX-x,e.clientY-y]};
+ f.onpointermove=e=>{if(drag){x=e.clientX-drag[0];y=e.clientY-drag[1];transform()}};
+ f.onlostpointercapture=()=>drag=null;f.ondblclick=reset
+}
+range.oninput=transform;$('#reset').onclick=reset;
+$('#swap').onclick=()=>{reverse=!reverse;display()};
+$('#blind').onclick=()=>{hidden=!hidden;if(hidden)reverse=Math.random()<.5;display()};display()
+</script></html>

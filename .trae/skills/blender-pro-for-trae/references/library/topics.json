@@ -1,0 +1,992 @@
+[
+ {
+  "group": "设计与评审",
+  "title": "风格、时代与视觉简报",
+  "id": "I/blender-art-direction-intake",
+  "path": "I/blender-art-direction-intake/guide.md"
+ },
+ {
+  "group": "设计与评审",
+  "title": "美术总监与专业分工",
+  "id": "A/blender-director",
+  "path": "A/blender-director/guide.md"
+ },
+ {
+  "group": "设计与评审",
+  "title": "独立评审、缺陷排序与回退",
+  "id": "I/blender-iterative-refinement",
+  "path": "I/blender-iterative-refinement/guide.md"
+ },
+ {
+  "group": "设计与评审",
+  "title": "造型证据、连接和验收",
+  "id": "I/blender-asset-validation",
+  "path": "I/blender-asset-validation/guide.md"
+ },
+ {
+  "group": "设计与评审",
+  "title": "截图角度与质量评审",
+  "id": "A/qa-review",
+  "path": "A/qa-review/guide.md"
+ },
+ {
+  "group": "设计与评审",
+  "title": "失败归因与方法复盘",
+  "id": "R/quality-refinement-autoloop",
+  "path": "R/quality-refinement-autoloop/guide.md"
+ },
+ {
+  "group": "设计与评审",
+  "title": "对照实验与测试题",
+  "id": "I/blender-agent-benchmark",
+  "path": "I/blender-agent-benchmark/guide.md"
+ },
+ {
+  "group": "设计与评审",
+  "title": "跨流程交接和遗漏检查",
+  "id": "R/blender-skill-harmonizer",
+  "path": "R/blender-skill-harmonizer/guide.md"
+ },
+ {
+  "group": "产品与造型",
+  "title": "收音机、家电、家具与日用道具",
+  "id": "A/prop-artist",
+  "path": "A/prop-artist/guide.md"
+ },
+ {
+  "group": "产品与造型",
+  "title": "车辆、轮组与车身比例",
+  "id": "A/vehicle-artist",
+  "path": "A/vehicle-artist/guide.md"
+ },
+ {
+  "group": "产品与造型",
+  "title": "硬表面分件、布尔与倒角",
+  "id": "A/hard-surface",
+  "path": "A/hard-surface/guide.md"
+ },
+ {
+  "group": "产品与造型",
+  "title": "硬表面修饰符与法线",
+  "id": "E/blender-hardsurface-modeling",
+  "path": "E/blender-hardsurface-modeling/guide.md"
+ },
+ {
+  "group": "产品与造型",
+  "title": "白模、功能结构与曲面细化",
+  "id": "I/blender-modeling-workflow",
+  "path": "I/blender-modeling-workflow/guide.md"
+ },
+ {
+  "group": "产品与造型",
+  "title": "主次体块与修改器顺序",
+  "id": "A/blender-modeler",
+  "path": "A/blender-modeler/guide.md"
+ },
+ {
+  "group": "产品与造型",
+  "title": "多部件建模与坐标关系",
+  "id": "R/blender-modeling",
+  "path": "R/blender-modeling/guide.md"
+ },
+ {
+  "group": "产品与造型",
+  "title": "标牌、文字与表面贴合",
+  "id": "I/blender-signage-workflow",
+  "path": "I/blender-signage-workflow/guide.md"
+ },
+ {
+  "group": "产品与造型",
+  "title": "雕刻体积与笔触",
+  "id": "A/sculpting",
+  "path": "A/sculpting/guide.md"
+ },
+ {
+  "group": "产品与造型",
+  "title": "高模雕刻与烘焙源",
+  "id": "E/blender-sculpting",
+  "path": "E/blender-sculpting/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "写实尺度与表面",
+  "id": "A/realistic-style",
+  "path": "A/realistic-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "风格化夸张、形状语言与配色",
+  "id": "A/stylized-style",
+  "path": "A/stylized-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "卡通轮廓与比例",
+  "id": "A/cartoon-style",
+  "path": "A/cartoon-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "Q版头身与四肢",
+  "id": "A/chibi-style",
+  "path": "A/chibi-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "动漫色块和赛璐璐",
+  "id": "A/anime-style",
+  "path": "A/anime-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "非真实感渲染、描线和分色",
+  "id": "E/blender-stylized-npr",
+  "path": "E/blender-stylized-npr/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "美式漫画与油墨",
+  "id": "A/comic-book-style",
+  "path": "A/comic-book-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "黑白漫画与网点",
+  "id": "A/manga-style",
+  "path": "A/manga-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "手绘贴图与明暗",
+  "id": "A/hand-painted-style",
+  "path": "A/hand-painted-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "绘画笔触与色面",
+  "id": "A/painterly-style",
+  "path": "A/painterly-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "矢量平面和图形",
+  "id": "A/vector-style",
+  "path": "A/vector-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "极简留白与形体取舍",
+  "id": "A/minimalist-style",
+  "path": "A/minimalist-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "定格、黏土与手工质感",
+  "id": "A/stop-motion-craft-style",
+  "path": "A/stop-motion-craft-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "透明水感与早期数码美学",
+  "id": "A/frutiger-aero-style",
+  "path": "A/frutiger-aero-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "低多边形面与边",
+  "id": "A/lowpoly-style",
+  "path": "A/lowpoly-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "等距构图",
+  "id": "A/isometric-style",
+  "path": "A/isometric-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "体素与网格节奏",
+  "id": "A/voxel-style",
+  "path": "A/voxel-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "像素密度和调色",
+  "id": "A/pixel-art-style",
+  "path": "A/pixel-art-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "复古八位机限制",
+  "id": "A/retro-8bit-style",
+  "path": "A/retro-8bit-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "复古十六位机表现",
+  "id": "A/retro-16bit-style",
+  "path": "A/retro-16bit-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "像素角色与立体场景",
+  "id": "A/hd-2d-style",
+  "path": "A/hd-2d-style/guide.md"
+ },
+ {
+  "group": "风格与色彩",
+  "title": "不同主机年代的视觉特征",
+  "id": "A/visual-console-eras",
+  "path": "A/visual-console-eras/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "温暖治愈",
+  "id": "A/cozy-wholesome-mood",
+  "path": "A/cozy-wholesome-mood/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "粗野主义与混凝土体块",
+  "id": "A/brutalist-mood",
+  "path": "A/brutalist-mood/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "阴暗粗粝",
+  "id": "A/dark-gritty-mood",
+  "path": "A/dark-gritty-mood/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "超现实梦境",
+  "id": "A/dream-surreal-mood",
+  "path": "A/dream-surreal-mood/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "黑色电影与光影分割",
+  "id": "A/noir-style",
+  "path": "A/noir-style/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "霓虹复古未来主义",
+  "id": "A/neon-retrofuturism",
+  "path": "A/neon-retrofuturism/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "奇幻世界",
+  "id": "A/fantasy-worlds",
+  "path": "A/fantasy-worlds/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "历史时期与工艺",
+  "id": "A/historical-worlds",
+  "path": "A/historical-worlds/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "科幻与朋克",
+  "id": "A/sci-fi-punk-worlds",
+  "path": "A/sci-fi-punk-worlds/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "末日与废墟",
+  "id": "A/apocalypse-worlds",
+  "path": "A/apocalypse-worlds/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "生物群系和生态",
+  "id": "A/biome-worlds",
+  "path": "A/biome-worlds/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "阈限空间",
+  "id": "A/liminal-space-style",
+  "path": "A/liminal-space-style/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "梦核与怪核",
+  "id": "A/dream-weirdcore-style",
+  "path": "A/dream-weirdcore-style/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "恐怖气氛与构图",
+  "id": "A/horror-style",
+  "path": "A/horror-style/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "独立恐怖风格",
+  "id": "A/indie-horror-aesthetics",
+  "path": "A/indie-horror-aesthetics/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "民俗恐怖",
+  "id": "A/folk-horror-style",
+  "path": "A/folk-horror-style/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "身体异化",
+  "id": "A/body-horror-style",
+  "path": "A/body-horror-style/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "宇宙恐怖与尺度",
+  "id": "A/cosmic-eldritch-horror",
+  "path": "A/cosmic-eldritch-horror/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "玩偶与吉祥物氛围",
+  "id": "A/mascot-puppet-horror",
+  "path": "A/mascot-puppet-horror/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "模拟录像与拾得影像",
+  "id": "A/analog-found-footage-horror",
+  "path": "A/analog-found-footage-horror/guide.md"
+ },
+ {
+  "group": "气氛与世界观",
+  "title": "早期三维低精度画面",
+  "id": "A/psx-horror-style",
+  "path": "A/psx-horror-style/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "参考图到三维结构",
+  "id": "R/reference-to-3d",
+  "path": "R/reference-to-3d/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "分析清单、遮罩与叠图",
+  "id": "R/reference-analysis-validator",
+  "path": "R/reference-analysis-validator/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "正交配准与画幅",
+  "id": "R/orthographic-registration",
+  "path": "R/orthographic-registration/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "多视图比例矛盾",
+  "id": "R/multiview-constraint-solver",
+  "path": "R/multiview-constraint-solver/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "多视角轮廓拟合与复测",
+  "id": "R/multiview-fit-loop",
+  "path": "R/multiview-fit-loop/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "定位点偏差和局部修正",
+  "id": "R/landmark-fit-repair",
+  "path": "R/landmark-fit-repair/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "修正顺序与优先级",
+  "id": "R/fit-repair-optimizer",
+  "path": "R/fit-repair-optimizer/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "材质、外观与光照校准",
+  "id": "R/reference-look-calibration",
+  "path": "R/reference-look-calibration/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "部件分割和遮罩",
+  "id": "R/source-part-segmentation",
+  "path": "R/source-part-segmentation/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "轮廓转网格",
+  "id": "R/contour-to-mesh",
+  "path": "R/contour-to-mesh/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "贴图轮廓与几何拟合",
+  "id": "R/texture-driven-mesh-fitting",
+  "path": "R/texture-driven-mesh-fitting/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "吉祥物与标志立体化",
+  "id": "R/mascot-logo-reconstruction",
+  "path": "R/mascot-logo-reconstruction/guide.md"
+ },
+ {
+  "group": "参考还原",
+  "title": "线框与结构图还原",
+  "id": "R/wireframe-to-3d",
+  "path": "R/wireframe-to-3d/guide.md"
+ },
+ {
+  "group": "角色与生物",
+  "title": "角色搭建、手部、肩部与相似度",
+  "id": "I/blender-character-workflow",
+  "path": "I/blender-character-workflow/guide.md"
+ },
+ {
+  "group": "角色与生物",
+  "title": "人体比例与角色结构",
+  "id": "A/character-artist",
+  "path": "A/character-artist/guide.md"
+ },
+ {
+  "group": "角色与生物",
+  "title": "角色原型与剪影",
+  "id": "A/character-archetypes",
+  "path": "A/character-archetypes/guide.md"
+ },
+ {
+  "group": "角色与生物",
+  "title": "生物骨架与姿态",
+  "id": "A/creature-artist",
+  "path": "A/creature-artist/guide.md"
+ },
+ {
+  "group": "角色与生物",
+  "title": "绑定、支点与控制器",
+  "id": "A/rigging",
+  "path": "A/rigging/guide.md"
+ },
+ {
+  "group": "角色与生物",
+  "title": "骨骼、蒙皮与变形压力测试",
+  "id": "E/blender-character-rigging",
+  "path": "E/blender-character-rigging/guide.md"
+ },
+ {
+  "group": "角色与生物",
+  "title": "表情形态键",
+  "id": "E/blender-facial-shapekeys",
+  "path": "E/blender-facial-shapekeys/guide.md"
+ },
+ {
+  "group": "角色与生物",
+  "title": "发束走向与层次",
+  "id": "A/hair-groom",
+  "path": "A/hair-groom/guide.md"
+ },
+ {
+  "group": "角色与生物",
+  "title": "毛发曲线和梳理",
+  "id": "E/blender-hair-grooming",
+  "path": "E/blender-hair-grooming/guide.md"
+ },
+ {
+  "group": "角色与生物",
+  "title": "服装、厚度与附着",
+  "id": "E/blender-clothing",
+  "path": "E/blender-clothing/guide.md"
+ },
+ {
+  "group": "角色与生物",
+  "title": "布料重力、褶皱与碰撞",
+  "id": "A/cloth-sim",
+  "path": "A/cloth-sim/guide.md"
+ },
+ {
+  "group": "场景与程序化",
+  "title": "建筑可视化与空间尺度",
+  "id": "A/archviz",
+  "path": "A/archviz/guide.md"
+ },
+ {
+  "group": "场景与程序化",
+  "title": "环境分区与视线",
+  "id": "A/environment-artist",
+  "path": "A/environment-artist/guide.md"
+ },
+ {
+  "group": "场景与程序化",
+  "title": "场景组装与层级",
+  "id": "A/scene-assembly",
+  "path": "A/scene-assembly/guide.md"
+ },
+ {
+  "group": "场景与程序化",
+  "title": "陈设、叙事与留白",
+  "id": "A/set-dressing",
+  "path": "A/set-dressing/guide.md"
+ },
+ {
+  "group": "场景与程序化",
+  "title": "植被轮廓和分布",
+  "id": "A/vegetation-artist",
+  "path": "A/vegetation-artist/guide.md"
+ },
+ {
+  "group": "场景与程序化",
+  "title": "地形、散布和模块套件",
+  "id": "E/blender-environment-kits",
+  "path": "E/blender-environment-kits/guide.md"
+ },
+ {
+  "group": "场景与程序化",
+  "title": "参数化建模、种子与复现",
+  "id": "I/blender-procedural-workflow",
+  "path": "I/blender-procedural-workflow/guide.md"
+ },
+ {
+  "group": "场景与程序化",
+  "title": "生成规则与部件变化",
+  "id": "A/procedural-modeling",
+  "path": "A/procedural-modeling/guide.md"
+ },
+ {
+  "group": "场景与程序化",
+  "title": "几何节点与实例",
+  "id": "A/geometry-nodes",
+  "path": "A/geometry-nodes/guide.md"
+ },
+ {
+  "group": "场景与程序化",
+  "title": "节点组配方与参数",
+  "id": "E/blender-geometry-nodes",
+  "path": "E/blender-geometry-nodes/guide.md"
+ },
+ {
+  "group": "场景与程序化",
+  "title": "高斯泼溅点数据",
+  "id": "E/blender-gaussian-splats",
+  "path": "E/blender-gaussian-splats/guide.md"
+ },
+ {
+  "group": "材质与贴图",
+  "title": "材料分层和着色",
+  "id": "A/materials",
+  "path": "A/materials/guide.md"
+ },
+ {
+  "group": "材质与贴图",
+  "title": "材质节点与检查",
+  "id": "R/blender-materials",
+  "path": "R/blender-materials/guide.md"
+ },
+ {
+  "group": "材质与贴图",
+  "title": "物理材质、粗糙度与磨损",
+  "id": "E/blender-pbr-materials",
+  "path": "E/blender-pbr-materials/guide.md"
+ },
+ {
+  "group": "材质与贴图",
+  "title": "纹理方向、比例和通道",
+  "id": "A/texture-workflow",
+  "path": "A/texture-workflow/guide.md"
+ },
+ {
+  "group": "材质与贴图",
+  "title": "UV缝线与展开",
+  "id": "A/uv-workflow",
+  "path": "A/uv-workflow/guide.md"
+ },
+ {
+  "group": "材质与贴图",
+  "title": "UV和贴图对位",
+  "id": "R/blender-uv-texturing",
+  "path": "R/blender-uv-texturing/guide.md"
+ },
+ {
+  "group": "材质与贴图",
+  "title": "图集区域与映射",
+  "id": "R/atlas-uv-fitting",
+  "path": "R/atlas-uv-fitting/guide.md"
+ },
+ {
+  "group": "材质与贴图",
+  "title": "封闭表面贴图覆盖",
+  "id": "R/closed-surface-uv-coverage",
+  "path": "R/closed-surface-uv-coverage/guide.md"
+ },
+ {
+  "group": "材质与贴图",
+  "title": "法线与纹理烘焙",
+  "id": "E/blender-texture-baking",
+  "path": "E/blender-texture-baking/guide.md"
+ },
+ {
+  "group": "材质与贴图",
+  "title": "重拓扑与纹素密度",
+  "id": "E/blender-retopology-uv",
+  "path": "E/blender-retopology-uv/guide.md"
+ },
+ {
+  "group": "材质与贴图",
+  "title": "变形布线与拓扑",
+  "id": "A/retopology",
+  "path": "A/retopology/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "光比、主光与轮廓",
+  "id": "A/lighting",
+  "path": "A/lighting/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "灯光定位与调试",
+  "id": "R/blender-lighting",
+  "path": "R/blender-lighting/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "棚拍、反光板和转台",
+  "id": "E/blender-lighting-lookdev",
+  "path": "E/blender-lighting-lookdev/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "材质观感试验",
+  "id": "A/lookdev",
+  "path": "A/lookdev/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "雾、天气与表面湿润",
+  "id": "E/blender-weather-fx",
+  "path": "E/blender-weather-fx/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "景别、焦段与镜头叙事",
+  "id": "A/camera-cinematography",
+  "path": "A/camera-cinematography/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "相机安全框与主体覆盖",
+  "id": "E/blender-camera-framing",
+  "path": "E/blender-camera-framing/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "镜头朝向与构图",
+  "id": "R/blender-cameras",
+  "path": "R/blender-cameras/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "室内空间、气氛与渲染证据",
+  "id": "I/blender-rendering-workflow",
+  "path": "I/blender-rendering-workflow/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "输出质量与渲染预算",
+  "id": "A/rendering",
+  "path": "A/rendering/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "批量渲染与降噪",
+  "id": "E/blender-rendering",
+  "path": "E/blender-rendering/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "渲染设置与交付核对",
+  "id": "R/blender-rendering",
+  "path": "R/blender-rendering/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "合成层次和色调",
+  "id": "A/compositing",
+  "path": "A/compositing/guide.md"
+ },
+ {
+  "group": "灯光与成片",
+  "title": "合成节点与通道",
+  "id": "E/blender-compositing",
+  "path": "E/blender-compositing/guide.md"
+ },
+ {
+  "group": "动画与模拟",
+  "title": "机械联动、人体接触与动作评审",
+  "id": "I/blender-animation-workflow",
+  "path": "I/blender-animation-workflow/guide.md"
+ },
+ {
+  "group": "动画与模拟",
+  "title": "关键姿势与动作节奏",
+  "id": "A/animation",
+  "path": "A/animation/guide.md"
+ },
+ {
+  "group": "动画与模拟",
+  "title": "动画轨道与关键帧",
+  "id": "R/blender-animation",
+  "path": "R/blender-animation/guide.md"
+ },
+ {
+  "group": "动画与模拟",
+  "title": "动作烘焙、循环与重定向",
+  "id": "E/blender-animation",
+  "path": "E/blender-animation/guide.md"
+ },
+ {
+  "group": "动画与模拟",
+  "title": "逐帧证据与接触表",
+  "id": "R/animation-quality-gate",
+  "path": "R/animation-quality-gate/guide.md"
+ },
+ {
+  "group": "动画与模拟",
+  "title": "轨道界面动效",
+  "id": "R/orbital-hud-motion",
+  "path": "R/orbital-hud-motion/guide.md"
+ },
+ {
+  "group": "动画与模拟",
+  "title": "贴图状态过渡",
+  "id": "R/texture-state-animation",
+  "path": "R/texture-state-animation/guide.md"
+ },
+ {
+  "group": "动画与模拟",
+  "title": "物理条件与模拟复验",
+  "id": "I/blender-simulation-workflow",
+  "path": "I/blender-simulation-workflow/guide.md"
+ },
+ {
+  "group": "动画与模拟",
+  "title": "模拟初始设置与缓存",
+  "id": "E/blender-simulation",
+  "path": "E/blender-simulation/guide.md"
+ },
+ {
+  "group": "动画与模拟",
+  "title": "刚体动力学",
+  "id": "A/physics-sim",
+  "path": "A/physics-sim/guide.md"
+ },
+ {
+  "group": "动画与模拟",
+  "title": "视觉特效",
+  "id": "A/vfx-fx",
+  "path": "A/vfx-fx/guide.md"
+ },
+ {
+  "group": "动画与模拟",
+  "title": "视频剪辑与相机跟踪",
+  "id": "E/blender-video-editing",
+  "path": "E/blender-video-editing/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "动作与战斗",
+  "id": "A/genre-action-combat",
+  "path": "A/genre-action-combat/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "卡牌、聚会与放置",
+  "id": "A/genre-card-party-idle",
+  "path": "A/genre-card-party-idle/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "探索、随机与关卡辨识",
+  "id": "A/genre-metroidvania-roguelike",
+  "path": "A/genre-metroidvania-roguelike/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "叙事与视觉小说",
+  "id": "A/genre-narrative-vn",
+  "path": "A/genre-narrative-vn/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "开放世界与沙盒",
+  "id": "A/genre-open-world-sandbox",
+  "path": "A/genre-open-world-sandbox/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "解谜与跳台",
+  "id": "A/genre-puzzle-platformer",
+  "path": "A/genre-puzzle-platformer/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "竞速与体育",
+  "id": "A/genre-racing-sports",
+  "path": "A/genre-racing-sports/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "角色扮演",
+  "id": "A/genre-rpg",
+  "path": "A/genre-rpg/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "射击",
+  "id": "A/genre-shooter",
+  "path": "A/genre-shooter/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "高难度战斗空间",
+  "id": "A/genre-soulslike",
+  "path": "A/genre-soulslike/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "潜行",
+  "id": "A/genre-stealth",
+  "path": "A/genre-stealth/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "策略与经营",
+  "id": "A/genre-strategy-sim",
+  "path": "A/genre-strategy-sim/guide.md"
+ },
+ {
+  "group": "游戏类型",
+  "title": "生存",
+  "id": "A/genre-survival",
+  "path": "A/genre-survival/guide.md"
+ },
+ {
+  "group": "优化与交付",
+  "title": "网格退化、法线与共面检测",
+  "id": "E/blender-asset-qa",
+  "path": "E/blender-asset-qa/guide.md"
+ },
+ {
+  "group": "优化与交付",
+  "title": "资产性能与面数",
+  "id": "A/asset-optimization",
+  "path": "A/asset-optimization/guide.md"
+ },
+ {
+  "group": "优化与交付",
+  "title": "游戏优化与统计",
+  "id": "E/blender-game-optimization",
+  "path": "E/blender-game-optimization/guide.md"
+ },
+ {
+  "group": "优化与交付",
+  "title": "多层细节模型",
+  "id": "A/lod-pipeline",
+  "path": "A/lod-pipeline/guide.md"
+ },
+ {
+  "group": "优化与交付",
+  "title": "碰撞代理与简化",
+  "id": "A/collision-proxy",
+  "path": "A/collision-proxy/guide.md"
+ },
+ {
+  "group": "优化与交付",
+  "title": "导出前检查",
+  "id": "A/export-pipeline",
+  "path": "A/export-pipeline/guide.md"
+ },
+ {
+  "group": "优化与交付",
+  "title": "跨引擎交付与重新导入",
+  "id": "E/blender-export-pipelines",
+  "path": "E/blender-export-pipelines/guide.md"
+ },
+ {
+  "group": "优化与交付",
+  "title": "导出与碰撞预检",
+  "id": "R/blender-export",
+  "path": "R/blender-export/guide.md"
+ },
+ {
+  "group": "优化与交付",
+  "title": "Godot交付",
+  "id": "A/godot-export",
+  "path": "A/godot-export/guide.md"
+ },
+ {
+  "group": "优化与交付",
+  "title": "Unity交付",
+  "id": "A/unity-export",
+  "path": "A/unity-export/guide.md"
+ },
+ {
+  "group": "优化与交付",
+  "title": "Unreal交付",
+  "id": "A/unreal-export",
+  "path": "A/unreal-export/guide.md"
+ },
+ {
+  "group": "工作流参考",
+  "title": "文字需求、常见尺寸与装配顺序",
+  "id": "R/text-to-blender",
+  "path": "R/text-to-blender/guide.md"
+ },
+ {
+  "group": "工作流参考",
+  "title": "多阶段生产",
+  "id": "R/blender-pro-workflow",
+  "path": "R/blender-pro-workflow/guide.md"
+ },
+ {
+  "group": "工作流参考",
+  "title": "上游连接背景",
+  "id": "I/blender-mcp-integration",
+  "path": "I/blender-mcp-integration/guide.md"
+ },
+ {
+  "group": "工作流参考",
+  "title": "版本差异和脚本约定",
+  "id": "E/blender-core",
+  "path": "E/blender-core/guide.md"
+ },
+ {
+  "group": "工作流参考",
+  "title": "场景单位、组织与审计",
+  "id": "E/blender-scene-setup",
+  "path": "E/blender-scene-setup/guide.md"
+ },
+ {
+  "group": "工作流参考",
+  "title": "批处理设计",
+  "id": "E/blender-pipeline-automation",
+  "path": "E/blender-pipeline-automation/guide.md"
+ },
+ {
+  "group": "工作流参考",
+  "title": "扩展开发结构",
+  "id": "E/blender-addon-development",
+  "path": "E/blender-addon-development/guide.md"
+ },
+ {
+  "group": "工作流参考",
+  "title": "外部生成服务背景",
+  "id": "A/meshy-3d",
+  "path": "A/meshy-3d/guide.md"
+ }
+]

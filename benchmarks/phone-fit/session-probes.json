@@ -1,0 +1,259 @@
+{
+  "profile": {
+    "subject": "iPhone 18 Pro Max (2026)",
+    "sources": {
+      "apple_specs": "Apple 中国大陆官网 iPhone 18 Pro / 18 Pro Max 技术规格页 https://www.apple.com.cn/iphone-18-pro/specs/",
+      "apple_news": "Apple Newsroom 2026-09-09 https://www.apple.com/ng/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
+      "gsmarena": "GSMArena iPhone 18 Pro Max review p.2 https://www.gsmarena.com/apple_iphone_18_pro_max-review-3002p2.php",
+      "apple_hero": "Apple 官网 iPhone 18 Pro 产品图（相机平台特写）",
+      "accessory": "第三方镜头保护盖规格 74.5 x 45.7 mm（MAGEASY Lenz for iPhone 17）用于交叉核对平台外廓"
+    },
+    "checks": [
+      {
+        "id": "height",
+        "label": "机身高度",
+        "expected": 163.4,
+        "unit": "mm",
+        "tolerance": 0.4,
+        "source": "apple_specs"
+      },
+      {
+        "id": "width",
+        "label": "机身宽度",
+        "expected": 78.0,
+        "unit": "mm",
+        "tolerance": 0.3,
+        "source": "apple_specs"
+      },
+      {
+        "id": "thickness",
+        "label": "机身厚度（含前玻璃，不含相机凸起）",
+        "expected": 8.75,
+        "unit": "mm",
+        "tolerance": 0.15,
+        "source": "apple_specs"
+      },
+      {
+        "id": "display_width",
+        "label": "显示区宽度（按 1320 px / 460 ppi 估算）",
+        "expected": 72.9,
+        "unit": "mm",
+        "tolerance": 0.5,
+        "source": "apple_specs"
+      },
+      {
+        "id": "display_height",
+        "label": "显示区高度（按 2868 px / 460 ppi 估算）",
+        "expected": 158.4,
+        "unit": "mm",
+        "tolerance": 0.5,
+        "source": "apple_specs"
+      },
+      {
+        "id": "plateau_width",
+        "label": "相机平台宽度",
+        "expected": 74.5,
+        "unit": "mm",
+        "tolerance": 1.0,
+        "source": "accessory"
+      },
+      {
+        "id": "plateau_height",
+        "label": "相机平台高度",
+        "expected": 45.7,
+        "unit": "mm",
+        "tolerance": 1.2,
+        "source": "accessory"
+      },
+      {
+        "id": "lens_outer_diameter",
+        "label": "镜头金属圈外径",
+        "expected": 16.4,
+        "unit": "mm",
+        "tolerance": 0.6,
+        "source": "apple_hero"
+      },
+      {
+        "id": "lens_left_spacing",
+        "label": "左侧两镜头中心距",
+        "expected": 19.4,
+        "unit": "mm",
+        "tolerance": 0.8,
+        "source": "apple_hero"
+      },
+      {
+        "id": "lens_columns_spacing",
+        "label": "左列与中间镜头中心横向距",
+        "expected": 19.0,
+        "unit": "mm",
+        "tolerance": 1.0,
+        "source": "apple_hero"
+      },
+      {
+        "id": "island_width",
+        "label": "灵动岛宽度（按面积缩小 35% 估算，未核）",
+        "expected": 17.0,
+        "unit": "mm",
+        "tolerance": 1.5,
+        "source": "apple_news"
+      }
+    ]
+  },
+  "probes": [
+    {
+      "id": "height",
+      "unit": "mm",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "part": [
+        "Body_Frame",
+        "span"
+      ]
+    },
+    {
+      "id": "width",
+      "unit": "mm",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "part": [
+        "Body_Frame",
+        "span"
+      ]
+    },
+    {
+      "id": "thickness",
+      "unit": "mm",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "part": [
+        "Body_Frame",
+        "high"
+      ],
+      "datum": [
+        "Front_Glass",
+        "low"
+      ]
+    },
+    {
+      "id": "display_width",
+      "unit": "mm",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "part": [
+        "Display_Panel",
+        "span"
+      ]
+    },
+    {
+      "id": "display_height",
+      "unit": "mm",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "part": [
+        "Display_Panel",
+        "span"
+      ]
+    },
+    {
+      "id": "plateau_width",
+      "unit": "mm",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "part": [
+        "Camera_Plateau",
+        "span"
+      ]
+    },
+    {
+      "id": "plateau_height",
+      "unit": "mm",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "part": [
+        "Camera_Plateau",
+        "span"
+      ]
+    },
+    {
+      "id": "lens_outer_diameter",
+      "unit": "mm",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "part": [
+        "Lens_TL_Ring",
+        "span"
+      ]
+    },
+    {
+      "id": "lens_left_spacing",
+      "unit": "mm",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "part": [
+        "Lens_TL_Ring",
+        "mid"
+      ],
+      "datum": [
+        "Lens_BL_Ring",
+        "mid"
+      ]
+    },
+    {
+      "id": "lens_columns_spacing",
+      "unit": "mm",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "part": [
+        "Lens_TL_Ring",
+        "mid"
+      ],
+      "datum": [
+        "Lens_MID_Ring",
+        "mid"
+      ]
+    },
+    {
+      "id": "island_width",
+      "unit": "mm",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "part": [
+        "Dynamic_Island",
+        "span"
+      ]
+    }
+  ]
+}

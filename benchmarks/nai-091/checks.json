@@ -1,0 +1,459 @@
+{
+  "old": {
+    "decision": "rework",
+    "failed": [
+      "neck_pinch_front",
+      "belly_forward_side",
+      "neck_pinch_side"
+    ],
+    "missing": [],
+    "checks": {
+      "crown_bulge": {
+        "metric": "width",
+        "at": [
+          0.8485,
+          0.9242,
+          0.9838
+        ],
+        "status": "within",
+        "value": 0.05812850681835857,
+        "correction": 0.0
+      },
+      "neck_pinch_front": {
+        "metric": "width",
+        "at": [
+          0.4479,
+          0.5346,
+          0.6645
+        ],
+        "status": "outside",
+        "value": 0.004583723164804654,
+        "correction": -0.05458372316480466
+      },
+      "belly_front_bulge": {
+        "metric": "width",
+        "at": [
+          0.026,
+          0.1558,
+          0.3506
+        ],
+        "status": "within",
+        "value": 0.09551088768038468,
+        "correction": 0.0
+      },
+      "belly_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.0368,
+          0.2532,
+          0.4805
+        ],
+        "status": "outside",
+        "value": 0.038255420524125644,
+        "correction": 0.0017445794758743569
+      },
+      "head_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.6104,
+          0.7457,
+          0.881
+        ],
+        "status": "within",
+        "value": 0.02686380059489807,
+        "correction": 0.0
+      },
+      "neck_pinch_side": {
+        "metric": "rear",
+        "at": [
+          0.4479,
+          0.54,
+          0.697
+        ],
+        "status": "outside",
+        "value": 0.002930243769885349,
+        "correction": -0.03293024376988535
+      },
+      "head_span_ratio": {
+        "metric": "width",
+        "at": [
+          0.6645
+        ],
+        "status": "within",
+        "value": 0.5036733686082006,
+        "correction": 0.0
+      }
+    },
+    "plan_id": "b78e18ca474ef698808e5d4a2a782395b3ec050e6daf09c7c252b371e37c777e",
+    "mesh_id": "aeee7940fa64ea9f273d5d5d37a8eec9a2280c0b94758afbfffef5faed30ee65"
+  },
+  "new_first": {
+    "decision": "review",
+    "failed": [],
+    "missing": [],
+    "checks": {
+      "crown_bulge": {
+        "metric": "width",
+        "at": [
+          0.8485,
+          0.9242,
+          0.9838
+        ],
+        "status": "within",
+        "value": 0.0685006004314101,
+        "correction": 0.0
+      },
+      "neck_pinch_front": {
+        "metric": "width",
+        "at": [
+          0.4479,
+          0.5346,
+          0.6645
+        ],
+        "status": "within",
+        "value": -0.14651560210972203,
+        "correction": 0.0
+      },
+      "belly_front_bulge": {
+        "metric": "width",
+        "at": [
+          0.026,
+          0.1558,
+          0.3506
+        ],
+        "status": "within",
+        "value": 0.13238706022030589,
+        "correction": 0.0
+      },
+      "belly_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.0368,
+          0.2532,
+          0.4805
+        ],
+        "status": "within",
+        "value": 0.08923672738253477,
+        "correction": 0.0
+      },
+      "head_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.6104,
+          0.7457,
+          0.881
+        ],
+        "status": "within",
+        "value": 0.012244650786433886,
+        "correction": 0.0
+      },
+      "neck_pinch_side": {
+        "metric": "rear",
+        "at": [
+          0.4479,
+          0.54,
+          0.697
+        ],
+        "status": "within",
+        "value": -0.06910546043050764,
+        "correction": 0.0
+      },
+      "head_span_ratio": {
+        "metric": "width",
+        "at": [
+          0.6645
+        ],
+        "status": "within",
+        "value": 0.5203040404060212,
+        "correction": 0.0
+      }
+    },
+    "plan_id": "a13e30fa7b78bfba46dd8069ffd61ec267f755908a30ccad7afb670bfe88fa40",
+    "mesh_id": "994785081ccc370564e8937e0ef042ec25f6bcff94ab08fc42fa80d26e9573f4"
+  },
+  "after_leg_fix": {
+    "decision": "rework",
+    "failed": [
+      "belly_front_bulge"
+    ],
+    "missing": [],
+    "checks": {
+      "crown_bulge": {
+        "metric": "width",
+        "at": [
+          0.8485,
+          0.9242,
+          0.9838
+        ],
+        "status": "within",
+        "value": 0.06688056196731307,
+        "correction": 0.0,
+        "delta": -0.001620038464097029
+      },
+      "neck_pinch_front": {
+        "metric": "width",
+        "at": [
+          0.4479,
+          0.5346,
+          0.6645
+        ],
+        "status": "within",
+        "value": -0.14553224747018828,
+        "correction": 0.0,
+        "delta": 0.0009833546395337511
+      },
+      "belly_front_bulge": {
+        "metric": "width",
+        "at": [
+          0.026,
+          0.1558,
+          0.3506
+        ],
+        "status": "outside",
+        "value": 0.0408133985994219,
+        "correction": 0.009186601400578101,
+        "delta": -0.09157366162088398,
+        "unchanged": false,
+        "regressed": true
+      },
+      "belly_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.0368,
+          0.2532,
+          0.4805
+        ],
+        "status": "within",
+        "value": 0.05098549256693874,
+        "correction": 0.0,
+        "delta": -0.03825123481559603
+      },
+      "head_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.6104,
+          0.7457,
+          0.881
+        ],
+        "status": "within",
+        "value": 0.013279948103593675,
+        "correction": 0.0,
+        "delta": 0.001035297317159789
+      },
+      "neck_pinch_side": {
+        "metric": "rear",
+        "at": [
+          0.4479,
+          0.54,
+          0.697
+        ],
+        "status": "within",
+        "value": -0.07205596779719847,
+        "correction": 0.0,
+        "delta": -0.0029505073666908355
+      },
+      "head_span_ratio": {
+        "metric": "width",
+        "at": [
+          0.6645
+        ],
+        "status": "within",
+        "value": 0.5178473551127915,
+        "correction": 0.0,
+        "delta": -0.0024566852932297323
+      }
+    },
+    "plan_id": "a13e30fa7b78bfba46dd8069ffd61ec267f755908a30ccad7afb670bfe88fa40",
+    "mesh_id": "d796f10515ded24b3a5da0a6fb6eecc71d4663336ca3a76c987217ddc56bf031"
+  },
+  "after_rule_change": {
+    "decision": "rework",
+    "failed": [
+      "belly_front_bulge"
+    ],
+    "missing": [],
+    "checks": {
+      "crown_bulge": {
+        "metric": "width",
+        "at": [
+          0.8485,
+          0.9242,
+          0.9838
+        ],
+        "status": "within",
+        "value": 0.06688056196731307,
+        "correction": 0.0,
+        "delta": -0.001620038464097029
+      },
+      "neck_pinch_front": {
+        "metric": "width",
+        "at": [
+          0.4479,
+          0.5346,
+          0.6645
+        ],
+        "status": "within",
+        "value": -0.14553224747018828,
+        "correction": 0.0,
+        "delta": 0.0009833546395337511
+      },
+      "belly_front_bulge": {
+        "metric": "width",
+        "at": [
+          0.026,
+          0.1558,
+          0.3506
+        ],
+        "status": "outside",
+        "value": 0.0408133985994219,
+        "correction": 0.009186601400578101,
+        "delta": -0.09157366162088398,
+        "unchanged": false,
+        "regressed": true
+      },
+      "belly_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.0368,
+          0.2532,
+          0.4805
+        ],
+        "status": "within",
+        "value": 0.05098549256693874,
+        "correction": 0.0,
+        "delta": -0.03825123481559603
+      },
+      "head_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.6104,
+          0.7457,
+          0.881
+        ],
+        "status": "within",
+        "value": 0.013279948103593675,
+        "correction": 0.0,
+        "delta": 0.001035297317159789
+      },
+      "neck_pinch_side": {
+        "metric": "rear",
+        "at": [
+          0.4479,
+          0.54,
+          0.697
+        ],
+        "status": "within",
+        "value": -0.07205596779719847,
+        "correction": 0.0,
+        "delta": -0.0029505073666908355
+      },
+      "head_span_ratio": {
+        "metric": "width",
+        "at": [
+          0.6645
+        ],
+        "status": "within",
+        "value": 0.5178473551127915,
+        "correction": 0.0,
+        "delta": -0.0024566852932297323
+      }
+    },
+    "plan_id": "a13e30fa7b78bfba46dd8069ffd61ec267f755908a30ccad7afb670bfe88fa40",
+    "mesh_id": "d796f10515ded24b3a5da0a6fb6eecc71d4663336ca3a76c987217ddc56bf031"
+  },
+  "new_last": {
+    "decision": "rework",
+    "failed": [
+      "belly_front_bulge"
+    ],
+    "missing": [],
+    "checks": {
+      "crown_bulge": {
+        "metric": "width",
+        "at": [
+          0.8485,
+          0.9242,
+          0.9838
+        ],
+        "status": "within",
+        "value": 0.06688056196731307,
+        "correction": 0.0,
+        "delta": -0.001620038464097029
+      },
+      "neck_pinch_front": {
+        "metric": "width",
+        "at": [
+          0.4479,
+          0.5346,
+          0.6645
+        ],
+        "status": "within",
+        "value": -0.14553224747018828,
+        "correction": 0.0,
+        "delta": 0.0009833546395337511
+      },
+      "belly_front_bulge": {
+        "metric": "width",
+        "at": [
+          0.026,
+          0.1558,
+          0.3506
+        ],
+        "status": "outside",
+        "value": 0.0408133985994219,
+        "correction": 0.009186601400578101,
+        "delta": -0.09157366162088398,
+        "unchanged": false,
+        "regressed": true
+      },
+      "belly_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.0368,
+          0.2532,
+          0.4805
+        ],
+        "status": "within",
+        "value": 0.05098549256693874,
+        "correction": 0.0,
+        "delta": -0.03825123481559603
+      },
+      "head_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.6104,
+          0.7457,
+          0.881
+        ],
+        "status": "within",
+        "value": 0.013279948103593675,
+        "correction": 0.0,
+        "delta": 0.001035297317159789
+      },
+      "neck_pinch_side": {
+        "metric": "rear",
+        "at": [
+          0.4479,
+          0.54,
+          0.697
+        ],
+        "status": "within",
+        "value": -0.07205596779719847,
+        "correction": 0.0,
+        "delta": -0.0029505073666908355
+      },
+      "head_span_ratio": {
+        "metric": "width",
+        "at": [
+          0.6645
+        ],
+        "status": "within",
+        "value": 0.5178473551127915,
+        "correction": 0.0,
+        "delta": -0.0024566852932297323
+      }
+    },
+    "plan_id": "a13e30fa7b78bfba46dd8069ffd61ec267f755908a30ccad7afb670bfe88fa40",
+    "mesh_id": "d796f10515ded24b3a5da0a6fb6eecc71d4663336ca3a76c987217ddc56bf031"
+  }
+}

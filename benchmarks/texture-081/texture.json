@@ -1,0 +1,72 @@
+{
+  "axis": "top",
+  "uv": [
+    {
+      "object": "01 Ink",
+      "render_uv": "UVMap",
+      "triangles": 12,
+      "degenerate_geometry": 0,
+      "collapsed_or_invalid_uv": 0,
+      "by_slot": {
+        "0": {
+          "material": "Wood ink",
+          "triangles": 12,
+          "collapsed_or_invalid_uv": 0,
+          "degenerate_geometry": 0,
+          "worst_evaluated_face": 2,
+          "measured": 12,
+          "stretch_p95": 1.0,
+          "stretch_max": 1.0
+        }
+      },
+      "measured": 12,
+      "stretch_p95": 1.0,
+      "stretch_max": 1.0
+    },
+    {
+      "object": "02 Bump",
+      "render_uv": "UVMap",
+      "triangles": 12,
+      "degenerate_geometry": 0,
+      "collapsed_or_invalid_uv": 0,
+      "by_slot": {
+        "0": {
+          "material": "Wood bump",
+          "triangles": 12,
+          "collapsed_or_invalid_uv": 0,
+          "degenerate_geometry": 0,
+          "worst_evaluated_face": 2,
+          "measured": 12,
+          "stretch_p95": 1.0,
+          "stretch_max": 1.0
+        }
+      },
+      "measured": 12,
+      "stretch_p95": 1.0,
+      "stretch_max": 1.0
+    },
+    {
+      "object": "03 Relief",
+      "render_uv": "UVMap",
+      "triangles": 118078,
+      "degenerate_geometry": 0,
+      "collapsed_or_invalid_uv": 0,
+      "by_slot": {
+        "0": {
+          "material": "Wood relief",
+          "triangles": 118078,
+          "collapsed_or_invalid_uv": 0,
+          "degenerate_geometry": 0,
+          "worst_evaluated_face": 37284,
+          "measured": 118078,
+          "stretch_p95": 1.734,
+          "stretch_max": 2.327
+        }
+      },
+      "measured": 118078,
+      "stretch_p95": 1.734,
+      "stretch_max": 2.327
+    }
+  ],
+  "not_measured": []
+}

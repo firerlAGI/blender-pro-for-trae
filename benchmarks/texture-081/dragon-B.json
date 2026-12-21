@@ -1,0 +1,42 @@
+{
+  "axis": "front",
+  "uv": [
+    {
+      "object": "QinghuaDragonVase",
+      "render_uv": "UVMap",
+      "triangles": 153280,
+      "degenerate_geometry": 0,
+      "collapsed_or_invalid_uv": 10880,
+      "by_slot": {
+        "1": {
+          "material": "MAT_WhiteGlaze",
+          "triangles": 82560,
+          "collapsed_or_invalid_uv": 10880,
+          "degenerate_geometry": 0,
+          "worst_evaluated_face": 1632,
+          "measured": 71680,
+          "stretch_p95": 70.812,
+          "stretch_max": 3354.591
+        },
+        "0": {
+          "material": "MAT_QinghuaGlaze",
+          "triangles": 70720,
+          "collapsed_or_invalid_uv": 0,
+          "degenerate_geometry": 0,
+          "worst_evaluated_face": 39860,
+          "measured": 70720,
+          "stretch_p95": 3.991,
+          "stretch_max": 17.191
+        }
+      },
+      "measured": 142400,
+      "stretch_p95": 8.69,
+      "stretch_max": 3354.591
+    },
+    {
+      "object": "Backdrop",
+      "render_uv": null
+    }
+  ],
+  "not_measured": []
+}

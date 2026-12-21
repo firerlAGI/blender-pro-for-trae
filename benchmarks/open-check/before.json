@@ -1,0 +1,1522 @@
+[
+  {
+    "sample": "V3A1",
+    "sha256": "3369e6fa7a39018c649e5f8d7cfdac6c92740444d01c485762fb13e367799082",
+    "python_fcl": "0.7.0.11",
+    "span": 0.47999998927116394,
+    "relative_tolerance": 0.0005,
+    "groups": [
+      [
+        "Cabinet_BackPanel",
+        "Cabinet_BackVents",
+        "Cabinet_FrontPanel",
+        "Cabinet_Plinth",
+        "Cabinet_Shell",
+        "Dial_Face",
+        "Dial_Frame",
+        "Dial_Needle",
+        "Dial_NeedlePivot",
+        "Dial_ScaleTicks",
+        "Foot_LB",
+        "Foot_LF",
+        "Foot_RB",
+        "Foot_RF",
+        "Handle_Arch",
+        "Handle_Grip",
+        "Handle_Mount_L",
+        "Handle_Mount_R",
+        "Handle_Neck_L",
+        "Handle_Neck_R",
+        "Handle_Pin_L",
+        "Handle_Pin_R",
+        "Handle_Pivot_L",
+        "Handle_Pivot_R",
+        "Knob_Tuning_Body",
+        "Knob_Tuning_Cap",
+        "Knob_Tuning_Indicator",
+        "Knob_Tuning_TrimRing",
+        "Knob_Tuning_Washer",
+        "Knob_Volume_Body",
+        "Knob_Volume_Cap",
+        "Knob_Volume_Indicator",
+        "Knob_Volume_TrimRing",
+        "Knob_Volume_Washer",
+        "Speaker_Bezel",
+        "Speaker_Cone",
+        "Speaker_Screw_01",
+        "Speaker_Screw_02",
+        "Speaker_Screw_03",
+        "Speaker_Screw_04"
+      ]
+    ],
+    "gaps_to_largest": [],
+    "isolated": [],
+    "nearest": {
+      "Cabinet_BackPanel": {
+        "other": "Cabinet_BackVents",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Cabinet_BackVents": {
+        "other": "Cabinet_BackPanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Cabinet_FrontPanel": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Cabinet_Plinth": {
+        "other": "Foot_LB",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Cabinet_Shell": {
+        "other": "Cabinet_BackPanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Face": {
+        "other": "Cabinet_FrontPanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Frame": {
+        "other": "Cabinet_FrontPanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Needle": {
+        "other": "Dial_Frame",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_NeedlePivot": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_ScaleTicks": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_LB": {
+        "other": "Cabinet_Plinth",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_LF": {
+        "other": "Cabinet_Plinth",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_RB": {
+        "other": "Cabinet_Plinth",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_RF": {
+        "other": "Cabinet_Plinth",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Arch": {
+        "other": "Handle_Grip",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Grip": {
+        "other": "Handle_Arch",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Mount_L": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Mount_R": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Neck_L": {
+        "other": "Handle_Mount_L",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Neck_R": {
+        "other": "Handle_Mount_R",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Pin_L": {
+        "other": "Handle_Neck_L",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Pin_R": {
+        "other": "Handle_Neck_R",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Pivot_L": {
+        "other": "Handle_Mount_L",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Pivot_R": {
+        "other": "Handle_Mount_R",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_Body": {
+        "other": "Knob_Tuning_Cap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_Cap": {
+        "other": "Knob_Tuning_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_Indicator": {
+        "other": "Knob_Tuning_Cap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_TrimRing": {
+        "other": "Knob_Tuning_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_Washer": {
+        "other": "Cabinet_FrontPanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_Body": {
+        "other": "Knob_Volume_Cap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_Cap": {
+        "other": "Knob_Volume_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_Indicator": {
+        "other": "Knob_Volume_Cap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_TrimRing": {
+        "other": "Knob_Volume_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_Washer": {
+        "other": "Cabinet_FrontPanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_Bezel": {
+        "other": "Cabinet_FrontPanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_Cone": {
+        "other": "Cabinet_FrontPanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_Screw_01": {
+        "other": "Speaker_Bezel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_Screw_02": {
+        "other": "Speaker_Bezel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_Screw_03": {
+        "other": "Speaker_Bezel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_Screw_04": {
+        "other": "Speaker_Bezel",
+        "gap": 0.0,
+        "fraction": 0.0
+      }
+    }
+  },
+  {
+    "sample": "V3B2",
+    "sha256": "657bd90dc752818e6652ca3cd74dd6a3b905d4e66366eb2a00e3bd7ada765cbd",
+    "python_fcl": "0.7.0.11",
+    "span": 0.4399999976158142,
+    "relative_tolerance": 0.0005,
+    "groups": [
+      [
+        "Cabinet_Shell",
+        "Dial_Band_Bar",
+        "Dial_Face",
+        "Dial_Frame_Open",
+        "Dial_Needle",
+        "Dial_Scale_Baseline",
+        "Dial_Scale_Ticks",
+        "Foot_BL",
+        "Foot_BR",
+        "Foot_FL",
+        "Foot_FR",
+        "Front_Panel",
+        "Handle_Arch_Grip",
+        "Handle_Ferrule_L",
+        "Handle_Ferrule_R",
+        "Handle_Flange_L",
+        "Handle_Flange_R",
+        "Knob_Tuning_BasePlate",
+        "Knob_Tuning_Collar",
+        "Knob_Tuning_FaceCap",
+        "Knob_Tuning_Indicator",
+        "Knob_Tuning_KnurledBody",
+        "Knob_Volume_BasePlate",
+        "Knob_Volume_Body",
+        "Knob_Volume_Collar",
+        "Knob_Volume_FaceCap",
+        "Knob_Volume_Indicator",
+        "Panel_Zone_Divider",
+        "Rear_Cover",
+        "Rear_Vent_Slots",
+        "Speaker_Bezel_Ring",
+        "Speaker_Diaphragm",
+        "Speaker_DustCap",
+        "Speaker_Grille_Bars",
+        "Speaker_RearBaffle"
+      ]
+    ],
+    "gaps_to_largest": [],
+    "isolated": [],
+    "nearest": {
+      "Cabinet_Shell": {
+        "other": "Foot_BL",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Band_Bar": {
+        "other": "Dial_Needle",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Face": {
+        "other": "Dial_Frame_Open",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Frame_Open": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Needle": {
+        "other": "Dial_Band_Bar",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Scale_Baseline": {
+        "other": "Dial_Needle",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Scale_Ticks": {
+        "other": "Dial_Needle",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_BL": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_BR": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_FL": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_FR": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Front_Panel": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Arch_Grip": {
+        "other": "Handle_Ferrule_L",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Ferrule_L": {
+        "other": "Handle_Arch_Grip",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Ferrule_R": {
+        "other": "Handle_Arch_Grip",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Flange_L": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Flange_R": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_BasePlate": {
+        "other": "Front_Panel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_Collar": {
+        "other": "Knob_Tuning_BasePlate",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_FaceCap": {
+        "other": "Knob_Tuning_Indicator",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_Indicator": {
+        "other": "Knob_Tuning_FaceCap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_KnurledBody": {
+        "other": "Knob_Tuning_Collar",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_BasePlate": {
+        "other": "Knob_Volume_Collar",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_Body": {
+        "other": "Knob_Volume_FaceCap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_Collar": {
+        "other": "Knob_Volume_BasePlate",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_FaceCap": {
+        "other": "Knob_Volume_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_Indicator": {
+        "other": "Knob_Volume_FaceCap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Panel_Zone_Divider": {
+        "other": "Front_Panel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Rear_Cover": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Rear_Vent_Slots": {
+        "other": "Rear_Cover",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_Bezel_Ring": {
+        "other": "Front_Panel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_Diaphragm": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_DustCap": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_Grille_Bars": {
+        "other": "Speaker_Bezel_Ring",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_RearBaffle": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      }
+    }
+  },
+  {
+    "sample": "V3A2",
+    "sha256": "b9b7b52831cc8c61f8037a547cccefbd2777278cf1df8d4053a3fe182e2f3d09",
+    "python_fcl": "0.7.0.11",
+    "span": 3.049999952316284,
+    "relative_tolerance": 0.0005,
+    "groups": [
+      [
+        "Base_Plinth",
+        "Cabinet_Shell",
+        "Dial_Bezel",
+        "Dial_Face",
+        "Dial_Needle",
+        "Dial_ScaleBaseline",
+        "Dial_Tick_01",
+        "Dial_Tick_02",
+        "Dial_Tick_03",
+        "Dial_Tick_04",
+        "Dial_Tick_05",
+        "Dial_Tick_06",
+        "Dial_Tick_07",
+        "Dial_Tick_08",
+        "Dial_Tick_09",
+        "Dial_Tick_10",
+        "Dial_Tick_11",
+        "Foot_BL",
+        "Foot_BR",
+        "Foot_FL",
+        "Foot_FR",
+        "Front_Baffle",
+        "Handle_Mount_L",
+        "Handle_Mount_R",
+        "Handle_Tube",
+        "Knob_Tuning_Cap",
+        "Knob_Tuning_Flange",
+        "Knob_Tuning_Grip",
+        "Knob_Tuning_Index",
+        "Knob_Volume_Cap",
+        "Knob_Volume_Flange",
+        "Knob_Volume_Grip",
+        "Knob_Volume_Index",
+        "Speaker_DarkRecess",
+        "Speaker_GrilleBar_01",
+        "Speaker_GrilleBar_02",
+        "Speaker_GrilleBar_03",
+        "Speaker_GrilleBar_04",
+        "Speaker_GrilleBar_05",
+        "Speaker_GrilleBar_06",
+        "Speaker_GrilleBar_07",
+        "Speaker_GrilleBar_08",
+        "Speaker_GrilleBar_09",
+        "Speaker_GrilleBar_10",
+        "Speaker_GrilleBar_11",
+        "Speaker_InnerRing",
+        "Speaker_OuterBezel",
+        "Top_Trim"
+      ]
+    ],
+    "gaps_to_largest": [],
+    "isolated": [],
+    "nearest": {
+      "Base_Plinth": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Cabinet_Shell": {
+        "other": "Base_Plinth",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Bezel": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Face": {
+        "other": "Dial_Bezel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Needle": {
+        "other": "Dial_ScaleBaseline",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_ScaleBaseline": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_01": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_02": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_03": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_04": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_05": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_06": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_07": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_08": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_09": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_10": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_11": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_BL": {
+        "other": "Base_Plinth",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_BR": {
+        "other": "Base_Plinth",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_FL": {
+        "other": "Base_Plinth",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_FR": {
+        "other": "Base_Plinth",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Front_Baffle": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Mount_L": {
+        "other": "Handle_Tube",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Mount_R": {
+        "other": "Handle_Tube",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Tube": {
+        "other": "Handle_Mount_L",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_Cap": {
+        "other": "Knob_Tuning_Index",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_Flange": {
+        "other": "Front_Baffle",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_Grip": {
+        "other": "Knob_Tuning_Flange",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Tuning_Index": {
+        "other": "Knob_Tuning_Cap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_Cap": {
+        "other": "Knob_Volume_Index",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_Flange": {
+        "other": "Front_Baffle",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_Grip": {
+        "other": "Knob_Volume_Flange",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_Volume_Index": {
+        "other": "Knob_Volume_Cap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_DarkRecess": {
+        "other": "Front_Baffle",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_GrilleBar_01": {
+        "other": "Speaker_DarkRecess",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_GrilleBar_02": {
+        "other": "Speaker_DarkRecess",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_GrilleBar_03": {
+        "other": "Speaker_DarkRecess",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_GrilleBar_04": {
+        "other": "Speaker_DarkRecess",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_GrilleBar_05": {
+        "other": "Speaker_DarkRecess",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_GrilleBar_06": {
+        "other": "Speaker_DarkRecess",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_GrilleBar_07": {
+        "other": "Speaker_DarkRecess",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_GrilleBar_08": {
+        "other": "Speaker_DarkRecess",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_GrilleBar_09": {
+        "other": "Speaker_DarkRecess",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_GrilleBar_10": {
+        "other": "Speaker_DarkRecess",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_GrilleBar_11": {
+        "other": "Speaker_DarkRecess",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_InnerRing": {
+        "other": "Speaker_DarkRecess",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_OuterBezel": {
+        "other": "Front_Baffle",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Top_Trim": {
+        "other": "Cabinet_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      }
+    }
+  },
+  {
+    "sample": "V3B3",
+    "sha256": "a0489bb82d41e8442517af0ac747275d3aa2a8c80c9866cc4e6f1a89af85a26f",
+    "python_fcl": "0.7.0.11",
+    "span": 0.5059999823570251,
+    "relative_tolerance": 0.0005,
+    "groups": [
+      [
+        "BackPanel",
+        "BackServiceCap",
+        "BackVentSlats",
+        "DialFrame",
+        "FacePanel",
+        "Foot_FL",
+        "Foot_FR",
+        "Foot_RL",
+        "Foot_RR",
+        "FrontBaffle",
+        "HandleArch",
+        "HandleFoot_L",
+        "HandleFoot_R",
+        "HandleGasket_L",
+        "HandleGasket_R",
+        "HandleGrip",
+        "Housing",
+        "KnobPointer_L",
+        "KnobPointer_R",
+        "KnobSeat_L",
+        "KnobSeat_R",
+        "Knob_L",
+        "Knob_R",
+        "SpeakerBezel",
+        "SpeakerDiaphragm",
+        "SpeakerGrille_Bars",
+        "SpeakerLiner"
+      ],
+      [
+        "DialBackplate",
+        "DialNeedle",
+        "DialNeedleHead",
+        "DialScale_Baseline",
+        "DialScale_Ticks"
+      ]
+    ],
+    "gaps_to_largest": [
+      {
+        "pair": [
+          "DialBackplate",
+          "FacePanel"
+        ],
+        "gap": 0.0004999972879886627,
+        "fraction": 0.000988136967237823
+      }
+    ],
+    "isolated": [],
+    "nearest": {
+      "BackPanel": {
+        "other": "BackServiceCap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "BackServiceCap": {
+        "other": "BackPanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "BackVentSlats": {
+        "other": "BackPanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "DialBackplate": {
+        "other": "DialScale_Baseline",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "DialFrame": {
+        "other": "FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "DialNeedle": {
+        "other": "DialNeedleHead",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "DialNeedleHead": {
+        "other": "DialNeedle",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "DialScale_Baseline": {
+        "other": "DialBackplate",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "DialScale_Ticks": {
+        "other": "DialBackplate",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "FacePanel": {
+        "other": "DialFrame",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_FL": {
+        "other": "FrontBaffle",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_FR": {
+        "other": "FrontBaffle",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_RL": {
+        "other": "Housing",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_RR": {
+        "other": "Housing",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "FrontBaffle": {
+        "other": "FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "HandleArch": {
+        "other": "HandleGrip",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "HandleFoot_L": {
+        "other": "HandleArch",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "HandleFoot_R": {
+        "other": "HandleArch",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "HandleGasket_L": {
+        "other": "HandleFoot_L",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "HandleGasket_R": {
+        "other": "HandleFoot_R",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "HandleGrip": {
+        "other": "HandleArch",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Housing": {
+        "other": "BackPanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "KnobPointer_L": {
+        "other": "Knob_L",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "KnobPointer_R": {
+        "other": "Knob_R",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "KnobSeat_L": {
+        "other": "FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "KnobSeat_R": {
+        "other": "FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_L": {
+        "other": "KnobSeat_L",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_R": {
+        "other": "KnobSeat_R",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "SpeakerBezel": {
+        "other": "FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "SpeakerDiaphragm": {
+        "other": "SpeakerLiner",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "SpeakerGrille_Bars": {
+        "other": "SpeakerBezel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "SpeakerLiner": {
+        "other": "FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      }
+    }
+  },
+  {
+    "sample": "V3A3",
+    "sha256": "9595b71f02824f900bba6bbebda48b8e2fd48129fc924c21eef6fc67c5e1d345",
+    "python_fcl": "0.7.0.11",
+    "span": 0.47999998927116394,
+    "relative_tolerance": 0.0005,
+    "groups": [
+      [
+        "Radio_Body",
+        "Radio_Dial_Face",
+        "Radio_Dial_Frame",
+        "Radio_Dial_Needle",
+        "Radio_Dial_Ticks",
+        "Radio_Feet",
+        "Radio_Handle",
+        "Radio_HandleMount1",
+        "Radio_HandleMount2",
+        "Radio_Knob1",
+        "Radio_Knob1_Pointer",
+        "Radio_Knob1_Skirt",
+        "Radio_Knob2",
+        "Radio_Knob2_Pointer",
+        "Radio_Knob2_Skirt",
+        "Radio_Speaker_Bezel",
+        "Radio_Speaker_Grille",
+        "Radio_Speaker_GrilleBase"
+      ]
+    ],
+    "gaps_to_largest": [],
+    "isolated": [],
+    "nearest": {
+      "Radio_Body": {
+        "other": "Radio_Dial_Frame",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Dial_Face": {
+        "other": "Radio_Dial_Needle",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Dial_Frame": {
+        "other": "Radio_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Dial_Needle": {
+        "other": "Radio_Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Dial_Ticks": {
+        "other": "Radio_Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Feet": {
+        "other": "Radio_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Handle": {
+        "other": "Radio_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_HandleMount1": {
+        "other": "Radio_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_HandleMount2": {
+        "other": "Radio_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Knob1": {
+        "other": "Radio_Knob1_Pointer",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Knob1_Pointer": {
+        "other": "Radio_Knob1",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Knob1_Skirt": {
+        "other": "Radio_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Knob2": {
+        "other": "Radio_Knob2_Pointer",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Knob2_Pointer": {
+        "other": "Radio_Knob2",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Knob2_Skirt": {
+        "other": "Radio_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Speaker_Bezel": {
+        "other": "Radio_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Speaker_Grille": {
+        "other": "Radio_Speaker_GrilleBase",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Radio_Speaker_GrilleBase": {
+        "other": "Radio_Body",
+        "gap": 0.0,
+        "fraction": 0.0
+      }
+    }
+  },
+  {
+    "sample": "V3B4",
+    "sha256": "6975482219fc7134fb31a00de5d91d1e76e3511a75c5f554ac5934876d039a6a",
+    "python_fcl": "0.7.0.11",
+    "span": 0.5,
+    "relative_tolerance": 0.0005,
+    "groups": [
+      [
+        "Back_Cover",
+        "Back_Screw_BL",
+        "Back_Screw_BR",
+        "Back_Screw_TL",
+        "Back_Screw_TR",
+        "Body_FacePanel",
+        "Body_FrontBezel",
+        "Body_Shell",
+        "Dial_Face",
+        "Dial_Frame",
+        "Dial_Needle",
+        "Dial_Needle_Pivot",
+        "Dial_Tick_01",
+        "Dial_Tick_02",
+        "Dial_Tick_03",
+        "Dial_Tick_04",
+        "Dial_Tick_05",
+        "Dial_Tick_06",
+        "Dial_Tick_07",
+        "Dial_Tick_08",
+        "Dial_Tick_09",
+        "Dial_Tick_10",
+        "Dial_Tick_11",
+        "Foot_BL_Pad",
+        "Foot_BL_Stem",
+        "Foot_BR_Pad",
+        "Foot_BR_Stem",
+        "Foot_FL_Pad",
+        "Foot_FL_Stem",
+        "Foot_FR_Pad",
+        "Foot_FR_Stem",
+        "Handle_Grip",
+        "Handle_Mount_L_Base",
+        "Handle_Mount_L_Neck",
+        "Handle_Mount_R_Base",
+        "Handle_Mount_R_Neck",
+        "Knob_L_Cap",
+        "Knob_L_Grip",
+        "Knob_L_Pointer",
+        "Knob_L_Skirt",
+        "Knob_R_Cap",
+        "Knob_R_Grip",
+        "Knob_R_Pointer",
+        "Knob_R_Skirt",
+        "Panel_Divider",
+        "Speaker_Collar",
+        "Speaker_Cone",
+        "Speaker_Surround",
+        "Speaker_TrimRing"
+      ],
+      [
+        "Speaker_GrilleBar_01"
+      ],
+      [
+        "Speaker_GrilleBar_02"
+      ],
+      [
+        "Speaker_GrilleBar_03"
+      ],
+      [
+        "Speaker_GrilleBar_04"
+      ],
+      [
+        "Speaker_GrilleBar_05"
+      ]
+    ],
+    "gaps_to_largest": [
+      {
+        "pair": [
+          "Speaker_GrilleBar_01",
+          "Speaker_Surround"
+        ],
+        "gap": 0.0010931517153159953,
+        "fraction": 0.0021863034306319907
+      },
+      {
+        "pair": [
+          "Speaker_GrilleBar_02",
+          "Speaker_Surround"
+        ],
+        "gap": 0.001195637479393734,
+        "fraction": 0.002391274958787468
+      },
+      {
+        "pair": [
+          "Speaker_GrilleBar_03",
+          "Speaker_Surround"
+        ],
+        "gap": 0.0011199826872938781,
+        "fraction": 0.0022399653745877562
+      },
+      {
+        "pair": [
+          "Speaker_GrilleBar_04",
+          "Speaker_Surround"
+        ],
+        "gap": 0.0011956358631250565,
+        "fraction": 0.002391271726250113
+      },
+      {
+        "pair": [
+          "Speaker_GrilleBar_05",
+          "Speaker_Surround"
+        ],
+        "gap": 0.0010931500793301626,
+        "fraction": 0.0021863001586603253
+      }
+    ],
+    "isolated": [
+      "Speaker_GrilleBar_01",
+      "Speaker_GrilleBar_02",
+      "Speaker_GrilleBar_03",
+      "Speaker_GrilleBar_04",
+      "Speaker_GrilleBar_05"
+    ],
+    "nearest": {
+      "Back_Cover": {
+        "other": "Back_Screw_BL",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Back_Screw_BL": {
+        "other": "Back_Cover",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Back_Screw_BR": {
+        "other": "Back_Cover",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Back_Screw_TL": {
+        "other": "Back_Cover",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Back_Screw_TR": {
+        "other": "Back_Cover",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Body_FacePanel": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Body_FrontBezel": {
+        "other": "Body_FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Body_Shell": {
+        "other": "Back_Cover",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Face": {
+        "other": "Body_FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Frame": {
+        "other": "Body_FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Needle": {
+        "other": "Dial_Needle_Pivot",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Needle_Pivot": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_01": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_02": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_03": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_04": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_05": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_06": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_07": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_08": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_09": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_10": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Dial_Tick_11": {
+        "other": "Dial_Face",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_BL_Pad": {
+        "other": "Foot_BL_Stem",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_BL_Stem": {
+        "other": "Body_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_BR_Pad": {
+        "other": "Foot_BR_Stem",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_BR_Stem": {
+        "other": "Body_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_FL_Pad": {
+        "other": "Foot_FL_Stem",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_FL_Stem": {
+        "other": "Body_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_FR_Pad": {
+        "other": "Foot_FR_Stem",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Foot_FR_Stem": {
+        "other": "Body_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Grip": {
+        "other": "Handle_Mount_L_Neck",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Mount_L_Base": {
+        "other": "Body_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Mount_L_Neck": {
+        "other": "Handle_Mount_L_Base",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Mount_R_Base": {
+        "other": "Body_Shell",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Handle_Mount_R_Neck": {
+        "other": "Handle_Mount_R_Base",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_L_Cap": {
+        "other": "Knob_L_Pointer",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_L_Grip": {
+        "other": "Knob_L_Cap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_L_Pointer": {
+        "other": "Knob_L_Cap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_L_Skirt": {
+        "other": "Body_FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_R_Cap": {
+        "other": "Knob_R_Pointer",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_R_Grip": {
+        "other": "Knob_R_Cap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_R_Pointer": {
+        "other": "Knob_R_Cap",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Knob_R_Skirt": {
+        "other": "Body_FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Panel_Divider": {
+        "other": "Body_FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_Collar": {
+        "other": "Body_FacePanel",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_Cone": {
+        "other": "Speaker_Collar",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_GrilleBar_01": {
+        "other": "Speaker_Surround",
+        "gap": 0.0010931517153159953,
+        "fraction": 0.0021863034306319907
+      },
+      "Speaker_GrilleBar_02": {
+        "other": "Speaker_Surround",
+        "gap": 0.001195637479393734,
+        "fraction": 0.002391274958787468
+      },
+      "Speaker_GrilleBar_03": {
+        "other": "Speaker_Surround",
+        "gap": 0.0011199826872938781,
+        "fraction": 0.0022399653745877562
+      },
+      "Speaker_GrilleBar_04": {
+        "other": "Speaker_Surround",
+        "gap": 0.0011956358631250565,
+        "fraction": 0.002391271726250113
+      },
+      "Speaker_GrilleBar_05": {
+        "other": "Speaker_Surround",
+        "gap": 0.0010931500793301626,
+        "fraction": 0.0021863001586603253
+      },
+      "Speaker_Surround": {
+        "other": "Speaker_Cone",
+        "gap": 0.0,
+        "fraction": 0.0
+      },
+      "Speaker_TrimRing": {
+        "other": "Speaker_Collar",
+        "gap": 0.00012912601232528687,
+        "fraction": 0.00025825202465057373
+      }
+    }
+  }
+]

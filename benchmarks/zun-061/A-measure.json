@@ -1,0 +1,62 @@
+{
+  "unused": 0,
+  "parts": {
+    "四羊方尊_羊首_1": {
+      "unused": 0,
+      "z_span_mm": 370.11222541332245,
+      "vertices_by_quadrant": [
+        0,
+        0,
+        0,
+        8318
+      ]
+    },
+    "四羊方尊_羊首_2": {
+      "unused": 0,
+      "z_span_mm": 370.11222541332245,
+      "vertices_by_quadrant": [
+        0,
+        8318,
+        0,
+        0
+      ]
+    },
+    "四羊方尊_羊首_3": {
+      "unused": 0,
+      "z_span_mm": 370.11222541332245,
+      "vertices_by_quadrant": [
+        8318,
+        0,
+        0,
+        0
+      ]
+    },
+    "四羊方尊_羊首_4": {
+      "unused": 0,
+      "z_span_mm": 370.11222541332245,
+      "vertices_by_quadrant": [
+        0,
+        0,
+        8318,
+        0
+      ]
+    }
+  },
+  "sha256": "4f5d4e359b913bba77d401d49b7b7c4ea2e89970191a7c525f452928b29fb009",
+  "height_mm": 591.0000205039978,
+  "body": "四羊方尊_器身",
+  "body_mm": 586.0000252723694,
+  "cavity_mm": 544.0000258386135,
+  "flat_z": [],
+  "width_mm": 558.7694942951202,
+  "depth_mm": 558.7698519229889,
+  "rim_mm": 524.9999761581421,
+  "rim_y_mm": 524.9999761581421,
+  "count": 6,
+  "triangles": 155280,
+  "degenerate": 0,
+  "mm_per_unit": 1000.0,
+  "ram_width_45_mm": 440.6526874165986,
+  "lip_width_45_mm": 680.8407387540128,
+  "apparent_width_ratio": 64.72184496818221
+}

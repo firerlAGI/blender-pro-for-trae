@@ -1,0 +1,344 @@
+{
+  "0.6.0": {
+    "subject": "iPhone 18 Pro Max (2026)",
+    "scope": null,
+    "checked": null,
+    "sha256": null,
+    "checks": {
+      "height": {
+        "label": "机身高度",
+        "expected": 163.4,
+        "unit": "mm",
+        "actual": 163.39999437332153,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Body_Frame', 'span'] minus world origin on (0.0, 0.0, 1.0)",
+        "source": "Apple 中国大陆官网 iPhone 18 Pro / 18 Pro Max 技术规格页 https://www.apple.com.cn/iphone-18-pro/specs/",
+        "status": "符合",
+        "delta": -5.626678472481217e-06,
+        "tolerance": 0.4
+      },
+      "width": {
+        "label": "机身宽度",
+        "expected": 78.0,
+        "unit": "mm",
+        "actual": 78.00000160932541,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Body_Frame', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+        "source": "Apple 中国大陆官网 iPhone 18 Pro / 18 Pro Max 技术规格页 https://www.apple.com.cn/iphone-18-pro/specs/",
+        "status": "符合",
+        "delta": 1.6093254089355469e-06,
+        "tolerance": 0.3
+      },
+      "thickness": {
+        "label": "机身厚度（含前玻璃，不含相机凸起）",
+        "expected": 8.75,
+        "unit": "mm",
+        "actual": 8.750000037252903,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Body_Frame', 'high'] minus ['Front_Glass', 'low'] on (0.0, 1.0, 0.0)",
+        "source": "Apple 中国大陆官网 iPhone 18 Pro / 18 Pro Max 技术规格页 https://www.apple.com.cn/iphone-18-pro/specs/",
+        "status": "符合",
+        "delta": 3.725290298461914e-08,
+        "tolerance": 0.15
+      },
+      "display_width": {
+        "label": "显示区宽度（按 1320 px / 460 ppi 估算）",
+        "expected": 72.9,
+        "unit": "mm",
+        "actual": 72.90000468492508,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Display_Panel', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+        "source": "Apple 中国大陆官网 iPhone 18 Pro / 18 Pro Max 技术规格页 https://www.apple.com.cn/iphone-18-pro/specs/",
+        "status": "符合",
+        "delta": 4.684925073661361e-06,
+        "tolerance": 0.5
+      },
+      "display_height": {
+        "label": "显示区高度（按 2868 px / 460 ppi 估算）",
+        "expected": 158.4,
+        "unit": "mm",
+        "actual": 158.39999914169312,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Display_Panel', 'span'] minus world origin on (0.0, 0.0, 1.0)",
+        "source": "Apple 中国大陆官网 iPhone 18 Pro / 18 Pro Max 技术规格页 https://www.apple.com.cn/iphone-18-pro/specs/",
+        "status": "符合",
+        "delta": -8.583068904499669e-07,
+        "tolerance": 0.5
+      },
+      "plateau_width": {
+        "label": "相机平台宽度",
+        "expected": 74.5,
+        "unit": "mm",
+        "actual": 74.50000196695328,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Camera_Plateau', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+        "source": "第三方镜头保护盖规格 74.5 x 45.7 mm（MAGEASY Lenz for iPhone 17）用于交叉核对平台外廓",
+        "status": "符合",
+        "delta": 1.9669532775878906e-06,
+        "tolerance": 1.0
+      },
+      "plateau_height": {
+        "label": "相机平台高度",
+        "expected": 45.7,
+        "unit": "mm",
+        "actual": 45.69999687373638,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Camera_Plateau', 'span'] minus world origin on (0.0, 0.0, 1.0)",
+        "source": "第三方镜头保护盖规格 74.5 x 45.7 mm（MAGEASY Lenz for iPhone 17）用于交叉核对平台外廓",
+        "status": "符合",
+        "delta": -3.1262636213114092e-06,
+        "tolerance": 1.2
+      },
+      "lens_outer_diameter": {
+        "label": "镜头金属圈外径",
+        "expected": 16.4,
+        "unit": "mm",
+        "actual": 16.399999149143696,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Lens_TL_Ring', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+        "source": "Apple 官网 iPhone 18 Pro 产品图（相机平台特写）",
+        "status": "符合",
+        "delta": -8.508563027476157e-07,
+        "tolerance": 0.6
+      },
+      "lens_left_spacing": {
+        "label": "左侧两镜头中心距",
+        "expected": 19.4,
+        "unit": "mm",
+        "actual": 19.40000057220459,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Lens_TL_Ring', 'mid'] minus ['Lens_BL_Ring', 'mid'] on (0.0, 0.0, 1.0)",
+        "source": "Apple 官网 iPhone 18 Pro 产品图（相机平台特写）",
+        "status": "符合",
+        "delta": 5.722045912648355e-07,
+        "tolerance": 0.8
+      },
+      "lens_columns_spacing": {
+        "label": "左列与中间镜头中心横向距",
+        "expected": 19.0,
+        "unit": "mm",
+        "actual": 19.000000087544322,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Lens_TL_Ring', 'mid'] minus ['Lens_MID_Ring', 'mid'] on (1.0, 0.0, 0.0)",
+        "source": "Apple 官网 iPhone 18 Pro 产品图（相机平台特写）",
+        "status": "符合",
+        "delta": 8.754432201385498e-08,
+        "tolerance": 1.0
+      },
+      "island_width": {
+        "label": "灵动岛宽度（按面积缩小 35% 估算，未核）",
+        "expected": 17.0,
+        "unit": "mm",
+        "actual": 17.000000923871994,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Dynamic_Island', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+        "source": "Apple Newsroom 2026-09-09 https://www.apple.com/ng/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
+        "status": "符合",
+        "delta": 9.238719940185547e-07,
+        "tolerance": 1.5
+      }
+    },
+    "counts": {
+      "符合": 11,
+      "偏差": 0,
+      "未核": 0
+    }
+  },
+  "0.6.1": {
+    "subject": "iPhone 18 Pro Max (2026)",
+    "scope": null,
+    "checked": null,
+    "sha256": null,
+    "checks": {
+      "height": {
+        "label": "机身高度",
+        "expected": 163.4,
+        "unit": "mm",
+        "actual": 163.39999437332153,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Body_Frame', 'span'] minus world origin on (0.0, 0.0, 1.0)",
+        "source": "Apple 中国大陆官网 iPhone 18 Pro / 18 Pro Max 技术规格页 https://www.apple.com.cn/iphone-18-pro/specs/",
+        "status": "符合",
+        "delta": -5.626678472481217e-06,
+        "tolerance": 0.4
+      },
+      "width": {
+        "label": "机身宽度",
+        "expected": 78.0,
+        "unit": "mm",
+        "actual": 78.00000160932541,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Body_Frame', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+        "source": "Apple 中国大陆官网 iPhone 18 Pro / 18 Pro Max 技术规格页 https://www.apple.com.cn/iphone-18-pro/specs/",
+        "status": "符合",
+        "delta": 1.6093254089355469e-06,
+        "tolerance": 0.3
+      },
+      "thickness": {
+        "label": "机身厚度（含前玻璃，不含相机凸起）",
+        "expected": 8.75,
+        "unit": "mm",
+        "actual": 8.750000037252903,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Body_Frame', 'high'] minus ['Front_Glass', 'low'] on (0.0, 1.0, 0.0)",
+        "source": "Apple 中国大陆官网 iPhone 18 Pro / 18 Pro Max 技术规格页 https://www.apple.com.cn/iphone-18-pro/specs/",
+        "status": "符合",
+        "delta": 3.725290298461914e-08,
+        "tolerance": 0.15
+      },
+      "display_width": {
+        "label": "显示区宽度（按 1320 px / 460 ppi 估算）",
+        "expected": 72.9,
+        "unit": "mm",
+        "actual": 72.90000468492508,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Display_Panel', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+        "source": "Apple 中国大陆官网 iPhone 18 Pro / 18 Pro Max 技术规格页 https://www.apple.com.cn/iphone-18-pro/specs/",
+        "status": "未核",
+        "reason": "缺少同型号的直接标注或独立实测依据"
+      },
+      "display_height": {
+        "label": "显示区高度（按 2868 px / 460 ppi 估算）",
+        "expected": 158.4,
+        "unit": "mm",
+        "actual": 158.39999914169312,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Display_Panel', 'span'] minus world origin on (0.0, 0.0, 1.0)",
+        "source": "Apple 中国大陆官网 iPhone 18 Pro / 18 Pro Max 技术规格页 https://www.apple.com.cn/iphone-18-pro/specs/",
+        "status": "未核",
+        "reason": "缺少同型号的直接标注或独立实测依据"
+      },
+      "plateau_width": {
+        "label": "相机平台宽度",
+        "expected": 74.5,
+        "unit": "mm",
+        "actual": 74.50000196695328,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Camera_Plateau', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+        "source": "第三方镜头保护盖规格 74.5 x 45.7 mm（MAGEASY Lenz for iPhone 17）用于交叉核对平台外廓",
+        "status": "未核",
+        "reason": "缺少同型号的直接标注或独立实测依据"
+      },
+      "plateau_height": {
+        "label": "相机平台高度",
+        "expected": 45.7,
+        "unit": "mm",
+        "actual": 45.69999687373638,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Camera_Plateau', 'span'] minus world origin on (0.0, 0.0, 1.0)",
+        "source": "第三方镜头保护盖规格 74.5 x 45.7 mm（MAGEASY Lenz for iPhone 17）用于交叉核对平台外廓",
+        "status": "未核",
+        "reason": "缺少同型号的直接标注或独立实测依据"
+      },
+      "lens_outer_diameter": {
+        "label": "镜头金属圈外径",
+        "expected": 16.4,
+        "unit": "mm",
+        "actual": 16.399999149143696,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Lens_TL_Ring', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+        "source": "Apple 官网 iPhone 18 Pro 产品图（相机平台特写）",
+        "status": "未核",
+        "reason": "缺少同型号的直接标注或独立实测依据"
+      },
+      "lens_left_spacing": {
+        "label": "左侧两镜头中心距",
+        "expected": 19.4,
+        "unit": "mm",
+        "actual": 19.40000057220459,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Lens_TL_Ring', 'mid'] minus ['Lens_BL_Ring', 'mid'] on (0.0, 0.0, 1.0)",
+        "source": "Apple 官网 iPhone 18 Pro 产品图（相机平台特写）",
+        "status": "未核",
+        "reason": "缺少同型号的直接标注或独立实测依据"
+      },
+      "lens_columns_spacing": {
+        "label": "左列与中间镜头中心横向距",
+        "expected": 19.0,
+        "unit": "mm",
+        "actual": 19.000000087544322,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Lens_TL_Ring', 'mid'] minus ['Lens_MID_Ring', 'mid'] on (1.0, 0.0, 0.0)",
+        "source": "Apple 官网 iPhone 18 Pro 产品图（相机平台特写）",
+        "status": "未核",
+        "reason": "缺少同型号的直接标注或独立实测依据"
+      },
+      "island_width": {
+        "label": "灵动岛宽度（按面积缩小 35% 估算，未核）",
+        "expected": 17.0,
+        "unit": "mm",
+        "actual": 17.000000923871994,
+        "actual_unit": "mm",
+        "evidence": "evaluated mesh ['Dynamic_Island', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+        "source": "Apple Newsroom 2026-09-09 https://www.apple.com/ng/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
+        "status": "未核",
+        "reason": "缺少同型号的直接标注或独立实测依据"
+      }
+    },
+    "counts": {
+      "符合": 3,
+      "偏差": 0,
+      "未核": 8
+    },
+    "layout": {
+      "status": "未核",
+      "frame": "Body_Frame",
+      "checks": [
+        {
+          "part": "Lens_TL_Ring",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "status": "未核"
+        },
+        {
+          "part": "Lens_MID_Ring",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "status": "未核"
+        },
+        {
+          "part": "Lens_BL_Ring",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "status": "未核"
+        },
+        {
+          "part": "Lens_TL_Ring",
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "status": "未核"
+        },
+        {
+          "part": "Lens_MID_Ring",
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "status": "未核"
+        },
+        {
+          "part": "Lens_BL_Ring",
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "status": "未核"
+        }
+      ]
+    }
+  }
+}

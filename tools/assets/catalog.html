@@ -1,0 +1,68 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blender Pro for TRAE · CC0 素材库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f9fb;color:#1b2637;font:15px/1.6 system-ui,sans-serif}
+header,main,footer{max-width:1490px;margin:auto;padding:0 4vw}header{padding-top:34px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.03em}.logo i{display:block;width:23px;height:23px;background:#f67843;transform:rotate(30deg);border-radius:5px;box-shadow:inset -6px -5px #d65128}.logo span{margin-left:auto;color:#687487;font-size:13px;font-weight:500}
+h1{font-size:clamp(30px,4vw,52px);letter-spacing:-.04em;margin:30px 0 5px;line-height:1.25}p{margin:10px 0 24px;color:#586577}
+form,nav,.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+input,button,select{color:inherit;border:1px solid #d9dfe6;font:inherit;border-radius:9px;background:white;padding:10px 16px;cursor:pointer}
+input{flex:1;min-width:245px;cursor:text}nav{margin:18px 0 22px}nav button{border-radius:40px;font-size:14px;padding:7px 16px}
+button.active{background:#192537;color:white;border-color:#192537}button:hover:not(:disabled){border-color:#f67843}
+button:disabled{opacity:.38;cursor:default}
+#stats{font-size:14px;color:#586577;margin-left:auto}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(184px,1fr));gap:16px}
+article{min-width:0;background:white;border:1px solid #e2e6ed;border-radius:15px;overflow:hidden}
+figure{margin:0;background:linear-gradient(145deg,#f3f5f8,#e9eef4);display:grid;place-items:center;aspect-ratio:1.4}
+img{width:64%;max-width:160px;object-fit:contain;filter:drop-shadow(0 10px 8px #23304a14)}
+section{padding:12px 14px}small{font-size:12px;color:#6b7583}b{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+code{font-size:11px;color:#55657b;overflow-wrap:anywhere}section button{padding:3px 8px;font-size:12px}
+a{color:#52657d;font-size:12px;text-decoration-thickness:1px;text-underline-offset:3px}
+.bar{justify-content:space-between;margin-top:12px}footer{display:flex;align-items:center;justify-content:center;gap:22px;padding-block:30px}dialog{border:none;border-radius:16px;max-width:min(90vw,560px);padding:26px}dialog::backdrop{background:#08152e80}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr);gap:8px}section{padding:10px}#stats{margin-left:0}select{width:100%}.logo span{font-size:11px}nav button{padding:6px 10px}}
+</style>
+<header><div class="logo"><i></i>Blender Pro <span>CC0 1.0　 /　离线目录</span></div>
+<h1>建模素材库</h1><p>在 Blender 的资产浏览器里拖入模型、材质和环境光。也可复制 ID，在 TRAE 中按编号调用。</p>
+<form onsubmit="return false"><input type="search" id="q" aria-label="搜索" placeholder="搜索中文标签、英文名称或 ID，如 松树、椅子、Metal"><select id="group" aria-label="选择分类"></select><button type="button" id="help">使用说明</button></form>
+<nav id="nav"><span id="stats"></span></nav></header><main><div class="grid" id="grid"></div></main>
+<footer><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></footer>
+<dialog id="info"><b>把素材加入工作流</b><p>请先解压整包。在 Blender 偏好设置的「文件路径 → 资产库」添加本页所在的目录，再打开资产浏览器选择该库。可按卡片上的分类和英文名查找。</p><p>TRAE CN 安装 0.8.0 扩展后，运行「Blender Pro for TRAE: 检索建模素材」，选择同目录的 assets.json，粘贴素材 ID。选中条目后，把指令发给已连接 Blender 的对话。</p><p>模型尺寸显示源文件的 Blender 单位，使用前请核对比例。模型缩略图来自上游，材质球为棚拍预览，镜面球展示环境反射。</p><button onclick="this.parentElement.close()">知道了</button></dialog>
+<script>
+const items=/*ROWS*/;
+const el=id=>document.getElementById(id),q=el('q'),group=el('group');
+const labels={all:'全部',collection:'模型',material:'PBR 材质',world:'HDRI 环境光'};
+let kind='all',page=0;
+const limit=48;
+for(const [key,title] of Object.entries(labels)){
+ const b=document.createElement('button');b.dataset.kind=key;b.textContent=title+'  '+items.filter(x=>key==='all'||x.kind===key).length;
+ b.onclick=()=>{kind=key;groups();refresh()};el('nav').insertBefore(b,el('stats'));
+}
+function groups(){group.replaceChildren(new Option('全部分类',''));for(const s of [...new Set(items.filter(x=>kind==='all'||x.kind===kind).map(x=>x.group))].sort((a,b)=>a.localeCompare(b,'zh')))group.add(new Option(s,s))}
+function card(item){
+ const a=document.createElement('article');
+ a.innerHTML='<figure><img loading="lazy"></figure><section><small></small><b></b><code></code><div class="bar"><a rel="noopener noreferrer" target="_blank"></a><button>复制 ID</button></div></section>';
+ const get=s=>a.querySelector(s);
+ get('img').src='data:image/webp;base64,'+item.thumb;get('img').alt=item.label;
+ get('small').textContent=item.group+(item.animated?' · 含动画':'');
+ get('b').textContent=item.label;get('b').title=item.label;
+ get('code').textContent=item.id;
+ a.title=[item.file,...item.tags,item.size?.join(' × ')].filter(Boolean).join(' · ');
+ get('a').textContent=item.author+' ↗';get('a').href=item.source;
+ get('button').onclick=async e=>{const btn=e.currentTarget;try{await navigator.clipboard.writeText(item.id);btn.textContent='已复制';setTimeout(()=>btn.textContent='复制 ID',1200)}catch{prompt('复制素材 ID',item.id)}};
+ return a;
+}
+function render(){
+ const tokens=q.value.trim().toLowerCase().split(/\s+/);
+ const filtered=items.filter(x=>(kind==='all'||x.kind===kind)&&(!group.value||x.group===group.value)&&tokens.every(k=>[x.group,x.id,x.label,x.author,...x.tags].join(' ').toLowerCase().includes(k)));
+ const pages=Math.max(1,Math.ceil(filtered.length/limit));
+ el('grid').replaceChildren(...filtered.slice(page*limit,(page+1)*limit).map(card));
+ if(!filtered.length)el('grid').textContent='没有匹配项，试试其他分类或关键词。';
+ el('stats').textContent=filtered.length.toLocaleString()+' 项匹配';
+ el('page').textContent=(page+1)+' / '+pages;el('prev').disabled=page===0;el('next').disabled=page+1>=pages;
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.kind===kind));
+}
+function refresh(){page=0;render()}
+q.oninput=group.onchange=refresh;el('help').onclick=()=>el('info').showModal();
+el('prev').onclick=()=>{page--;render();scrollTo(0,0)};el('next').onclick=()=>{page++;render();scrollTo(0,0)};
+groups();render()
+</script></html>

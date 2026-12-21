@@ -1,0 +1,98 @@
+{
+  "subject": "广州花城广场",
+  "checked": "2026-12-18",
+  "sources": {
+    "site": "https://www.gdfao.gov.cn/zwgk/zdly/gzscfd/content/post_1333472.html",
+    "axis": "https://www.thnet.gov.cn/attachment/7/7825/7825985/10291286.pdf#page=158",
+    "culture": "https://jzcz.cbpt.cnki.net/portal/journal/portal/client/paperRank_list/type_yinyong?number=&pageNum=35&year=",
+    "river": "https://jyj.gz.gov.cn/attachment/7/7066/7066301/8125094.pdf#page=10",
+    "towers": "https://www.thnet.gov.cn/thdt/mtjj/content/post_10602552.html",
+    "shape": "https://www.gzci.net/GroupBusiness/info.aspx?itemid=104&lcid=7",
+    "size": "https://news.dayoo.com/gzrbrmt/202508/06/170614_54857800.htm"
+  },
+  "checks": [
+    {
+      "id": "axis",
+      "label": "主广场延伸方向",
+      "expected": "南北向",
+      "source": "axis"
+    },
+    {
+      "id": "shape",
+      "label": "主广场轮廓",
+      "expected": "宝瓶状",
+      "source": "shape"
+    },
+    {
+      "id": "length",
+      "label": "南北长约",
+      "expected": 1500,
+      "unit": "米",
+      "tolerance": 100,
+      "source": "size"
+    },
+    {
+      "id": "width",
+      "label": "最宽处约",
+      "expected": 340,
+      "unit": "米",
+      "tolerance": 25,
+      "source": "size"
+    },
+    {
+      "id": "island",
+      "label": "海心沙相对广场",
+      "expected": "南侧",
+      "source": "site"
+    },
+    {
+      "id": "tower",
+      "label": "广州塔相对珠江",
+      "expected": "南岸",
+      "source": "river"
+    },
+    {
+      "id": "ifc",
+      "label": "国际金融中心",
+      "expected": "西侧",
+      "source": "towers"
+    },
+    {
+      "id": "ctf",
+      "label": "周大福金融中心",
+      "expected": "东侧",
+      "source": "towers"
+    },
+    {
+      "id": "ratio",
+      "label": "东塔与西塔高度比",
+      "expected": 1.205,
+      "tolerance": 0.05,
+      "source": "towers"
+    },
+    {
+      "id": "opera",
+      "label": "广州大剧院",
+      "expected": "西侧",
+      "source": "culture"
+    },
+    {
+      "id": "museum",
+      "label": "广东省博物馆",
+      "expected": "东侧",
+      "source": "culture"
+    },
+    {
+      "id": "library",
+      "label": "广州图书馆",
+      "expected": "东侧",
+      "source": "culture"
+    },
+    {
+      "id": "garden",
+      "label": "可辨认的景观设施",
+      "expected": "浮岛湖、栈道、喷泉",
+      "source": "site"
+    }
+  ]
+}

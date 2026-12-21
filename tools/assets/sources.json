@@ -1,0 +1,250 @@
+{
+  "repository": "https://github.com/Hidencod/tge-assets.git",
+  "commit": "910146fb1a9e598f9eafd3bf0fa6ef8294d5f693",
+  "surfaces": {
+    "Wood049": {
+      "url": "https://ambientcg.com/get?file=Wood049_1K-JPG.zip",
+      "sha256": "74ec51bcf5ddfc2e9af6205dc5cbcc90ad51c22117e013ff8b1c7258f8ecbc69"
+    },
+    "Wood051": {
+      "url": "https://ambientcg.com/get?file=Wood051_1K-JPG.zip",
+      "sha256": "debf3d60f69a09c30613dc95a94da49c8116160ab8a29f77ac8e32cc33f1a1c3"
+    },
+    "Wood062": {
+      "url": "https://ambientcg.com/get?file=Wood062_1K-JPG.zip",
+      "sha256": "abd8b27b50b3f7e4b41abb15729a6c86736c9a48d69af755bb8772639a57bc28"
+    },
+    "Wood067": {
+      "url": "https://ambientcg.com/get?file=Wood067_1K-JPG.zip",
+      "sha256": "d79b1224e1bf4e9e54684c61d432af423dae7b20d5d22b31642e1e01d1485b24"
+    },
+    "WoodFloor040": {
+      "url": "https://ambientcg.com/get?file=WoodFloor040_1K-JPG.zip",
+      "sha256": "c83a01f1733f2a1f6e95ad6703689eb12fe259e77245d4c0a5652728d07c87cb"
+    },
+    "WoodFloor051": {
+      "url": "https://ambientcg.com/get?file=WoodFloor051_1K-JPG.zip",
+      "sha256": "3f493484eab1ec5e1c466b90e515003b286fc6d7f84ff8ff6485900bfc26cef5"
+    },
+    "Planks012": {
+      "url": "https://ambientcg.com/get?file=Planks012_1K-JPG.zip",
+      "sha256": "250b8a2e770342e761d55361ae664b76db07a4ad8aaa5248cafdb64c6e9075d5"
+    },
+    "Bark006": {
+      "url": "https://ambientcg.com/get?file=Bark006_1K-JPG.zip",
+      "sha256": "2eba78074c48f3c718d11b355e02b702ded71c2e2d191d34960f178ad917d3ab"
+    },
+    "Bark012": {
+      "url": "https://ambientcg.com/get?file=Bark012_1K-JPG.zip",
+      "sha256": "6e26e4c24fe53cf564909b371afbfc84041d9077f39bf8eb4ae16951df1c4763"
+    },
+    "Metal032": {
+      "url": "https://ambientcg.com/get?file=Metal032_1K-JPG.zip",
+      "sha256": "9e4f363905a647958c273154fa125d2a6440892d0e583f9b3af24bb08b5afc3c"
+    },
+    "Metal034": {
+      "url": "https://ambientcg.com/get?file=Metal034_1K-JPG.zip",
+      "sha256": "f5b6324dc99379d21b696eb19f332bce89dacdfe8a9dbcb6938ba5fbc53db6bb"
+    },
+    "Metal036": {
+      "url": "https://ambientcg.com/get?file=Metal036_1K-JPG.zip",
+      "sha256": "298a644a2968fd3701e3cf38eb9dd8231d9184320dfe9d631db833c303cd867e"
+    },
+    "MetalPlates006": {
+      "url": "https://ambientcg.com/get?file=MetalPlates006_1K-JPG.zip",
+      "sha256": "0b7d3736bf76103f158bc2f550e28b54a2ea9ba553c9253ac172eca3bafb02b5"
+    },
+    "Rust004": {
+      "url": "https://ambientcg.com/get?file=Rust004_1K-JPG.zip",
+      "sha256": "ffb700094aa35ad150da75b94db8b7f014c61b66932461c7777fdc9e566053e3"
+    },
+    "CorrugatedSteel002": {
+      "url": "https://ambientcg.com/get?file=CorrugatedSteel002_1K-JPG.zip",
+      "sha256": "862b07f01ea0c285c7e23d80329b43146e7c0c3c642399886fd8d3a93bdddd98"
+    },
+    "Plastic010": {
+      "url": "https://ambientcg.com/get?file=Plastic010_1K-JPG.zip",
+      "sha256": "46a2504dbef278475b85c846713804a36823c7151cb79c90728d5c6eab283a19"
+    },
+    "Leather001": {
+      "url": "https://ambientcg.com/get?file=Leather001_1K-JPG.zip",
+      "sha256": "8d3ac9280bec6a1e1e5384b93e5130414a085033290dde305bacaddd0aa6b96a"
+    },
+    "Leather004": {
+      "url": "https://ambientcg.com/get?file=Leather004_1K-JPG.zip",
+      "sha256": "edffeca90b6df73a1182dea1ee3f7904e16d6a9ef2c7aaea41d2668a553d34b0"
+    },
+    "Leather008": {
+      "url": "https://ambientcg.com/get?file=Leather008_1K-JPG.zip",
+      "sha256": "4a4357afdeb082d8c1751d45f4b281bca580a0b327fa07a9f0ef9963e1019a18"
+    },
+    "Fabric029": {
+      "url": "https://ambientcg.com/get?file=Fabric029_1K-JPG.zip",
+      "sha256": "bbb083cc11e668a87d1639b516621fbe3f51b7c0d619a44bf4d6e6aa8ac2d6a4"
+    },
+    "Fabric031": {
+      "url": "https://ambientcg.com/get?file=Fabric031_1K-JPG.zip",
+      "sha256": "66a14ac501a3c238be3fca856415fc02a9e6e061478632fb597d14df8d003b92"
+    },
+    "Fabric041": {
+      "url": "https://ambientcg.com/get?file=Fabric041_1K-JPG.zip",
+      "sha256": "4597421c2bca4ed743d6f96af5efd6f4f93dec725b7b4a9c1ec8cd98d5a3f122"
+    },
+    "Paper001": {
+      "url": "https://ambientcg.com/get?file=Paper001_1K-JPG.zip",
+      "sha256": "5be094ffad8a6343ed96ec728e6eda3d84ae542cd2b16c32bc2ad67bb57a0013"
+    },
+    "Cardboard001": {
+      "url": "https://ambientcg.com/get?file=Cardboard001_1K-JPG.zip",
+      "sha256": "59c1f49dcac80ece23a95b4445127a4d56e3e05b9ffd0b051fd793bb2afc2230"
+    },
+    "Marble006": {
+      "url": "https://ambientcg.com/get?file=Marble006_1K-JPG.zip",
+      "sha256": "21328b7123f40fd49842d8f8934048033445ac248ec60fe75ccb5eae3b3ea774"
+    },
+    "Marble012": {
+      "url": "https://ambientcg.com/get?file=Marble012_1K-JPG.zip",
+      "sha256": "b04384c6d49ce73baeb70db7ea4abfe9948fc9b74b9fd92c3766970662bf2c43"
+    },
+    "Tiles074": {
+      "url": "https://ambientcg.com/get?file=Tiles074_1K-JPG.zip",
+      "sha256": "28a40cb36d3c265f17c798c52aa3ea7cdcb8c949b80c49692b0a855e9637c677"
+    },
+    "Tiles093": {
+      "url": "https://ambientcg.com/get?file=Tiles093_1K-JPG.zip",
+      "sha256": "b3e67d4c5454610f1aa7108fcdae2100ff0281494abae018730a7245103f56f4"
+    },
+    "Tiles107": {
+      "url": "https://ambientcg.com/get?file=Tiles107_1K-JPG.zip",
+      "sha256": "ec41de6439d087cbd4b88ecd373cf240206715a3b3e022c0d556f9eb677940d0"
+    },
+    "Bricks037": {
+      "url": "https://ambientcg.com/get?file=Bricks037_1K-JPG.zip",
+      "sha256": "f568b3da9ab9585ccc76ace25de0cd03bbfda79c8ec1d0dec51aa198453ce1ae"
+    },
+    "Bricks059": {
+      "url": "https://ambientcg.com/get?file=Bricks059_1K-JPG.zip",
+      "sha256": "847dd2e4932563bbb67fdc2bad3cc08db72d74b3e81d242f31b663d8a3ea744b"
+    },
+    "PaintedPlaster014": {
+      "url": "https://ambientcg.com/get?file=PaintedPlaster014_1K-JPG.zip",
+      "sha256": "064347e8cb994ea8b4e1b504883f98917b00a8170d81d01ad39d6ad161cdcf02"
+    },
+    "PaintedPlaster017": {
+      "url": "https://ambientcg.com/get?file=PaintedPlaster017_1K-JPG.zip",
+      "sha256": "bae0380d82b6ccac8943b4980417cb3c9de5c896218339c108056f1dfb8e886c"
+    },
+    "Concrete034": {
+      "url": "https://ambientcg.com/get?file=Concrete034_1K-JPG.zip",
+      "sha256": "5839d284d94ffb8d2a56df742ec522b13dd311c52dbd42b8fd33f0409ceedb81"
+    },
+    "Concrete046": {
+      "url": "https://ambientcg.com/get?file=Concrete046_1K-JPG.zip",
+      "sha256": "72bf4321acbb39ddbc3b786f5996813b2a3cede12efefb47955e97ea9668985b"
+    },
+    "Concrete048": {
+      "url": "https://ambientcg.com/get?file=Concrete048_1K-JPG.zip",
+      "sha256": "af13b985a7a72c89f2a8e0c8ef5651a8f13126bf792b5ca5f6a0861712156df6"
+    },
+    "PavingStones036": {
+      "url": "https://ambientcg.com/get?file=PavingStones036_1K-JPG.zip",
+      "sha256": "91223aa46aa4275bb30df310fba788d8bfb740f2b1e9796ac0eb9a14f367e9ce"
+    },
+    "PavingStones092": {
+      "url": "https://ambientcg.com/get?file=PavingStones092_1K-JPG.zip",
+      "sha256": "4e2fb75243e38de8c23cc7740f2ef34ff933f30994590b221631b13167feedf5"
+    },
+    "Asphalt012": {
+      "url": "https://ambientcg.com/get?file=Asphalt012_1K-JPG.zip",
+      "sha256": "c077e5d1b21a4333829bb655043ee6a45ddcf82fef850528f91f4305ac11193d"
+    },
+    "Rock030": {
+      "url": "https://ambientcg.com/get?file=Rock030_1K-JPG.zip",
+      "sha256": "2fd0bc2d214e2487c19062ed0798a85dd135b41cfc12bbaed42d5acae238f989"
+    },
+    "Rock051": {
+      "url": "https://ambientcg.com/get?file=Rock051_1K-JPG.zip",
+      "sha256": "036c5c18beb3c63cca9411c898d3a42a6a0dd923b5672ee35b021cd81b888aa9"
+    },
+    "Ground037": {
+      "url": "https://ambientcg.com/get?file=Ground037_1K-JPG.zip",
+      "sha256": "4e69db2b7251b1736fa70fe6fe4ab80d64bd220117dd5dd4c7caaead51c2574e"
+    },
+    "Ground054": {
+      "url": "https://ambientcg.com/get?file=Ground054_1K-JPG.zip",
+      "sha256": "b325ec2f167dce95a0fabc61a2104641288cf20915419578c3efdb46200c563e"
+    },
+    "Grass001": {
+      "url": "https://ambientcg.com/get?file=Grass001_1K-JPG.zip",
+      "sha256": "902f447a64171c8099589642d5bf2d1d6e52c40e94d957eb78eae722084b0cfb"
+    },
+    "Grass004": {
+      "url": "https://ambientcg.com/get?file=Grass004_1K-JPG.zip",
+      "sha256": "4b63495f459db8481f4d5144e4e9069345c81cf898cc71f2216f5dd3bb344469"
+    },
+    "Snow004": {
+      "url": "https://ambientcg.com/get?file=Snow004_1K-JPG.zip",
+      "sha256": "8d954173843674de72662459d79dbaa145e8562ede541f457c8460724a8d67e3"
+    },
+    "autumn_field": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/autumn_field_1k.hdr",
+      "sha256": "449f471f638fb26452e4384653884e2f7898270dfb00b832ad31e5e6b1e85b5b"
+    },
+    "courtyard": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/courtyard_1k.hdr",
+      "sha256": "aa4197f6136a70ea01eca5dadb0cca70633557f1ed98e2599917019e03d94526"
+    },
+    "forest_slope": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/forest_slope_1k.hdr",
+      "sha256": "926a6bb81897919b2924f42407162b8d54be91eab2da3fe7fe19daf308cfa09a"
+    },
+    "kloofendal_48d_partly_cloudy": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_1k.hdr",
+      "sha256": "5477b7dbb2aea4a6947cb36b96339c119f90bf36a03b039af3254b5e6a22896d"
+    },
+    "poly_haven_studio": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/poly_haven_studio_1k.hdr",
+      "sha256": "dfc8505761018d644997a803f332339328af2b53e82023fb3bec37cefdf43b83"
+    },
+    "potsdamer_platz": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/potsdamer_platz_1k.hdr",
+      "sha256": "7afe4c2f9700ee78c7477c53fa355463d7dda1fdede401432d6b5f9ff0a95696"
+    },
+    "rogland_clear_night": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/rogland_clear_night_1k.hdr",
+      "sha256": "3cc2486bdf545b1b3358ba8f2fa1ebb13211d2c6b45a376f39b8d3217ec7c028"
+    },
+    "spruit_sunrise": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/spruit_sunrise_1k.hdr",
+      "sha256": "38199a31e945906f6778431e989256a92d9d78b0cfc0f902accad9f5244bf50f"
+    },
+    "studio_country_hall": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_country_hall_1k.hdr",
+      "sha256": "3e5b7ed89e94b0d5ab5c2e5fd8012a9c89503f10a5690e35481553b0dc802026"
+    },
+    "studio_garden": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_garden_1k.hdr",
+      "sha256": "98a54e535dcae3f4a4859b151432ae17eacfd0f14412439717acdabf86fa0f8b"
+    },
+    "studio_small_02": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_02_1k.hdr",
+      "sha256": "1ec7cfe51434ccd68b559c7bb0e6752678e9bcaefe2fc88ab9e1d9345b60ea14"
+    },
+    "studio_small_03": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_03_1k.hdr",
+      "sha256": "30933d55e45f0795daf49f3cbefbe0e5ebcb821ee04fb0a2818c02ffc3938817"
+    },
+    "studio_small_08": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_08_1k.hdr",
+      "sha256": "f6a989f89432eb4eee3191364a9c1ceed195c4ec3544173a3c04fd96cb91d0ba"
+    },
+    "studio_small_09": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_09_1k.hdr",
+      "sha256": "e7cfda5f4e98e623db12b8bfd0184e048488e4855d9c83e2751fb44a32e80c45"
+    },
+    "venice_sunset": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/venice_sunset_1k.hdr",
+      "sha256": "92fe2b29b1957828fb8925a57633540bbba5bf380d9285ed553443e834249352"
+    }
+  }
+}

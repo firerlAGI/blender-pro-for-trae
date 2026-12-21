@@ -1,0 +1,139 @@
+{
+  "subject": "iPhone 18 Pro Max",
+  "scope": "按苹果技术规格和配件工程图核对外观。取毫米，工程图精度优先。公差为本次建模评审自定。主题为通用机型，地区特有 SIM 卡槽不纳入。",
+  "checked": "2026-12-18",
+  "sha256": "4c259067da78bece75ba1e088d51027d31e679703dccd8b9108449dd6b176473",
+  "checks": {
+    "length": {
+      "label": "机身高度",
+      "expected": 163.43,
+      "unit": "mm",
+      "actual": 163.0,
+      "actual_unit": "mm",
+      "evidence": "Titanium Frame 沿机身长轴的极值差",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": -0.4300000000000068,
+      "tolerance": 0.5
+    },
+    "width": {
+      "label": "机身宽度",
+      "expected": 77.98,
+      "unit": "mm",
+      "actual": 78.0,
+      "actual_unit": "mm",
+      "evidence": "Titanium Frame 横向极值差，排除按键",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 0.01999999999999602,
+      "tolerance": 0.5
+    },
+    "depth": {
+      "label": "机身厚度",
+      "expected": 8.75,
+      "unit": "mm",
+      "actual": 8.75,
+      "actual_unit": "mm",
+      "evidence": "Front Glass 至 Back Glass 两个外表面，排除 UI 和装饰物",
+      "source": "https://www.apple.com.cn/iphone-18-pro/specs/",
+      "status": "符合",
+      "delta": 0.0,
+      "tolerance": 0.3
+    },
+    "plateau": {
+      "label": "相机平台高出后盖",
+      "expected": 2.78,
+      "unit": "mm",
+      "actual": 0.845,
+      "actual_unit": "mm",
+      "evidence": "Camera Plateau 的外表面到后盖",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": -1.9349999999999998,
+      "tolerance": 0.3
+    },
+    "glass": {
+      "label": "镜头玻璃高出平台",
+      "expected": 2.11,
+      "unit": "mm",
+      "actual": 1.334,
+      "actual_unit": "mm",
+      "evidence": "三枚镜头玻璃各自最高点的平均值减去平台表面，排除金属环",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": -0.7759999999999998,
+      "tolerance": 0.3
+    },
+    "lenses": {
+      "label": "后置摄像头",
+      "expected": 3,
+      "unit": "个",
+      "actual": 3,
+      "actual_unit": "个",
+      "evidence": "按独立镜头玻璃中心去重，排除传感器和闪光灯",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 0,
+      "tolerance": 0
+    },
+    "layout": {
+      "label": "背视三摄组在左上、闪光灯在右上",
+      "expected": true,
+      "unit": null,
+      "actual": false,
+      "actual_unit": null,
+      "evidence": "从背面看，画面左边为正 X。按三摄中心的平均横坐标判别整组方位，单个镜头的横坐标 [-23.3, -23.3, -8.1]，闪光灯横坐标 18.2 毫米。",
+      "source": "https://support.apple.com/guide/iphone/iphone-18-pro-max-iphbr22k8rnysnm/ios",
+      "status": "偏差"
+    },
+    "flash": {
+      "label": "闪光灯直径",
+      "expected": 6.9,
+      "unit": "mm",
+      "actual": 7.44,
+      "actual_unit": "mm",
+      "evidence": "Flash Lens 可见发光面横径，排除外框",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": 0.54,
+      "tolerance": 0.5
+    },
+    "controls": {
+      "label": "两侧控制键总数",
+      "expected": 5,
+      "unit": "个",
+      "actual": 5,
+      "actual_unit": "个",
+      "evidence": "侧边可辨认的独立控制件位置，合并键帽与边框。Action Button, Volume Up Button, Volume Down Button, Side Button, Camera Control Glass",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 0,
+      "tolerance": 0
+    },
+    "island": {
+      "label": "屏幕顶部灵动岛",
+      "expected": true,
+      "unit": null,
+      "actual": true,
+      "actual_unit": null,
+      "evidence": "Dynamic Island 与局部复拍相互核对，仅判断有无外观",
+      "source": "https://www.apple.com.cn/iphone-18-pro/specs/",
+      "status": "符合"
+    },
+    "port": {
+      "label": "底边有 USB-C 接口造型",
+      "expected": true,
+      "unit": null,
+      "actual": true,
+      "actual_unit": null,
+      "evidence": "USB-C Port 与局部复拍相互核对，仅判断有无外观",
+      "source": "https://www.apple.com.cn/iphone-18-pro/specs/",
+      "status": "符合"
+    }
+  },
+  "counts": {
+    "符合": 7,
+    "偏差": 4,
+    "未核": 0
+  }
+}

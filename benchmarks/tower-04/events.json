@@ -1,0 +1,258 @@
+[
+  {
+    "group": "A",
+    "prompt": "/blender 做一个广州塔",
+    "model": "deepseek-v4.1-flash-1214",
+    "seconds": 322.53,
+    "start": "2026-12-18T09:29:11.023582+00:00",
+    "stop": "2026-12-18T09:34:33.549686+00:00",
+    "calls": [
+      {
+        "elapsed": 3.15,
+        "tool": "Skill"
+      },
+      {
+        "elapsed": 6.95,
+        "tool": "mcp__mcp_plugin_blender_blender__get_addon_status"
+      },
+      {
+        "elapsed": 7.0,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 17.91,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 64.64,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 112.38,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 148.94,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 151.76,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 166.43,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 169.61,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 173.1,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 175.07,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 202.36,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 204.42,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 253.36,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 255.79,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 270.66,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 277.71,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 280.25,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 291.0,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 293.54,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 305.32,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 308.36,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      }
+    ],
+    "objects_start": 0,
+    "objects_end": 43,
+    "sha256": "bc3909d30d2962461175b97519012061a32812f8b5c1f5ea694d9a0ddd5b6b19",
+    "source": [
+      "captured.blend"
+    ]
+  },
+  {
+    "group": "B",
+    "prompt": "/blender-art-studio 做一个广州塔",
+    "model": "deepseek-v4.1-flash-1214",
+    "seconds": 371.83,
+    "start": "2026-12-18T09:29:11.023676+00:00",
+    "stop": "2026-12-18T09:35:22.850659+00:00",
+    "calls": [
+      {
+        "elapsed": 2.88,
+        "tool": "Skill"
+      },
+      {
+        "elapsed": 4.47,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 4.76,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 7.3,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 9.38,
+        "tool": "mcp__mcp_plugin_blender_blender__get_addon_status"
+      },
+      {
+        "elapsed": 9.38,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 11.63,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 13.95,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 14.29,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 64.97,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 70.41,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 77.36,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 84.96,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 94.84,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 104.0,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 117.4,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 186.12,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 224.36,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 227.61,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 235.74,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 245.09,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 252.15,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 282.14,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 308.67,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 318.26,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 324.45,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 330.45,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 335.78,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 343.36,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 347.71,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 354.4,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 357.91,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 361.49,
+        "tool": "Read"
+      }
+    ],
+    "objects_start": 0,
+    "objects_end": 17,
+    "sha256": "ed92600a850d90e086e350670474019cc27caa014fe403134ec6fe4f2f4d5c4a",
+    "source": [
+      "canton_tower.blend"
+    ]
+  }
+]

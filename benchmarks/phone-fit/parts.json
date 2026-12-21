@@ -1,0 +1,44 @@
+{
+  "Study": {
+    "frame": "Chassis",
+    "front": "OLED",
+    "back": "Back glass",
+    "bump": "Chassis",
+    "glass": [
+      "C1 Sapphire",
+      "C2 Sapphire",
+      "C3 Sapphire"
+    ],
+    "flash": "Flash",
+    "keys": [
+      "Action",
+      "Volume +",
+      "Volume -",
+      "Side",
+      "Camera control"
+    ],
+    "island": "Dynamic Island",
+    "port": "USB-C liner"
+  },
+  "Trial": {
+    "frame": "Body_Frame",
+    "front": "Front_Glass",
+    "back": "Back_Glass",
+    "bump": "Camera_Plateau",
+    "glass": [
+      "Lens_TL_GlassOuter",
+      "Lens_BL_GlassOuter",
+      "Lens_MID_GlassOuter"
+    ],
+    "flash": "Flash_Lens",
+    "keys": [
+      "Button_Action",
+      "Button_Volume_Up",
+      "Button_Volume_Down",
+      "Side_Button",
+      "Camera_Control"
+    ],
+    "island": "Dynamic_Island",
+    "port": "Port_USBC_Tongue"
+  }
+}

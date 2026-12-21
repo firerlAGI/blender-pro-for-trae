@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>复古收音机 · Blender Pro for TRAE</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f2;color:#212728;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{max-width:1220px;margin:auto;padding:36px 4% 60px}header,nav,.top,.label{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font:600 12px ui-monospace,monospace;letter-spacing:1.2px;color:#305e55;padding-bottom:18px;border-bottom:1px solid #c8cdc7}h1{font-size:clamp(25px,4vw,42px);letter-spacing:-1px;margin:22px 0 6px}p{margin:6px 0 12px}small,footer{color:#626c68;font-size:14px}button{font:inherit;font-size:14px;border-radius:7px;border:1px solid #c9cdc8;padding:6px 14px;background:none;cursor:pointer;color:inherit}button[aria-pressed=true]{background:#215c4f;border-color:#215c4f;color:white}button:hover{box-shadow:inset 0 0 0 1px #215c4f}nav{margin:26px 0 16px}#angles{display:flex;gap:6px;flex-wrap:wrap}#pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}article{border:1px solid #d8dcd6;border-radius:12px;overflow:hidden;background:#edece6}.label{padding:14px 20px 0}.label b{font-size:17px}.label span{font:13px monospace;color:#626c68}img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain}h2{margin:28px 0 8px;font-size:20px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}td,th{text-align:right;padding:9px 4px;border-bottom:1px solid #d8dcd6;width:30%}td:first-child,th:first-child{text-align:left;width:40%}th{color:#215c4f}.note{background:#e5ede8;border-left:3px solid #215c4f;padding:14px 18px;margin-top:20px}details{padding:12px 0;border-top:1px solid #d8dcd6;margin-top:22px}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;font:14px/1.7 inherit}footer{margin-top:16px}.hidden{display:none}@media(max-width:650px){main{padding:20px 3%}#pair{gap:5px}.label{padding:9px 7px 0}.label b{font-size:13px}.label span{display:none}button{padding:5px 9px}body,table{font-size:14px}}
+</style>
+<main>
+<header><span>BLENDER PRO &nbsp; / &nbsp; TRAE CN</span><span>01 &nbsp; · &nbsp; 2026.12.17</span></header>
+<h1>复古收音机白模对照</h1>
+<small>TRAE CN 3.4.37　·　DeepSeek V4.1 Flash 1214（请求模型）　·　Blender 4.5.3 LTS　·　每组 1 件</small>
+<nav><div id="angles"></div><button id="blind" aria-pressed="false">随机隐藏组别</button></nav>
+<div id="pair"><article><div class="label"><b></b><span></span></div><img alt=""></article>
+<article><div class="label"><b></b><span></span></div><img alt=""></article></div>
+<div id="results">
+<div class="note" id="finding"></div>
+<h2>建模与网格检查</h2>
+<table><thead><tr><th>指标</th><th>官方</th><th>官方 + Pro</th></tr></thead><tbody></tbody></table>
+<p id="audit"></p>
+<small>统计可见网格求值后的三角面，曲线等对象另列。网格检查按 render 预设执行，未检查 UV。通过只表示本次未发现阻断项。三角面数量和零件数量都不能单独衡量美感。</small>
+<h2>如何复测</h2>
+<p>两组使用同一台机器、同一份题目、不同的空场景与 TRAE CN 新会话。官方 Blender 1.0.6 负责两组操作，MCP 版本 2.2.4。Pro 0.2.0 的命令生成隔离项目，仅 B 项目附带美术技能。题目按名称请求技能，无需填写技能路径。</p>
+<p>每组最多执行 4 次代码、预览 2 次。独立进程重新打开保存文件，统一灰模、三点布光和正交视角。按各模型边界适配画幅，同一件在五个视角间保持比例。画面不能用于比较绝对尺寸。</p>
+<details><summary>查看两组共用的完整提示词</summary><pre id="prompt"></pre></details>
+<footer>本轮是可行性验证，未完成三轮随机盲评。初版按路径读取技能的结果单独记录，未并入本轮。</footer>
+</div>
+</main>
+<script>
+const data=__PAYLOAD__;
+const $=id=>document.getElementById(id);
+const angles={hero:'斜前方',front:'正面',side:'右侧',back:'背面',silhouette:'剪影'};
+let view='hero',hidden=false,order=[0,1];
+function show(){
+  [...$('angles').children].forEach(b=>b.setAttribute('aria-pressed',String(b.value===view)));
+  document.querySelectorAll('article').forEach((card,i)=>{
+    const item=data.items[order[i]],name=hidden?'样本 '+(i+1):item.label;
+    card.querySelector('b').textContent=name;
+    card.querySelector('span').textContent=angles[view];
+    const image=card.querySelector('img');
+    image.alt=name+' · '+angles[view];image.src=item.images[view];
+  });
+  $('results').classList.toggle('hidden',hidden);
+  $('blind').textContent=hidden?'揭示组别':'随机隐藏组别';
+  $('blind').setAttribute('aria-pressed',String(hidden));
+}
+for(const [id,title] of Object.entries(angles)){
+  const b=document.createElement('button');b.textContent=title;b.value=id;
+  b.onclick=()=>{view=id;show()};$('angles').append(b);
+}
+$('blind').onclick=()=>{
+  hidden=!hidden;
+  if(hidden)order=Math.random()<0.5?[0,1]:[1,0];
+  show();
+};
+$('finding').textContent=data.finding;$('audit').textContent=data.audit;$('prompt').textContent=data.prompt;
+for(const row of data.rows){
+  const tr=document.querySelector('tbody').insertRow();
+  for(const value of row)tr.insertCell().textContent=value;
+}
+show();
+</script></html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iPhone 18 Pro Max · 外形复测</title>
+<style>
+:root{font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#18232b;background:#f7f8fa;--line:#d7dfe5;--muted:#50616e;--active:#123c57}
+*{box-sizing:border-box}body{margin:0 auto;padding:32px clamp(12px,4vw,70px) 60px;max-width:1450px}
+h1{font-size:clamp(24px,3.5vw,44px);letter-spacing:-.04em;margin:4px 0;line-height:1.3}
+h2{font-size:21px;margin:28px 0 4px}p{color:var(--muted);margin:4px 0 12px}
+header{font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:#47718b;font-size:12px}
+nav,.toolbar,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+nav{padding:12px 0}button,select{font:inherit;border-radius:8px;border:1px solid var(--line);padding:7px 13px;color:inherit;background:#fff;cursor:pointer;max-width:100%}button:hover{border-color:var(--active)}button[aria-pressed=true]{background:var(--active);color:white;border-color:var(--active)}
+.toolbar{justify-content:space-between;margin:0 0 12px}.legend{color:#394e5c;font-size:14px}
+#zoom{vertical-align:middle;accent-color:var(--active);width:115px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+article{min-width:0;overflow:hidden;background:#e7edf1;border-radius:15px}
+.bar{display:flex;align-items:center;gap:8px;justify-content:space-between;background:#dce6ec;padding:10px}
+select{font-weight:600;background:#fff9;padding:5px 9px}
+.frame{position:relative;display:grid;place-items:center;overflow:hidden;height:clamp(360px,62vh,780px);touch-action:none;cursor:grab;background:radial-gradient(ellipse at 45% 40%,#fafbfd,#dce5ec)}
+.wide .frame{height:auto;aspect-ratio:1100/790}.port .frame{aspect-ratio:1100/405}
+.stage{height:100%;width:100%;position:absolute;inset:0;pointer-events:none;transform-origin:50% 50%}
+img,svg{position:absolute;width:100%;height:100%;object-fit:contain;inset:0;display:block}
+article small{display:block;padding:8px 14px;background:#dce6ec;color:#324755;min-height:42px}
+b{font-weight:650}a{color:#195a81}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;background:white}
+td,th{text-align:right;border-bottom:1px solid var(--line);padding:10px;font-size:14px}td:first-child,th:first-child{text-align:left}
+th{background:#e7edf1;position:sticky;top:0}.err{color:#973817}.ok{color:#15604b}
+.note{margin-top:14px}footer{font-size:13px;color:var(--muted);padding-top:24px}
+@media(max-width:640px){body{padding-top:18px}main{gap:5px}button,select{padding:6px;font-size:13px}.bar{padding:6px}.frame{height:74vw}article small{font-size:12px;padding:7px}.toolbar{gap:10px}td,th{padding:7px 3px;font-size:12px}nav{gap:4px}.legend{font-size:12px}input{max-width:80px}}
+</style>
+<header>Blender　/　Geometry review</header>
+<h1>iPhone 18 Pro Max</h1>
+<p>用同一组镜头和灯光复拍。每侧可独立切换模型，拖动或缩放会同步两侧。</p>
+<nav></nav>
+<div class="toolbar"><div class="legend"><button id="marks" aria-pressed="true">圆心偏差</button><span id="key"><b style="color:#007b7d">◎ 工程图</b>　<b style="color:#ba4012">● 模型</b>　从背面左上角量起</span></div>
+<div><label>缩放　<input type="range" id="zoom" min="1" max="5" value="1" step=".05"></label> <button id="reset">复位</button></div></div>
+<main></main>
+<p class="note" id="caption"></p>
+<h2>尺寸复核　<small>mm</small></h2>
+<p>橙色表示与标注相差超过 0.03 毫米。这是本次数字模型的检查阈值。数值以两位小数显示，判定使用未舍入值。</p>
+<table><thead></thead><tbody></tbody></table>
+<footer>独立精模由工程图专用脚本制作，仅作参照。其余模型各生成一次，不据此判断稳定胜率。按机身长度调整取景，画面像素不共用同一米制比例尺。圆心标记以实际机框左上角为基准。机身厚度从前面板量至下盖，不含相机平台。<br>
+<a href="https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2">苹果配件工程图</a>　<a href="https://www.apple.com.cn/iphone-18-pro/specs/">苹果技术规格</a></footer>
+<script>
+const data=__JSON__, $=s=>document.querySelector(s);
+const models=Object.keys(data.models);
+let chosen=['B',models.includes('Trial')?'Trial':'Study'],view='rear',marks=true,dx=0,dy=0;
+function transform(){for(let e of document.querySelectorAll('.stage'))e.style.transform='translate('+dx+'px,'+dy+'px) scale('+$('#zoom').value+')'}
+function reset(){dx=dy=0;$('#zoom').value=1;transform()}
+function update(){
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.value===view));
+ $('main').className=['port','camera','screen'].includes(view)?'wide '+view:'';
+ $('#marks').setAttribute('aria-pressed',marks&&view==='rear');$('#key').hidden=!(marks&&view==='rear');
+ let rows=chosen.map(k=>data.models[k]);
+ document.querySelectorAll('article').forEach((a,i)=>{
+  const row=rows[i],sel=a.querySelector('select'),img=a.querySelector('img'),g=a.querySelector('svg'),r=row.report.checks;
+  sel.value=chosen[i];img.src=row.view[view];img.alt=row.label+' '+data.views[view];g.innerHTML='';
+  if(view==='rear'&&marks){
+   const k=1360/(row.height*1.11);
+   for(let j=1;j<=3;j++){
+    let x=r['lens_x'+j],y=r['lens_z'+j];if(x?.actual==null||y?.actual==null)continue;
+    let pos=(u,v)=>[400+k*(u-r.width.actual/2-row.cx),680+k*(v-r.length.actual/2-row.cz)];
+    let [tx,ty]=pos(x.expected,y.expected),[mx,my]=pos(x.actual,y.actual);
+    g.innerHTML+='<path d="M'+tx+' '+ty+' L'+mx+' '+my+'" stroke="#ee7333" stroke-width="3"/><circle cx="'+tx+'" cy="'+ty+'" r="13" fill="none" stroke="white" stroke-width="6"/><circle cx="'+tx+'" cy="'+ty+'" r="13" fill="none" stroke="#008d90" stroke-width="3.5"/><circle cx="'+mx+'" cy="'+my+'" r="7.5" stroke="#fff" stroke-width="2.5" fill="#eb5b24"/>';
+   }
+  }
+  a.querySelector('small').textContent=row.report.center_errors.length===3?'三摄圆心最大偏差　'+Math.max(...row.report.center_errors).toFixed(2)+' mm':'三摄圆心未完整核对';
+ });
+ $('thead').innerHTML='<tr><th>检查项</th><th>工程图</th>'+rows.map(r=>'<th>'+r.short+'</th>').join('')+'</tr>';
+ const specs=data.models.Study.report.checks;
+ $('tbody').innerHTML=Object.entries(specs).map(([k,s])=>'<tr><td>'+s.label+'</td><td>'+s.expected.toFixed(2)+'</td>'+rows.map(m=>{let t=m.report.checks[k];return !t||t.actual==null?'<td>未核</td>':'<td class="'+(t.status==='符合'?'ok':'err')+'">'+t.actual.toFixed(2)+'</td>'}).join('')+'</tr>').join('')+
+ '<tr><td>侧边控制件数</td><td>5</td>'+rows.map(m=>'<td>'+m.report.keys+'</td>').join('')+'</tr>';
+ $('#caption').textContent=chosen.includes('Study')?'独立精模已知工程图尺寸，作为建模目标展示，不计入插件成绩。':'模型均来自 TRAE 短提示词。测试项目未加入专用建模脚本或这份评分表。';
+}
+for(const [id,title] of Object.entries(data.views)){
+ let b=document.createElement('button');b.value=id;b.textContent=title;b.onclick=()=>{view=id;reset();update()};$('nav').append(b)
+}
+for(let i=0;i<2;i++){
+ let a=document.createElement('article');a.innerHTML='<div class="bar"><select aria-label="'+(i?'右':'左')+'侧模型">'+models.map(k=>'<option value="'+k+'">'+data.models[k].label+'</option>').join('')+'</select></div><div class="frame"><div class="stage"><img alt=""><svg viewBox="0 0 800 1360"></svg></div></div><small></small>';
+ $('main').append(a);a.querySelector('select').onchange=e=>{chosen[i]=e.target.value;update()};
+ const f=a.querySelector('.frame');let start;
+ f.onpointerdown=e=>{start=[e.clientX-dx,e.clientY-dy];f.setPointerCapture(e.pointerId)};
+ f.onpointermove=e=>{if(f.hasPointerCapture(e.pointerId)){dx=e.clientX-start[0];dy=e.clientY-start[1];transform()}};
+ f.ondblclick=reset
+}
+$('#zoom').oninput=transform;$('#reset').onclick=reset;$('#marks').onclick=()=>{marks=view!=='rear'||!marks;if(view!=='rear')reset();view='rear';update()};update();
+</script></html>

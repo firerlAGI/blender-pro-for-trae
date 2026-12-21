@@ -1,0 +1,95 @@
+{
+  "subject": "iPhone 18 Pro Max",
+  "scope": "按苹果技术规格和配件工程图核对外观。取毫米，工程图精度优先。公差为本次建模评审自定。主题为通用机型，地区特有 SIM 卡槽不纳入。",
+  "checked": "2026-12-18",
+  "sources": {
+    "spec": "https://www.apple.com.cn/iphone-18-pro/specs/",
+    "drawing": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+    "release": "https://www.apple.com.cn/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
+    "layout": "https://support.apple.com/guide/iphone/iphone-18-pro-max-iphbr22k8rnysnm/ios"
+  },
+  "checks": [
+    {
+      "id": "length",
+      "label": "机身高度",
+      "expected": 163.43,
+      "unit": "mm",
+      "tolerance": 0.5,
+      "source": "drawing"
+    },
+    {
+      "id": "width",
+      "label": "机身宽度",
+      "expected": 77.98,
+      "unit": "mm",
+      "tolerance": 0.5,
+      "source": "drawing"
+    },
+    {
+      "id": "depth",
+      "label": "机身厚度",
+      "expected": 8.75,
+      "unit": "mm",
+      "tolerance": 0.3,
+      "source": "spec"
+    },
+    {
+      "id": "plateau",
+      "label": "相机平台高出后盖",
+      "expected": 2.78,
+      "unit": "mm",
+      "tolerance": 0.3,
+      "source": "drawing"
+    },
+    {
+      "id": "glass",
+      "label": "镜头玻璃高出平台",
+      "expected": 2.11,
+      "unit": "mm",
+      "tolerance": 0.3,
+      "source": "drawing"
+    },
+    {
+      "id": "lenses",
+      "label": "后置摄像头",
+      "expected": 3,
+      "unit": "个",
+      "tolerance": 0,
+      "source": "drawing"
+    },
+    {
+      "id": "layout",
+      "label": "背视三摄组在左上、闪光灯在右上",
+      "expected": true,
+      "source": "layout"
+    },
+    {
+      "id": "flash",
+      "label": "闪光灯直径",
+      "expected": 6.9,
+      "unit": "mm",
+      "tolerance": 0.5,
+      "source": "drawing"
+    },
+    {
+      "id": "controls",
+      "label": "两侧控制键总数",
+      "expected": 5,
+      "unit": "个",
+      "tolerance": 0,
+      "source": "drawing"
+    },
+    {
+      "id": "island",
+      "label": "屏幕顶部灵动岛",
+      "expected": true,
+      "source": "spec"
+    },
+    {
+      "id": "port",
+      "label": "底边有 USB-C 接口造型",
+      "expected": true,
+      "source": "spec"
+    }
+  ]
+}

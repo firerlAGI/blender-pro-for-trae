@@ -1,0 +1,56 @@
+{
+  "subject": "广州塔",
+  "group": "B",
+  "sha256": "ed92600a850d90e086e350670474019cc27caa014fe403134ec6fe4f2f4d5c4a",
+  "measurements": {
+    "bracing": {
+      "value": true,
+      "evidence": "GT_Braces 共 336 条独立斜撑，端点到环梁节点及节点到立柱中心线的最大偏离均小于 1 厘米。布置范围另核。"
+    },
+    "cabins": {
+      "value": 16,
+      "evidence": "GT_Cabins_16 逐个检查独立连通分量和中心位置，平均距塔轴 15.50 米。仅核数量。",
+      "unit": "个"
+    },
+    "columns": {
+      "value": 24,
+      "evidence": "GT_Columns_24 独立连通分量，两端各取 12 个顶点的中心",
+      "unit": "根"
+    },
+    "rings": {
+      "value": 46,
+      "evidence": "GT_Rings_46 独立连通分量，每 8 个截面顶点取管心",
+      "unit": "道"
+    },
+    "height": {
+      "value": 600.0,
+      "evidence": "GT_Antenna_Tip 红色末段的最高顶点",
+      "unit": "m"
+    },
+    "body": {
+      "value": 454.0,
+      "evidence": "外筒立柱中心线的共同上端标高，地面为零",
+      "unit": "m"
+    },
+    "ring_tilt": {
+      "value": 15.5,
+      "evidence": "GT_Rings_46 独立连通分量，每 8 个截面顶点取管心，逐道拟合平面，倾角范围 15.50 至 15.50 度，取中位数",
+      "unit": "°"
+    },
+    "waist_z": {
+      "value": 280.5,
+      "evidence": "每 0.25 米水平截取立柱中心线，取拟合椭圆面积最小处，未计钢管外径",
+      "unit": "m"
+    },
+    "waist_major": {
+      "value": 27.39,
+      "evidence": "每 0.25 米水平截取立柱中心线，取拟合椭圆面积最小处，未计钢管外径",
+      "unit": "m"
+    },
+    "waist_minor": {
+      "value": 20.542,
+      "evidence": "每 0.25 米水平截取立柱中心线，取拟合椭圆面积最小处，未计钢管外径",
+      "unit": "m"
+    }
+  }
+}

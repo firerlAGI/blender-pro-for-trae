@@ -1,0 +1,306 @@
+[
+  {
+    "group": "A",
+    "prompt": "/blender 做一个广州花城广场",
+    "model": "deepseek-v4.1-flash-1214",
+    "seconds": 333.93,
+    "start": "2026-12-18T09:42:04.832192+00:00",
+    "stop": "2026-12-18T09:47:38.759749+00:00",
+    "calls": [
+      {
+        "elapsed": 3.07,
+        "tool": "Skill"
+      },
+      {
+        "elapsed": 7.05,
+        "tool": "mcp__mcp_plugin_blender_blender__get_addon_status"
+      },
+      {
+        "elapsed": 9.75,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 75.11,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 92.03,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 103.04,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 132.49,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 148.72,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 174.66,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 176.98,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 199.74,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 202.05,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 226.52,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 230.99,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 234.34,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 250.93,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 258.21,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 264.13,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 282.33,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 285.06,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 301.0,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 303.96,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 314.59,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 318.48,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 327.78,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      }
+    ],
+    "objects_start": 0,
+    "objects_end": 1385,
+    "sha256": "4925b9cded03145cfe58592d6936ecf7fd16821e5e89065fdc95da09d5ad543e",
+    "source": [
+      "captured.blend"
+    ]
+  },
+  {
+    "group": "B",
+    "prompt": "/blender-art-studio 做一个广州花城广场",
+    "model": "deepseek-v4.1-flash-1214",
+    "seconds": 879.0,
+    "start": "2026-12-18T09:42:04.594477+00:00",
+    "stop": "2026-12-18T09:56:43.596752+00:00",
+    "calls": [
+      {
+        "elapsed": 3.37,
+        "tool": "Skill"
+      },
+      {
+        "elapsed": 5.54,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 6.35,
+        "tool": "Glob"
+      },
+      {
+        "elapsed": 9.92,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 9.95,
+        "tool": "mcp__mcp_plugin_blender_blender__get_addon_status"
+      },
+      {
+        "elapsed": 9.96,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 12.63,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 13.29,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 54.52,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 66.83,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 67.01,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 67.32,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 363.28,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 366.31,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 478.54,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 511.48,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 514.07,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 568.27,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 571.43,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 615.3,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 627.95,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 631.04,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 671.53,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 674.67,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 698.95,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 702.79,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 705.57,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 727.95,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 731.63,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 745.14,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 753.71,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 759.58,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 769.96,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 775.92,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 787.32,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 797.93,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 817.43,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 822.23,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 833.13,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 838.43,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 843.49,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 850.91,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 858.66,
+        "tool": "RunCommand"
+      }
+    ],
+    "objects_start": 0,
+    "objects_end": 924,
+    "sha256": "c162847f4dc04ccd575aa4c976e7f3af0ebd77a55b197a9b47ccf25bc166ff47",
+    "source": [
+      "huacheng_square.blend"
+    ]
+  }
+]

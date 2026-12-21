@@ -1,0 +1,158 @@
+[
+  {
+    "group": "A",
+    "prompt": "/blender 做一个杯子",
+    "model": "deepseek-v4.1-flash-1214",
+    "seconds": 98.52,
+    "start": "2026-12-18T10:33:34.955845+00:00",
+    "stop": "2026-12-18T10:35:13.476195+00:00",
+    "calls": [
+      {
+        "elapsed": 3.08,
+        "tool": "Skill"
+      },
+      {
+        "elapsed": 6.58,
+        "tool": "mcp__mcp_plugin_blender_blender__get_addon_status"
+      },
+      {
+        "elapsed": 6.59,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 8.91,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 33.13,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 37.99,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 59.09,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 63.35,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 65.6,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 81.4,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 83.95,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 92.12,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      }
+    ],
+    "objects_start": 0,
+    "objects_end": 1,
+    "sha256": "19cb5268ad50b02064bddad337e95995a42b784d6fc970b969b28aae272f75a7",
+    "source": [
+      "captured.blend"
+    ]
+  },
+  {
+    "group": "B",
+    "prompt": "/blender-art-studio 做一个杯子",
+    "model": "deepseek-v4.1-flash-1214",
+    "seconds": 188.64,
+    "start": "2026-12-18T10:33:34.955921+00:00",
+    "stop": "2026-12-18T10:36:43.600205+00:00",
+    "calls": [
+      {
+        "elapsed": 2.34,
+        "tool": "Skill"
+      },
+      {
+        "elapsed": 4.47,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 5.04,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 7.11,
+        "tool": "mcp__mcp_plugin_blender_blender__get_addon_status"
+      },
+      {
+        "elapsed": 7.15,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 9.24,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 15.93,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 15.98,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 16.01,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 72.13,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 76.16,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 111.21,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 117.45,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 119.99,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 135.54,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 145.67,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 154.01,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 172.1,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 179.73,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      }
+    ],
+    "objects_start": 0,
+    "objects_end": 2,
+    "sha256": "6cfb6232592176417d40c320f5bb858443e0c27d889ecd91ddf8de1650291b9d",
+    "source": [
+      "captured.blend"
+    ]
+  }
+]

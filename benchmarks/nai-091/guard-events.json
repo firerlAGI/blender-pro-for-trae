@@ -1,0 +1,62 @@
+[
+  {
+    "time_ms": 1797758580575,
+    "script_mentions_require_scene": false,
+    "result": [
+      "DECISION: review failed: [] missing: []",
+      "crown_bulge status=within value=0.0685 corr=0.0000",
+      "neck_pinch_front status=within value=-0.1465 corr=0.0000",
+      "belly_front_bulge status=within value=0.1324 corr=0.0000",
+      "belly_forward_side status=within value=0.0892 corr=0.0000",
+      "head_forward_side status=within value=0.0122 corr=0.0000",
+      "neck_pinch_side status=within value=-0.0691 corr=0.0000",
+      "head_span_ratio status=within value=0.5203 corr=0.0000",
+      "mesh_id: 994785081ccc370564e8937e0ef042ec25f6bcff94ab08fc42fa80d26e9573f4"
+    ]
+  },
+  {
+    "time_ms": 1797758637911,
+    "script_mentions_require_scene": false,
+    "result": [
+      "DECISION: rework failed: ['belly_front_bulge'] missing: []",
+      "crown_bulge status=within value=0.0669 corr=0.0000 delta=-0.0016",
+      "neck_pinch_front status=within value=-0.1455 corr=0.0000 delta=0.0010",
+      "belly_front_bulge status=outside value=0.0408 corr=0.0092 delta=-0.0916",
+      "belly_forward_side status=within value=0.0510 corr=0.0000 delta=-0.0383",
+      "head_forward_side status=within value=0.0133 corr=0.0000 delta=0.0010",
+      "neck_pinch_side status=within value=-0.0721 corr=0.0000 delta=-0.0030",
+      "head_span_ratio status=within value=0.5178 corr=0.0000 delta=-0.0025",
+      "mesh_id: d796f10515ded24b3a5da0a6fb6eecc71d4663336ca3a76c987217ddc56bf031"
+    ]
+  },
+  {
+    "time_ms": 1797758655039,
+    "script_mentions_require_scene": false,
+    "result": [
+      "DECISION: review failed: [] missing: []",
+      "crown_bulge status=within value=0.0669",
+      "neck_pinch_front status=within value=-0.1455",
+      "torso_barrel_straight status=within value=0.0142",
+      "belly_forward_side status=within value=0.0510",
+      "head_forward_side status=within value=0.0133",
+      "neck_pinch_side status=within value=-0.0721",
+      "head_span_ratio status=within value=0.5178",
+      "mesh_id: d796f10515ded24b3a5da0a6fb6eecc71d4663336ca3a76c987217ddc56bf031"
+    ]
+  },
+  {
+    "time_ms": 1797758744393,
+    "script_mentions_require_scene": true,
+    "result": [
+      "GATE PASSED: silhouette reviewed before detailing",
+      "POST-DETAIL DECISION: review failed: [] mesh_id: d796f10515ded24b3a5da0a6fb6eecc71d4663336ca3a76c987217ddc56bf031"
+    ]
+  },
+  {
+    "time_ms": 1797758787606,
+    "script_mentions_require_scene": true,
+    "result": [
+      "FINAL GATE PASSED before save"
+    ]
+  }
+]

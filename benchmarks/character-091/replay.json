@@ -1,0 +1,106 @@
+{
+  "plan": {
+    "objects": [
+      "Nailong_Body"
+    ],
+    "facing": "-Y",
+    "checks": [
+      {
+        "name": "waist",
+        "metric": "width",
+        "at": [
+          0.15,
+          0.47,
+          0.72
+        ],
+        "max": -0.04,
+        "source": "Test requires visibly separated masses in front view"
+      },
+      {
+        "name": "chin_chest",
+        "metric": "forward",
+        "at": [
+          0.15,
+          0.47,
+          0.72
+        ],
+        "max": -0.04,
+        "source": "Test requires a readable recess below chin in side view"
+      }
+    ]
+  },
+  "blockout": {
+    "decision": "rework",
+    "failed": [
+      "waist",
+      "chin_chest"
+    ],
+    "missing": [],
+    "checks": {
+      "waist": {
+        "metric": "width",
+        "at": [
+          0.15,
+          0.47,
+          0.72
+        ],
+        "status": "outside",
+        "value": -0.028168867559448196,
+        "correction": -0.011831132440551805
+      },
+      "chin_chest": {
+        "metric": "forward",
+        "at": [
+          0.15,
+          0.47,
+          0.72
+        ],
+        "status": "outside",
+        "value": -0.03157665679229679,
+        "correction": -0.008423343207703209
+      }
+    },
+    "plan_id": "f1e77339e6183bb981dd07266b18d9b44f01b48d816f21cec8f36736c1da3905",
+    "mesh_id": "8a1828880c33ebfbfd0359f5b7d01cbcac304ec01d87bd0ce86203648c4bc83d"
+  },
+  "delivery": {
+    "decision": "rework",
+    "failed": [
+      "waist",
+      "chin_chest"
+    ],
+    "missing": [],
+    "checks": {
+      "waist": {
+        "metric": "width",
+        "at": [
+          0.15,
+          0.47,
+          0.72
+        ],
+        "status": "outside",
+        "value": -0.028004613341546303,
+        "correction": -0.011995386658453698,
+        "delta": 0.00016425421790189354,
+        "unchanged": false,
+        "regressed": true
+      },
+      "chin_chest": {
+        "metric": "forward",
+        "at": [
+          0.15,
+          0.47,
+          0.72
+        ],
+        "status": "outside",
+        "value": -0.03153559650355714,
+        "correction": -0.008464403496442861,
+        "delta": 4.106028873965273e-05,
+        "unchanged": false,
+        "regressed": true
+      }
+    },
+    "plan_id": "f1e77339e6183bb981dd07266b18d9b44f01b48d816f21cec8f36736c1da3905",
+    "mesh_id": "aeee7940fa64ea9f273d5d5d37a8eec9a2280c0b94758afbfffef5faed30ee65"
+  }
+}

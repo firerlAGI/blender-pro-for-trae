@@ -1,0 +1,137 @@
+{
+  "original_sha256": "955b0e65fb9114c2266ffe8a77e1a92f87850e9bd2af30edc9e1fa0fe2132923",
+  "changed_plan_blocked": true,
+  "save_blocked": true,
+  "report": {
+    "decision": "rework",
+    "failed": [
+      "belly_front_bulge",
+      "detached/Claw_Hand_L1",
+      "detached/Claw_Hand_L2",
+      "detached/Claw_Hand_L3",
+      "detached/Claw_Hand_R1",
+      "detached/Claw_Hand_R2",
+      "detached/Claw_Hand_R3"
+    ],
+    "missing": [],
+    "checks": {
+      "crown_bulge": {
+        "metric": "width",
+        "at": [
+          0.8485,
+          0.9242,
+          0.9838
+        ],
+        "status": "within",
+        "value": 0.06688056196731307,
+        "correction": 0.0
+      },
+      "neck_pinch_front": {
+        "metric": "width",
+        "at": [
+          0.4479,
+          0.5346,
+          0.6645
+        ],
+        "status": "within",
+        "value": -0.14553224747018828,
+        "correction": 0.0
+      },
+      "belly_front_bulge": {
+        "metric": "width",
+        "at": [
+          0.026,
+          0.1558,
+          0.3506
+        ],
+        "status": "outside",
+        "value": 0.0408133985994219,
+        "correction": 0.009186601400578101
+      },
+      "belly_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.0368,
+          0.2532,
+          0.4805
+        ],
+        "status": "within",
+        "value": 0.05098549256693874,
+        "correction": 0.0
+      },
+      "head_forward_side": {
+        "metric": "forward",
+        "at": [
+          0.6104,
+          0.7457,
+          0.881
+        ],
+        "status": "within",
+        "value": 0.013279948103593675,
+        "correction": 0.0
+      },
+      "neck_pinch_side": {
+        "metric": "rear",
+        "at": [
+          0.4479,
+          0.54,
+          0.697
+        ],
+        "status": "within",
+        "value": -0.07205596779719847,
+        "correction": 0.0
+      },
+      "head_span_ratio": {
+        "metric": "width",
+        "at": [
+          0.6645
+        ],
+        "status": "within",
+        "value": 0.5178473551127915,
+        "correction": 0.0
+      }
+    },
+    "plan_id": "a13e30fa7b78bfba46dd8069ffd61ec267f755908a30ccad7afb670bfe88fa40",
+    "mesh_id": "d796f10515ded24b3a5da0a6fb6eecc71d4663336ca3a76c987217ddc56bf031",
+    "geometry_id": "e57900af940286e35ac13f07479c840f187eac014e891d98066686f027d86ba9",
+    "contacts": {
+      "islands": 39,
+      "root": "Head",
+      "tolerance": 4.805509448051452e-07,
+      "detached": [
+        "Claw_Hand_L1",
+        "Claw_Hand_L2",
+        "Claw_Hand_L3",
+        "Claw_Hand_R1",
+        "Claw_Hand_R2",
+        "Claw_Hand_R3"
+      ],
+      "disconnected": [
+        {
+          "object": "Claw_Hand_L1",
+          "island": 0
+        },
+        {
+          "object": "Claw_Hand_L2",
+          "island": 0
+        },
+        {
+          "object": "Claw_Hand_L3",
+          "island": 0
+        },
+        {
+          "object": "Claw_Hand_R1",
+          "island": 0
+        },
+        {
+          "object": "Claw_Hand_R2",
+          "island": 0
+        },
+        {
+          "object": "Claw_Hand_R3",
+          "island": 0
+        }
+      ]
+    }
+  }
+}

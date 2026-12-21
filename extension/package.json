@@ -1,0 +1,27 @@
+{
+  "name":"blender-pro-for-trae",
+  "displayName":"Blender Pro for TRAE",
+  "description":"角色验收基准锁定、悬空部件检查与保存前复测、单张照片建模、纹理还原、浮雕建模与离线 CC0 素材检索。配合官方 Blender 插件进行视口光追、实物事实核查、多视图尺寸校验、参考还原与评审。",
+  "license":"GPL-3.0-or-later",
+  "publisher":"firerlagi",
+  "version":"0.9.2",
+  "engines":{"vscode":"^1.96.0"},
+  "main":"./extension.js",
+  "files":["LICENSE","README.md","extension.js","projectMcp.js","setup.js","prompt.txt",
+           "mcp/*.py","mcp/pyproject.toml","mcp/uv.lock","skills/blender-pro-for-trae/**"],
+  "categories":["Other"],
+  "repository":{"type":"git","url":"https://github.com/firerlAGI/blender-pro-for-trae.git"},
+  "capabilities":{"untrustedWorkspaces":{"supported":false}},
+  "contributes":{"menus":{"explorer/context":[
+    {"command":"blenderPro.photo","when":"resourceScheme == file && resourceExtname =~ /\\.(png|jpe?g|webp)$/i","group":"navigation@50"}
+  ]},"commands":[
+    {"command":"blenderPro.photo","title":"Blender Pro for TRAE: 按照片建模"},
+    {"command":"blenderPro.assets","title":"Blender Pro for TRAE: 检索建模素材"},
+    {"command":"blenderPro.live","title":"Blender Pro for TRAE: 复制实时光追指令"},
+    {"command":"blenderPro.mcp","title":"Blender Pro for TRAE: 配置项目 MCP 工具"},
+    {"command":"blenderPro.library","title":"Blender Pro for TRAE: 查阅美术方法"},
+    {"command":"blenderPro.pair","title":"Blender Pro for TRAE: 新建官方 / 增强对照组"},
+    {"command":"blenderPro.enable","title":"Blender Pro for TRAE: 为当前项目启用美术增强"},
+    {"command":"blenderPro.prompt","title":"Blender Pro for TRAE: 复制统一测试题"}
+  ]}
+}

@@ -1,0 +1,131 @@
+{
+  "subject": "广州塔",
+  "scope": "现状外观，包含2011年开放的塔顶摩天轮。米制原尺寸。腰部尺寸按外筒截面近似，容差为本例建模评审设定，不是工程公差。",
+  "checked": "2026-12-18",
+  "sha256": "3325ad7f4ad0d30a97fa74363a75b1693c8848abdbc28bea665cbd8daa825020",
+  "checks": {
+    "height": {
+      "label": "地面至天线杆顶",
+      "expected": 600,
+      "unit": "m",
+      "actual": 600.0,
+      "actual_unit": "m",
+      "evidence": "Tower_Antenna 最高点，地面为零，排除灯具",
+      "source": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/5a/content/post_11145951.html",
+      "status": "符合",
+      "delta": 0.0,
+      "tolerance": 1
+    },
+    "body": {
+      "label": "主体外筒顶部",
+      "expected": 454,
+      "unit": "m",
+      "actual": 454.0,
+      "actual_unit": "m",
+      "evidence": "Tower_Rings 连通分量按每 8 个顶点取管心，最上层环梁中心标高近似主体顶部",
+      "source": "https://ira.lib.polyu.edu.hk/bitstream/10397/24216/1/Xia_deformation_monitoring.pdf#page=4",
+      "status": "符合",
+      "delta": 0.0,
+      "tolerance": 1
+    },
+    "columns": {
+      "label": "外筒钢立柱",
+      "expected": 24,
+      "unit": "根",
+      "actual": 24,
+      "actual_unit": "根",
+      "evidence": "Tower_Columns 独立连通分量，逐根确认跨越 400 米以上",
+      "source": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/5a/content/post_11145951.html",
+      "status": "符合",
+      "delta": 0,
+      "tolerance": 0
+    },
+    "rings": {
+      "label": "外筒环梁",
+      "expected": 46,
+      "unit": "道",
+      "actual": 46,
+      "actual_unit": "道",
+      "evidence": "Tower_Rings 连通分量按每 8 个顶点取管心，逐环计数",
+      "source": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/5a/content/post_11145951.html",
+      "status": "符合",
+      "delta": 0,
+      "tolerance": 0
+    },
+    "ring_tilt": {
+      "label": "环梁平面相对水平面的倾角",
+      "expected": 15.5,
+      "unit": "°",
+      "actual": 0.0,
+      "actual_unit": "°",
+      "evidence": "Tower_Rings 连通分量按每 8 个顶点取管心，逐环拟合平面，倾角范围 0.000 至 0.000 度，取中位数",
+      "source": "https://ira.lib.polyu.edu.hk/bitstream/10397/24216/1/Xia_deformation_monitoring.pdf#page=4",
+      "status": "偏差",
+      "delta": -15.5,
+      "tolerance": 1
+    },
+    "waist_z": {
+      "label": "外筒最窄截面标高",
+      "expected": 280,
+      "unit": "m",
+      "actual": 302.667,
+      "actual_unit": "m",
+      "evidence": "Tower_Rings 连通分量按每 8 个顶点取管心，取面积最小的环梁中心线椭圆，离散估计",
+      "source": "https://ira.lib.polyu.edu.hk/bitstream/10397/24216/1/Xia_deformation_monitoring.pdf#page=4",
+      "status": "偏差",
+      "delta": 22.666999999999973,
+      "tolerance": 6
+    },
+    "waist_major": {
+      "label": "腰部外筒长轴全长",
+      "expected": 27.5,
+      "unit": "m",
+      "actual": 30.029,
+      "actual_unit": "m",
+      "evidence": "Tower_Rings 连通分量按每 8 个顶点取管心，取面积最小的环梁中心线椭圆，离散估计",
+      "source": "https://ira.lib.polyu.edu.hk/bitstream/10397/24216/1/Xia_deformation_monitoring.pdf#page=4",
+      "status": "偏差",
+      "delta": 2.529,
+      "tolerance": 1
+    },
+    "waist_minor": {
+      "label": "腰部外筒短轴全长",
+      "expected": 20.65,
+      "unit": "m",
+      "actual": 24.02,
+      "actual_unit": "m",
+      "evidence": "Tower_Rings 连通分量按每 8 个顶点取管心，取面积最小的环梁中心线椭圆，离散估计",
+      "source": "https://ira.lib.polyu.edu.hk/bitstream/10397/24216/1/Xia_deformation_monitoring.pdf#page=4",
+      "status": "偏差",
+      "delta": 3.370000000000001,
+      "tolerance": 1
+    },
+    "bracing": {
+      "label": "外筒有独立斜撑",
+      "expected": true,
+      "unit": null,
+      "actual": false,
+      "actual_unit": null,
+      "evidence": "人工核对 B 的 13 个网格、生成脚本和腰部复拍，外筒只有立柱和环梁",
+      "source": "https://ira.lib.polyu.edu.hk/bitstream/10397/24216/1/Xia_deformation_monitoring.pdf#page=4",
+      "status": "偏差"
+    },
+    "cabins": {
+      "label": "塔顶摩天轮观光球舱",
+      "expected": 16,
+      "unit": "个",
+      "actual": 0,
+      "actual_unit": "个",
+      "evidence": "人工核对 B 的 13 个网格、生成脚本和塔顶复拍，平台外围无球舱",
+      "source": "https://www.zc.gov.cn/gk/rdhy/content/post_3848242.html",
+      "status": "偏差",
+      "delta": -16,
+      "tolerance": 0
+    }
+  },
+  "counts": {
+    "符合": 4,
+    "偏差": 6,
+    "未核": 0
+  }
+}

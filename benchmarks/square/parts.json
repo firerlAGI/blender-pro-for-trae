@@ -1,0 +1,98 @@
+{
+  "A": {
+    "sha256": "4925b9cded03145cfe58592d6936ecf7fd16821e5e89065fdc95da09d5ad543e",
+    "landmarks": {
+      "park": [
+        "广场主铺装"
+      ],
+      "ctf": [
+        "东塔CTF_塔身"
+      ],
+      "ifc": [
+        "西塔IFC_塔身",
+        "西塔IFC_塔冠"
+      ],
+      "opera": [
+        "大剧院_主砾石"
+      ],
+      "museum": [
+        "省博物馆_主体"
+      ],
+      "library": [
+        "图书馆_下层"
+      ],
+      "island": [
+        "海心沙岛_台基"
+      ],
+      "tower": [
+        "广州塔_航空灯"
+      ],
+      "river": [
+        "珠江水"
+      ]
+    },
+    "shape": [
+      "长方形",
+      "主铺装侧边平直，俯视两端与中段等宽"
+    ],
+    "garden": [
+      "喷泉",
+      "场景有长方形水池和喷泉，未发现可辨认的浮岛湖和木栈道"
+    ]
+  },
+  "B": {
+    "sha256": "c162847f4dc04ccd575aa4c976e7f3af0ebd77a55b197a9b47ccf25bc166ff47",
+    "landmarks": {
+      "park": [
+        "Park_Base"
+      ],
+      "ctf": [
+        "CTF_0",
+        "CTF_1",
+        "CTF_2",
+        "CTF_3",
+        "CTF_4",
+        "CTF_5"
+      ],
+      "ifc": [
+        "IFC_WestTower",
+        "IFC_Crown"
+      ],
+      "opera": [
+        "Opera_Plinth"
+      ],
+      "museum": [
+        "Museum_Box"
+      ],
+      "library": [
+        "Library_Plinth"
+      ],
+      "island": [
+        "Haixinsha_Island"
+      ],
+      "tower": [
+        "Canton_Podium"
+      ],
+      "river": [
+        "River_Pearl"
+      ],
+      "lake": [
+        "Lake_Water"
+      ],
+      "walk": [
+        "Boardwalk_Main"
+      ],
+      "jets": [
+        "Fountain_Jets"
+      ]
+    },
+    "shape": [
+      "宝瓶状",
+      "公园主边界两端收窄，中部较宽，俯视可见"
+    ],
+    "garden": [
+      "浮岛湖、栈道、喷泉",
+      "分别核对湖面、岛屿、木质走道和喷泉水柱的几何与俯视图"
+    ]
+  }
+}

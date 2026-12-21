@@ -1,0 +1,85 @@
+{
+  "objects": [
+    "Head",
+    "Torso"
+  ],
+  "facing": "-Y",
+  "checks": [
+    {
+      "name": "crown_bulge",
+      "source": "正面官方渲染 img3：头顶圆拱在约0.92高度处外鼓，向上快速收圆",
+      "metric": "width",
+      "at": [
+        0.8485,
+        0.9242,
+        0.9838
+      ],
+      "min": 0.03
+    },
+    {
+      "name": "neck_pinch_front",
+      "source": "正面官方渲染 img3：头颊最宽处与肩腹之间在颈部收窄",
+      "metric": "width",
+      "at": [
+        0.4479,
+        0.5346,
+        0.6645
+      ],
+      "max": -0.05
+    },
+    {
+      "name": "belly_front_bulge",
+      "source": "正面官方渲染 img3：圆腹在身高中下段外鼓，下腹收窄",
+      "metric": "width",
+      "at": [
+        0.026,
+        0.1558,
+        0.3506
+      ],
+      "min": 0.05
+    },
+    {
+      "name": "belly_forward_side",
+      "source": "侧面官方图：大肚腩前凸最远，上胸与下腹内收",
+      "metric": "forward",
+      "at": [
+        0.0368,
+        0.2532,
+        0.4805
+      ],
+      "min": 0.04
+    },
+    {
+      "name": "head_forward_side",
+      "source": "侧面官方图：口鼻颊区与额头之间面部中段前凸",
+      "metric": "forward",
+      "at": [
+        0.6104,
+        0.7457,
+        0.881
+      ],
+      "min": 0.01
+    },
+    {
+      "name": "neck_pinch_side",
+      "source": "侧面官方图：后颈收进，后脑与后背外凸",
+      "metric": "rear",
+      "at": [
+        0.4479,
+        0.54,
+        0.697
+      ],
+      "max": -0.03
+    },
+    {
+      "name": "head_span_ratio",
+      "source": "正面官方渲染 img3：头部最宽处约为头+躯干实测身高的52%",
+      "metric": "width",
+      "at": [
+        0.6645
+      ],
+      "min": 0.49,
+      "max": 0.55
+    }
+  ]
+}

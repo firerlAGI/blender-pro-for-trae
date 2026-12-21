@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>收音机白模对照 · Blender Pro for TRAE</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f6;color:#222823;font:16px/1.65 -apple-system,"PingFang SC",sans-serif}main{max-width:1240px;margin:auto;padding:32px 4% 70px}header,nav,section,.line{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}header{font:600 12px ui-monospace,monospace;color:#305e55;border-bottom:1px solid #c8cdc7;padding-bottom:18px;letter-spacing:1px}h1{font-size:clamp(23px,3.6vw,42px);margin:25px 0 2px;letter-spacing:-.04em}h2{font-size:20px;margin-top:25px}small,footer{color:#58675e}nav{margin:20px 0}button,select{font:inherit;background:none;border:1px solid #c9cdc8;border-radius:6px;font-size:14px;color:inherit;padding:6px 12px;cursor:pointer;margin:3px 0}button[aria-pressed=true]{background:#215c4f;color:white;border-color:#215c4f}button:hover,select:hover{border-color:#215c4f}#angles{display:flex;flex-wrap:wrap;gap:5px}#pair,.descriptions{display:grid;grid-template-columns:1fr 1fr;gap:14px}.frame{overflow:hidden}article{background:#ecece8;border-radius:14px;overflow:hidden}img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain}.line{padding:15px 18px 0}.line span{font-size:13px;color:#58675e}p{margin:12px 0;font-size:15px}.note{margin:20px 0 0;padding:16px 20px;background:#e3eee8;border-left:3px solid #215c4f}table{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse}td,th{border-bottom:1px solid #d8dcd6;text-align:right;width:30%;padding:6px}th{color:#215c4f}td:first-child,th:first-child{text-align:left;width:40%}details{margin-top:20px}summary{cursor:pointer}pre{white-space:pre-wrap;font:inherit;font-size:14px}footer{font-size:13px;margin:20px 0}#round[hidden]{display:none}
+@media(max-width:620px){main{padding:20px 3%}.line{padding:8px 10px 0;font-size:13px}.line span{display:none}button{padding:5px 8px}#pair,.descriptions{gap:6px}p,td,th{font-size:13px}.descriptions{display:block}.note{font-size:14px;padding:12px}}
+</style>
+<main>
+<header><span>BLENDER PRO FOR TRAE　 /　 0.3.0</span><span>2026.12.17</span></header>
+<h1>复古收音机白模对照</h1>
+<small id="meta"></small>
+<nav><div id="angles"></div><section><select id="round" aria-label="对照轮次"></select><button id="size" aria-pressed="false">对齐画幅</button><button id="blind">随机隐藏组别</button></section></nav>
+<div id="pair">
+<article><div class="line"><b></b><span></span></div><div class="frame"><img alt=""></div></article>
+<article><div class="line"><b></b><span></span></div><div class="frame"><img alt=""></div></article></div>
+<div id="results"><div class="descriptions"><p></p><p></p></div>
+<div class="note" id="summary"></div>
+<h2>本组核验</h2>
+<table><thead><tr><th>项目</th><th>TRAE 原版</th><th>原版 + Pro</th></tr></thead><tbody></tbody></table>
+<p>造型分由同一 AI 评审会话在隐藏组别时给出。网格检查采用 render 预设，不含 UV。包围盒重叠不能证明接触。格栅后间距按扬声器中央截面采样，正值表示留空，负值表示嵌入。各机位按物体边界适配画幅，图片不能用于比较实际尺寸。「对齐画幅」按当前视角的可见轮廓等比缩放，方便排除留白差异。</p>
+<details><summary>测试方式与统一提示词</summary><p>分别在独立 TRAE CN 项目和新会话中从空场景开始。A 组仅有题目，B 组额外安装项目技能。两侧均由 TRAE 的 Blender 插件完成建模。另开独立进程重载保存的原始文件，使用相同灰模、布光与正交机位复拍。</p><pre id="prompt"></pre></details>
+<footer>标有「回放件」的模型取自超时前实际执行的代码回放，仅作诊断，不计为成功交付。失败尝试和技术限制见随附实验记录。此页面可离线查看。</footer>
+</div></main>
+<script>
+const data=__DATA__;
+const $=id=>document.getElementById(id);
+const angles={hero:'斜前方',front:'正面',side:'右侧',back:'背面',silhouette:'剪影'};
+let fit=false,hidden=false,view='hero',order=[0,1];
+function draw(){
+ const pair=data.pairs[$('round').selectedIndex];
+ for (const btn of $('angles').children)btn.setAttribute('aria-pressed',String(btn.value===view));
+ document.querySelectorAll('article').forEach((el,i)=>{
+  const item=pair.items[order[i]],title=hidden?'样本 '+(i+1):item.label;
+  el.querySelector('b').textContent=title;
+  el.querySelector('span').textContent=angles[view];
+  document.querySelectorAll('.descriptions p')[i].textContent=pair.items[i].notes;
+  const frame=el.querySelector('.frame');
+  frame.replaceChildren();
+  if(!item.images){
+   const p=document.createElement('p');p.style.textAlign='center';p.style.margin='28% auto';
+   p.textContent='未交付模型，无法复拍';frame.append(p);return;
+  }
+  const img=new Image();frame.append(img);img.src=item.images[view];img.alt=title+' · '+angles[view];
+  const [s,x,y]=item.crops[view];
+  img.style.transform=fit?'scale('+s+') translate('+x+'%, '+y+'%)':'none';
+ });
+ const body=document.querySelector('tbody');body.replaceChildren();
+ for (const row of pair.rows){const tr=body.insertRow();for (const v of row)tr.insertCell().textContent=v}
+ $('results').hidden=hidden;
+ $('blind').textContent=hidden?'揭示组别':'随机隐藏组别';
+}
+function reorder(){order=hidden&&Math.random()<.5?[1,0]:[0,1];draw()}
+for(const [key,title] of Object.entries(angles)){
+ const btn=document.createElement('button');btn.value=key;btn.textContent=title;
+ btn.onclick=()=>{view=key;draw()};$('angles').append(btn)
+}
+data.pairs.forEach((p,i)=>$('round').add(new Option('第 '+(i+1)+' 轮'+(p.missing?' · 缺件':p.diagnostic?' · 回放':p.compliant?' · 均合规':' · 有超预算'),i)));
+const firstCompliant=data.pairs.findIndex(p=>p.compliant);
+const firstSaved=data.pairs.findIndex(p=>!p.diagnostic);
+$('round').selectedIndex=firstCompliant<0?Math.max(0,firstSaved):firstCompliant;
+$('size').onclick=()=>{fit=!fit;$('size').setAttribute('aria-pressed',String(fit));draw()};
+$('round').hidden=data.pairs.length===1;
+$('round').onchange=reorder;$('blind').onclick=()=>{hidden=!hidden;reorder()};
+$('prompt').textContent=data.prompt;$('summary').textContent=data.summary;
+$('meta').textContent='TRAE CN　·　DeepSeek V4.1 Flash 1214　·　Blender 4.5.3 LTS　·　'+data.pairs.length+' 轮';
+draw();
+</script></html>

@@ -1,0 +1,1 @@
+增强组唯一附加条件：建模前用文件读取工具读取并应用 <项目根目录>/.trae/skills/blender-pro-for-trae/SKILL.md 的美术造型指导，保持官方 Blender 插件与操作预算不变。

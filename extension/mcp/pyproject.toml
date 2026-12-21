@@ -1,0 +1,12 @@
+[project]
+name = "blender-pro-trae-mcp"
+version = "0.7.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "mcp>=1.12,<2",
+  "numpy>=2,<3",
+  "opencv-python-headless>=4.10,<5",
+  "pillow>=11",
+  "python-fcl==0.7.0.11",
+  "trimesh>=4.5,<5",
+]

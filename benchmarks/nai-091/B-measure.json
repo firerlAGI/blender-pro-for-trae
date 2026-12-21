@@ -1,0 +1,11 @@
+{
+  "unused": 0,
+  "sha256": "a33bf942530fa570ebc9a157e08b0e589bc318eb15d3d7659ca9575a3abaad63",
+  "height_mm": 1000.0739603638067,
+  "width_mm": 767.1170830726624,
+  "depth_mm": 697.926253080368,
+  "count": 39,
+  "triangles": 52483,
+  "degenerate": 0,
+  "mm_per_unit": 1000.0
+}

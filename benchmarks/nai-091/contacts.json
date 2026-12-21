@@ -1,0 +1,26 @@
+{
+  "Claw_Hand_L1": {
+    "intersecting_meshes": [],
+    "min_vertex_to_arm_mm": 3.785
+  },
+  "Claw_Hand_L2": {
+    "intersecting_meshes": [],
+    "min_vertex_to_arm_mm": 1.499
+  },
+  "Claw_Hand_L3": {
+    "intersecting_meshes": [],
+    "min_vertex_to_arm_mm": 5.027
+  },
+  "Claw_Hand_R1": {
+    "intersecting_meshes": [],
+    "min_vertex_to_arm_mm": 6.739
+  },
+  "Claw_Hand_R2": {
+    "intersecting_meshes": [],
+    "min_vertex_to_arm_mm": 3.583
+  },
+  "Claw_Hand_R3": {
+    "intersecting_meshes": [],
+    "min_vertex_to_arm_mm": 7.134
+  }
+}

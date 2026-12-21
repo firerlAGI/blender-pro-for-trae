@@ -1,0 +1,82 @@
+{
+  "unused": 0,
+  "parts": {
+    "ZUN_Ram_Heads": {
+      "unused": 0,
+      "z_span_mm": 107.114776968956,
+      "vertices_by_quadrant": [
+        3683,
+        3683,
+        3683,
+        3683
+      ]
+    },
+    "ZUN_Ram_Horns": {
+      "unused": 0,
+      "z_span_mm": 88.43088150024414,
+      "vertices_by_quadrant": [
+        3888,
+        3888,
+        3888,
+        3888
+      ]
+    },
+    "ZUN_Ram_Chests": {
+      "unused": 0,
+      "z_span_mm": 174.00002479553223,
+      "vertices_by_quadrant": [
+        1196,
+        1196,
+        1196,
+        1196
+      ]
+    },
+    "ZUN_Ram_Scales": {
+      "unused": 0,
+      "z_span_mm": 67.59998202323914,
+      "vertices_by_quadrant": [
+        1736,
+        1736,
+        1736,
+        1736
+      ]
+    },
+    "ZUN_Ram_Legs": {
+      "unused": 0,
+      "z_span_mm": 138.75970244407654,
+      "vertices_by_quadrant": [
+        1564,
+        1564,
+        1564,
+        1564
+      ]
+    },
+    "ZUN_Flanges": {
+      "unused": 0,
+      "z_span_mm": 567.0000035315752,
+      "vertices_by_quadrant": [
+        696,
+        690,
+        690,
+        684
+      ]
+    }
+  },
+  "sha256": "511e632582fa2bd2cb8f19b34e0987cd2b5e6e5dafdaac093f2adb2b8d93040a",
+  "height_mm": 583.0000042915344,
+  "body": "ZUN_Vessel",
+  "body_mm": 583.0000042915344,
+  "cavity_mm": 392.49968698704913,
+  "flat_z": [],
+  "width_mm": 555.0510883331299,
+  "depth_mm": 555.0511181354523,
+  "rim_mm": 523.9999890327454,
+  "rim_y_mm": 523.9999890327454,
+  "count": 14,
+  "triangles": 234672,
+  "degenerate": 0,
+  "mm_per_unit": 1000.0,
+  "ram_width_45_mm": 771.9999888108314,
+  "lip_width_45_mm": 691.4221265411578,
+  "apparent_width_ratio": 111.65393168320556
+}

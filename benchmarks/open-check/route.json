@@ -1,0 +1,178 @@
+{
+  "size": 165,
+  "titles": [
+    {
+      "query": "制作一台桌面复古收音机。横向圆角机身，左侧扬声器，右侧调频刻度盘和两枚旋钮，顶部有提手。造型温和、重心稳定，部件之间有清楚的主次。只做灰色白模，不加贴图、文字或装饰性背景。",
+      "target": [
+        "A/prop-artist",
+        "I/blender-modeling-workflow"
+      ],
+      "top3": [
+        "A/prop-artist",
+        "I/blender-mcp-integration",
+        "I/blender-asset-validation"
+      ],
+      "hit": false
+    },
+    {
+      "query": "格栅悬空，表盘和机身没接上，查一下",
+      "target": [
+        "I/blender-asset-validation"
+      ],
+      "top3": [],
+      "hit": false
+    },
+    {
+      "query": "用参考图还原这个物体的三维结构",
+      "target": [
+        "R/reference-to-3d"
+      ],
+      "top3": [
+        "R/reference-to-3d",
+        "R/wireframe-to-3d",
+        "A/psx-horror-style"
+      ],
+      "hit": true
+    },
+    {
+      "query": "给铜壶做旧，保留金属磨损和粗糙度变化",
+      "target": [
+        "E/blender-pbr-materials"
+      ],
+      "top3": [
+        "E/blender-pbr-materials",
+        "A/procedural-modeling"
+      ],
+      "hit": true
+    },
+    {
+      "query": "人物走动的时候脚底打滑，看看哪里错了",
+      "target": [
+        "I/blender-animation-workflow"
+      ],
+      "top3": [],
+      "hit": false
+    },
+    {
+      "query": "给室内空间布光并渲染，气氛温暖",
+      "target": [
+        "I/blender-rendering-workflow"
+      ],
+      "top3": [
+        "I/blender-rendering-workflow",
+        "A/cozy-wholesome-mood",
+        "A/liminal-space-style"
+      ],
+      "hit": true
+    }
+  ],
+  "with_hints": [
+    {
+      "query": "制作一台桌面复古收音机。横向圆角机身，左侧扬声器，右侧调频刻度盘和两枚旋钮，顶部有提手。造型温和、重心稳定，部件之间有清楚的主次。只做灰色白模，不加贴图、文字或装饰性背景。",
+      "target": [
+        "A/prop-artist",
+        "I/blender-modeling-workflow"
+      ],
+      "top3": [
+        "A/prop-artist",
+        "I/blender-modeling-workflow",
+        "I/blender-mcp-integration"
+      ],
+      "hit": true
+    },
+    {
+      "query": "格栅悬空，表盘和机身没接上，查一下",
+      "target": [
+        "I/blender-asset-validation"
+      ],
+      "top3": [
+        "I/blender-asset-validation",
+        "I/blender-modeling-workflow"
+      ],
+      "hit": true
+    },
+    {
+      "query": "用参考图还原这个物体的三维结构",
+      "target": [
+        "R/reference-to-3d"
+      ],
+      "top3": [
+        "R/reference-to-3d",
+        "R/wireframe-to-3d",
+        "A/psx-horror-style"
+      ],
+      "hit": true
+    },
+    {
+      "query": "给铜壶做旧，保留金属磨损和粗糙度变化",
+      "target": [
+        "E/blender-pbr-materials"
+      ],
+      "top3": [
+        "E/blender-pbr-materials",
+        "A/procedural-modeling"
+      ],
+      "hit": true
+    },
+    {
+      "query": "人物走动的时候脚底打滑，看看哪里错了",
+      "target": [
+        "I/blender-animation-workflow"
+      ],
+      "top3": [
+        "I/blender-animation-workflow"
+      ],
+      "hit": true
+    },
+    {
+      "query": "给室内空间布光并渲染，气氛温暖",
+      "target": [
+        "I/blender-rendering-workflow"
+      ],
+      "top3": [
+        "I/blender-rendering-workflow",
+        "A/cozy-wholesome-mood",
+        "A/liminal-space-style"
+      ],
+      "hit": true
+    }
+  ],
+  "budget": [
+    {
+      "trial": "V3A1",
+      "executions": 2,
+      "first_save_code": null,
+      "fourth_without_save": false
+    },
+    {
+      "trial": "V3B2",
+      "executions": 2,
+      "first_save_code": null,
+      "fourth_without_save": false
+    },
+    {
+      "trial": "V3A2",
+      "executions": 5,
+      "first_save_code": 5,
+      "fourth_without_save": true
+    },
+    {
+      "trial": "V3B3",
+      "executions": 4,
+      "first_save_code": 4,
+      "fourth_without_save": false
+    },
+    {
+      "trial": "V3A3",
+      "executions": 4,
+      "first_save_code": 3,
+      "fourth_without_save": false
+    },
+    {
+      "trial": "V3B4",
+      "executions": 5,
+      "first_save_code": 5,
+      "fourth_without_save": true
+    }
+  ]
+}

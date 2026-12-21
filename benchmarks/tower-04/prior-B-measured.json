@@ -1,0 +1,56 @@
+{
+  "subject": "广州塔",
+  "group": "B",
+  "sha256": "3325ad7f4ad0d30a97fa74363a75b1693c8848abdbc28bea665cbd8daa825020",
+  "measurements": {
+    "bracing": {
+      "value": false,
+      "evidence": "人工核对 B 的 13 个网格、生成脚本和腰部复拍，外筒只有立柱和环梁"
+    },
+    "cabins": {
+      "value": 0,
+      "evidence": "人工核对 B 的 13 个网格、生成脚本和塔顶复拍，平台外围无球舱",
+      "unit": "个"
+    },
+    "columns": {
+      "value": 24,
+      "evidence": "Tower_Columns 逐连通分量去除封盖中心，按 10 个顶点取管心",
+      "unit": "根"
+    },
+    "rings": {
+      "value": 46,
+      "evidence": "Tower_Rings 逐连通分量按 8 个顶点取管心",
+      "unit": "道"
+    },
+    "height": {
+      "value": 600.0,
+      "evidence": "Tower_Antenna 最高点，排除灯具",
+      "unit": "m"
+    },
+    "body": {
+      "value": 454.0,
+      "evidence": "外筒立柱中心线的共同上端标高，地面为零",
+      "unit": "m"
+    },
+    "ring_tilt": {
+      "value": 0.0,
+      "evidence": "Tower_Rings 逐连通分量按 8 个顶点取管心，逐道拟合平面，倾角范围 0.00 至 0.00 度，取中位数",
+      "unit": "°"
+    },
+    "waist_z": {
+      "value": 298.0,
+      "evidence": "每 0.25 米水平截取立柱中心线，取拟合椭圆面积最小处，未计钢管外径",
+      "unit": "m"
+    },
+    "waist_major": {
+      "value": 30.019,
+      "evidence": "每 0.25 米水平截取立柱中心线，取拟合椭圆面积最小处，未计钢管外径",
+      "unit": "m"
+    },
+    "waist_minor": {
+      "value": 24.014,
+      "evidence": "每 0.25 米水平截取立柱中心线，取拟合椭圆面积最小处，未计钢管外径",
+      "unit": "m"
+    }
+  }
+}

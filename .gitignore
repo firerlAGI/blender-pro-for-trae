@@ -4,3 +4,26 @@ __pycache__/
 *.blend[0-9]*
 /scratch/
 /renders/
+/.trae/mcp.json
+/blender-pro-output/
+
+# Local research, generated files and distribution drafts
+/work/
+/research/local/
+/dist/
+/community/trae-*/
+/benchmarks/**/*.npz
+node_modules/
+*.py[cod]
+*.blend
+*.vsix
+.env
+.env.*
+!.env.example
+
+# Local editor settings and unprocessed study inputs
+/.agents/
+/.trae/skills/*/agents/
+/benchmarks/nai-061/B-first-front.png
+/benchmarks/zun-061/stages/
+/benchmarks/phone-fit/recipe/face.png

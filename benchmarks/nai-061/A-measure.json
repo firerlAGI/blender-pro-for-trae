@@ -1,0 +1,18 @@
+{
+  "unused": 0,
+  "sha256": "18c34781dc177d95c03a4a7b2de993b113823fb6e614c894196e414b347d6ba5",
+  "height_mm": 2085.8960151672363,
+  "width_mm": 1781.8874716758728,
+  "depth_mm": 2034.7018837928772,
+  "count": 26,
+  "triangles": 43720,
+  "degenerate": 0,
+  "mm_per_unit": 1000.0,
+  "profile_meshes": [
+    "Nailong_Body",
+    "Nailong_Head"
+  ],
+  "head_mm": 1440.0010704994202,
+  "belly_mm": 1040.0006771087646,
+  "ratio": 1.384615512465501
+}

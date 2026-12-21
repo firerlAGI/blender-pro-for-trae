@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>广州塔 · TRAE 前后对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8f6;color:#19282b;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1160px;margin:auto;padding:24px 3vw 32px}
+header,nav,.tag,.bar{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:8px}
+header{border-bottom:1px solid #ccd3d3;padding:0 0 12px}header b{letter-spacing:.12em;font-size:12px}
+header span,small,footer{font-size:13px;color:#4a5d65}
+h1{margin:15px 0;font-size:30px;letter-spacing:.02em}
+nav{justify-content:flex-start;gap:5px}
+button{font:inherit;font-size:14px;background:none;border:1px solid #c3cccc;border-radius:8px;padding:5px 12px;cursor:pointer;color:inherit}
+button:hover{border-color:#1d5562}button[aria-pressed=true]{background:#163e48;border-color:#163e48;color:white}
+#pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px auto 0}
+article{border-radius:12px;overflow:hidden;background:linear-gradient(180deg,#dce5ed,#f1f4f6 62%,#d8dfe4)}
+.tag{padding:12px 18px 0;gap:0}.tag b{font-size:17px}.tag span{font:13px ui-monospace,monospace;color:#455863}
+.frame{display:flex;align-items:center;justify-content:center;overflow:hidden;width:100%;height:clamp(540px,75vh,1080px);position:relative}
+img{width:100%;height:100%;object-fit:contain;display:block;transform-origin:center center}
+.detail .frame{height:auto;aspect-ratio:0.95}
+.raw .frame{height:auto;aspect-ratio:16/9;margin-top:10px}.raw img{object-fit:contain}body.dark article{background:linear-gradient(180deg,#101f30,#34455b)}body.dark .tag *{color:#edf4ff}
+.bar{margin:12px 0}.bar span{display:flex;align-items:center;gap:8px}
+input{accent-color:#164c5b;width:135px}footer{border-top:1px solid #d8dedd;margin-top:14px;padding-top:12px}
+@media(max-width:680px){main{padding:12px 2vw}h1{font-size:24px}.tag{display:block;padding:8px 8px 0}.tag b,.tag span{display:block;font-size:14px}.tag span{font-size:10px}.frame{height:112vw}.bar,nav{gap:4px}button{font-size:13px;padding:4px 9px}#pair{gap:4px}}
+</style>
+<main>
+<header><b>TRAE　 /　广州塔</b><span>两组提示词均为「做一个广州塔」</span></header>
+<h1>原版与新版对照</h1>
+<nav id="views"></nav>
+<div class="bar"><span><button id="blind">随机隐藏版本</button><button id="theme">深色背景</button></span><span>同步放大<input type="range" min="1" max="5" value="1" step=".1" aria-label="同步放大"><button id="reset">复位</button></span></div>
+<div id="pair">
+<article><div class="tag"><b></b><span></span></div><div class="frame"><img></div></article>
+<article><div class="tag"><b></b><span></span></div><div class="frame"><img></div></article>
+</div>
+<footer>在任一画面拖动可同时平移两边。全塔按各自塔高对齐，便于比较比例。「原场景」保留各自的镜头和灯光。其余视图统一机位和灯光，移除画面外延伸的大地面，仅「灰模」改用统一材质。原始场景保留在独立的 Blender 文件中。<p id="note"></p></footer>
+</main>
+<script>
+const data=__DATA__;
+const $=s=>document.querySelector(s);
+const range=$('input'), pair=$('#pair'), pics=[...document.querySelectorAll('img')];
+let view='angle', hidden=false, reverse=false, x=0,y=0,drag=null;
+function transform(){for(const img of pics)img.style.transform='translate('+x+'px,'+y+'px) scale('+range.value+')'}
+function reset(){x=y=0;range.value=1;transform()}
+function display(){
+ pair.classList.toggle('raw',view==='scene');pair.classList.toggle('detail',['base','waist','top'].includes(view));
+ for(const b of $('#views').children)b.setAttribute('aria-pressed',String(view===b.value));
+ pics.forEach((img,i)=>{
+  const k=reverse?1-i:i, t=img.closest('article').querySelector('.tag');
+  t.firstChild.textContent=hidden?'样本 '+(i+1):['原版','新版'][k];
+  t.lastChild.textContent=hidden?'':['/blender','/blender-art-studio'][k];
+  img.src=data.sources[k][view];img.alt=t.firstChild.textContent+' · '+data.views[view];
+ });
+ $('#note').textContent=hidden?'':data.note;
+ $('#blind').textContent=hidden?'揭示版本':'随机隐藏版本';reset()
+}
+for(const [k,v] of Object.entries(data.views)){
+ let b=document.createElement('button');b.textContent=v;b.value=k;b.onclick=()=>{view=k;display()};$('#views').append(b);
+}
+for(const img of pics){
+ const f=img.parentElement;
+ img.draggable=false;f.style.touchAction='none';f.style.cursor='grab';
+ f.onpointerdown=e=>{f.setPointerCapture(e.pointerId);drag=[e.clientX-x,e.clientY-y]};
+ f.onpointermove=e=>{if(drag){x=e.clientX-drag[0];y=e.clientY-drag[1];transform()}};
+ f.onlostpointercapture=()=>drag=null;
+}
+range.oninput=transform;
+$('#reset').onclick=reset;
+$('#theme').onclick=()=>{$('#theme').textContent=document.body.classList.toggle('dark')?'浅色背景':'深色背景'};
+$('#blind').onclick=()=>{hidden=!hidden;reverse=hidden&&Math.random()<.5;display()};
+display()
+</script></html>

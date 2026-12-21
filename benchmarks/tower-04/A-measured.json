@@ -1,0 +1,56 @@
+{
+  "subject": "广州塔",
+  "group": "A",
+  "sha256": "bc3909d30d2962461175b97519012061a32812f8b5c1f5ea694d9a0ddd5b6b19",
+  "measurements": {
+    "bracing": {
+      "value": false,
+      "evidence": "逐项检查原版全部 37 个曲线和网格对象、脚本及复拍图。外筒只有立柱、环梁和节点，未见独立斜撑。"
+    },
+    "cabins": {
+      "value": 0,
+      "evidence": "核对平台、栏杆、天线、灯具及全场几何，平台周围未见轨道和球舱。",
+      "unit": "个"
+    },
+    "columns": {
+      "value": 24,
+      "evidence": "CT_Columns 中跨越全高的独立曲线路径",
+      "unit": "根"
+    },
+    "rings": {
+      "value": 46,
+      "evidence": "CT_Rings 的独立闭合曲线路径",
+      "unit": "道"
+    },
+    "height": {
+      "value": 600.0,
+      "evidence": "CT_Mast 各段的最高顶点，排除航标灯",
+      "unit": "m"
+    },
+    "body": {
+      "value": 454.0,
+      "evidence": "外筒立柱中心线的共同上端标高，地面为零",
+      "unit": "m"
+    },
+    "ring_tilt": {
+      "value": 0.0,
+      "evidence": "CT_Rings 的独立闭合曲线路径，逐道拟合平面，倾角范围 0.00 至 0.00 度，取中位数",
+      "unit": "°"
+    },
+    "waist_z": {
+      "value": 279.5,
+      "evidence": "每 0.25 米水平截取立柱中心线，取拟合椭圆面积最小处，未计钢管外径",
+      "unit": "m"
+    },
+    "waist_major": {
+      "value": 32.009,
+      "evidence": "每 0.25 米水平截取立柱中心线，取拟合椭圆面积最小处，未计钢管外径",
+      "unit": "m"
+    },
+    "waist_minor": {
+      "value": 22.0,
+      "evidence": "每 0.25 米水平截取立柱中心线，取拟合椭圆面积最小处，未计钢管外径",
+      "unit": "m"
+    }
+  }
+}

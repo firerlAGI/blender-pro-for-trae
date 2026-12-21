@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>四羊方尊 · TRAE 建模对照</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:28px 3.4vw;max-width:1260px;background:#f6f6f1;color:#143b34;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+header,nav,.tag,.bar,.tools{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{font-weight:600;letter-spacing:.14em;font-size:12px;color:#87683e;border-bottom:1px solid #cdd5d0;padding-bottom:12px}
+h1{font-size:clamp(25px,3.4vw,42px);letter-spacing:-.03em;line-height:1.2;margin:24px 0 6px}
+p,footer{color:#50635e;margin:4px 0 16px}nav{justify-content:flex-start;gap:6px}
+button{cursor:pointer;padding:6px 13px;font:inherit;font-size:14px;border:1px solid #bdcbc6;background:#fff9;border-radius:8px;color:#1d3d35}
+button:hover{border-color:#306350}button[aria-pressed=true],#blind{background:#145146;color:white;border-color:#145146}
+.process{max-width:960px;margin:auto}.process img{height:auto;margin:6px auto 16px;border-radius:8px}#pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+article{overflow:hidden;border-radius:14px;background:#e0ebe6;min-width:0}
+.tag{padding:12px 16px;font-size:17px;gap:0}.tag span{font:13px ui-monospace,monospace;color:#44645c}
+.frame{aspect-ratio:1000/864;overflow:hidden;position:relative;touch-action:none;cursor:grab;background:#e5e7e3}
+img{display:block;width:100%;height:100%;object-fit:contain;transform-origin:center;user-select:none}
+#pair[data-view=section] .frame{background:#fafcfd}
+.bar{margin:12px 0 6px}.tools{justify-content:flex-start}input{accent-color:#145146;width:120px;vertical-align:middle}
+#caption{margin:8px 0 18px;min-height:1.6em;font-size:14px}h2{margin:16px 0 6px;font-size:21px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+td,th{border-bottom:1px solid #d2dcd7;text-align:right;padding:9px 7px}td:first-child,th:first-child{text-align:left}
+th{background:#e1ebe7}summary{cursor:pointer;margin:16px 0 6px;font-weight:600}details,footer{font-size:13px}footer{border-top:1px solid #d2dcd7;margin-top:18px;padding-top:14px}
+@media(max-width:680px){body{padding:14px 2.5vw}.tag{display:block;padding:8px;font-size:14px}.tag span{display:block;font-size:10px}#pair{gap:4px}button{padding:5px 8px;font-size:13px}input{width:76px}td,th{padding:7px 3px;font-size:12px}nav,.bar,.tools{gap:4px}}
+#turn:not([hidden]){display:flex;gap:12px;align-items:center;margin:14px auto 0;justify-content:center}#turn input{width:min(520px,55vw)}#turn output{font-variant-numeric:tabular-nums;width:44px}
+#pair[data-view=motif]{grid-template-columns:1fr}#pair[data-view=motif] .frame{aspect-ratio:2/1}
+</style>
+<header><span>TRAE CN　/　BLENDER</span><span>2026.12.20</span></header>
+<h1>做一个四羊方尊</h1>
+<p>两边只收到这一句话。原场景保留各自的布光。复拍统一视角和布光，按各自外形取景。尺寸请看下表。</p>
+<nav></nav>
+<div id="turn" hidden><button id="prev" aria-label="上一个角度">‹</button><input aria-label="绕器身角度" type="range" min="0" max="23" value="0" step="1"><button id="next" aria-label="下一个角度">›</button><output>0°</output></div>
+<div id="pair"></div>
+<div class="bar"><div class="tools"><label>缩放 <input type="range" min="1" max="5" step=".05" value="1"></label><button id="reset">复位</button></div><div class="tools"><button id="swap">交换左右</button><button id="blind">随机盲看</button></div></div>
+<p id="caption"></p>
+<section id="facts">
+<h2>成品实测</h2>
+<table><thead></thead><tbody></tbody></table>
+<details><summary>怎样测量</summary>
+<p>从保存的 Blender 场景读取修改器生效后的网格，按场景的单位换算。复拍只在临时副本中添加摄影棚和相机。斜视、正面、侧面、背面和灰模使用相同的取景规则，近景按各自器高或宽度取景。</p>
+<p>通高和整体宽度包含附属装饰。器身高度和口沿外跨只量主体，外跨取主体顶部 4% 高度内最宽处。内腔深度取主体最高点至轴线附近竖直向下首次碰到主体表面的落差。羊首跨度比在对准一角的正交画面中量取，分别计算两侧羊首间的最大水平跨度和器身上缘的投影宽度。两者均不计扉棱。生成计时包含读取资料、建模及自行检查。各组独立生成一次，没有追加提示或手工修模。</p>
+<p>参照<a href="https://www.chnmuseum.cn/zp/zpml/kgfjp/202108/t20210806_250991.shtml">中国国家博物馆藏品页</a>，从斜面看卷角和长吻，从正面看羊腿是否沿器腹延伸到圈足。<a href="https://www.chnmuseum.cn/portals/0/web/zt/100n/guobao_content-8.html?id=30">国博导览</a>标高 58.3 厘米，大沿边长 52.4 厘米。<a href="https://www.chnmuseum.cn/zx/gbxw/202407/t20240730_269766.shtml">国博知识卡片</a>标高 58.6 厘米，口径 44.4 厘米。两处对口部的表述不同。</p>
+</details>
+</section>
+<footer>拖动任一画面可同步平移，双击恢复初始视图。灰模统一换用无色材质。拍摄只在副本内进行，原始场景均保留。每版各生成一次。</footer>
+<script>
+const data=__DATA__, $=s=>document.querySelector(s);
+const pair=$('#pair'),range=$('.bar input'),turn=$('#turn input');
+let view='angle',hidden=false,reverse=false,x=0,y=0,drag=null;
+for(let i=0;i<2;i++)pair.insertAdjacentHTML('beforeend','<article><div class="tag"><b></b><span></span></div><div class="frame"><img draggable="false"></div></article>');
+const pics=[...pair.querySelectorAll('img')];
+function transform(){for(const img of pics)img.style.transform='translate('+x+'px,'+y+'px) scale('+range.value+')'}
+function reset(){x=y=0;range.value=1;transform()}
+function display(){
+ const ids=reverse?[1,0]:[0,1];pair.dataset.view=view;
+ $('#turn').hidden=view!=='spin';
+ for(const b of $('nav').children)b.setAttribute('aria-pressed',String(view===b.value));
+ pics.forEach((im,i)=>{
+  const m=data.samples[ids[i]],t=im.closest('article').querySelector('.tag');
+  t.firstChild.textContent=hidden?'样本 '+(i+1):m.label;t.lastChild.textContent=hidden?'':m.cmd;
+  im.src=view==='spin'?m.spin[+turn.value]:m.views[view];im.alt=t.firstChild.textContent+' · '+data.views[view];
+ });
+ $('#caption').textContent=({original:'两边各自生成的原场景主图，使用各自的灯光、摄影机和布景。',draft:'两边首次生成器身时的留档，均未加羊首。',second:'中途快照。请观察各角是否都有成形的羊首。',third:'两组自行复查后的快照。各阶段按进度对照，拍摄时间不同。',section:'左右按相同毫米比例绘制。剖切面沿正面中心线附近穿过模型，只显示与网格相交的线段。',angle:'对准一角，比较羊脸、双角和两侧的羊首轮廓。',spin:'拖动滑杆让两件器物同步转动，每格 15°。',detail:'近看羊角、眼睛和口鼻。',shoulder:'查看肩部浮雕与扉棱。',foot:'查看器腹、羊腿与圈足之间的连接。',white:'统一换用灰色材质，观察真实起伏。',rim:'观察方口、内壁和颈部装饰。',top:'比较方口和四只羊头占据的位置。'})[view]||'';
+ $('#facts').hidden=hidden;
+ $('thead').innerHTML='<tr><th>项目</th>'+ids.map(i=>'<th>'+data.samples[i].label+'</th>').join('')+'</tr>';
+ $('tbody').innerHTML=data.table.map(r=>'<tr><td>'+r[0]+'</td>'+ids.map(i=>'<td>'+r[i+1]+'</td>').join('')+'</tr>').join('');
+ $('#blind').textContent=hidden?'揭示版本':'随机盲看';reset()
+}
+for(const [id,s] of Object.entries(data.views)){
+ const b=document.createElement('button');b.textContent=s;b.value=id;b.onclick=()=>{view=id;display()};$('nav').append(b)
+}
+for(const im of pics){
+ const f=im.parentElement;f.onpointerdown=e=>{f.setPointerCapture(e.pointerId);drag=[e.clientX-x,e.clientY-y]};
+ f.onpointermove=e=>{if(drag){x=e.clientX-drag[0];y=e.clientY-drag[1];transform()}};
+ f.onlostpointercapture=()=>drag=null;f.ondblclick=reset
+}
+function spinBy(step){
+ turn.value=(+turn.value+step+24)%24;
+ $('#turn output').textContent=(+turn.value*15)+'°';
+ pics.forEach((pic,i)=>{pic.src=data.samples[reverse?1-i:i].spin[+turn.value]})
+}
+turn.oninput=()=>spinBy(0);$('#prev').onclick=()=>spinBy(-1);$('#next').onclick=()=>spinBy(1);
+range.oninput=transform;$('#reset').onclick=reset;
+$('#swap').onclick=()=>{reverse=!reverse;display()};
+$('#blind').onclick=()=>{hidden=!hidden;if(hidden)reverse=Math.random()<.5;display()};display()
+</script></html>

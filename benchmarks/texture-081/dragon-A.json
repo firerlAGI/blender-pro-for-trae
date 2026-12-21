@@ -1,0 +1,32 @@
+{
+  "axis": "front",
+  "uv": [
+    {
+      "object": "Qinghua_Dragon_Vase",
+      "render_uv": "UVMap",
+      "triangles": 797952,
+      "degenerate_geometry": 0,
+      "collapsed_or_invalid_uv": 63443,
+      "by_slot": {
+        "0": {
+          "material": "Qinghua_Porcelain",
+          "triangles": 797952,
+          "collapsed_or_invalid_uv": 63443,
+          "degenerate_geometry": 0,
+          "worst_evaluated_face": 397882,
+          "measured": 734509,
+          "stretch_p95": 7485052.918,
+          "stretch_max": 25823692269890.285
+        }
+      },
+      "measured": 734509,
+      "stretch_p95": 7485052.918,
+      "stretch_max": 25823692269890.285
+    },
+    {
+      "object": "Studio_Cyclorama",
+      "render_uv": null
+    }
+  ],
+  "not_measured": []
+}

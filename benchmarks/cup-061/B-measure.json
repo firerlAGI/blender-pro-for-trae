@@ -1,0 +1,41 @@
+{
+  "sha256": "6cfb6232592176417d40c320f5bb858443e0c27d889ecd91ddf8de1650291b9d",
+  "height_mm": 92.39999949932098,
+  "diameter_mm": 82.59999752044678,
+  "width_mm": 125.87956339120865,
+  "wall_mid_mm": 2.8300000126026923,
+  "bottom_center_mm": 5.800000391900539,
+  "stand_radius_mm": [
+    24.19999947118838,
+    27.200000923430192
+  ],
+  "inner_depth_mm": 83.79999920725822,
+  "capacity_5mm_below_rim_ml": 232.5144986520105,
+  "grip_gap_mid_mm": 43.0309605000575,
+  "upper": {
+    "intersects": true,
+    "gap_mm": 0.0,
+    "hits_inside": false,
+    "min_to_inside_mm": 0.5975256917218775
+  },
+  "lower": {
+    "intersects": true,
+    "gap_mm": 0.0,
+    "hits_inside": false,
+    "min_to_inside_mm": 1.4601843342600476
+  },
+  "islands": [
+    {
+      "triangles": 4096,
+      "watertight": true,
+      "consistent_winding": true,
+      "area_zero": 0
+    },
+    {
+      "triangles": 1796,
+      "watertight": true,
+      "consistent_winding": true,
+      "area_zero": 0
+    }
+  ]
+}

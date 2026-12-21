@@ -1,0 +1,15 @@
+{
+  "sha256": "d9ce83cfbb5262d6b15610c9bc6ab746af6e21f544f1bd39da48388d62c851d0",
+  "height_mm": 472.85970448774606,
+  "width_mm": 317.12591648101807,
+  "depth_mm": 317.1258717775345,
+  "body_triangles": 797952,
+  "objects": 1,
+  "boundary_edges": 0,
+  "multi_face_edges": 0,
+  "zero_area": 0,
+  "consistent_winding": false,
+  "volume_mm3": 16266401.510838429,
+  "crossings_xz_mm": [],
+  "axial_depth_mm": 205.26699159691094
+}

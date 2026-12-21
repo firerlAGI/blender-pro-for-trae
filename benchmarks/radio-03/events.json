@@ -1,0 +1,794 @@
+[
+  {
+    "trial": "V3B1",
+    "model": null,
+    "stop": false,
+    "seconds": null,
+    "tools": [
+      {
+        "at": 29.04,
+        "tool": "Skill"
+      },
+      {
+        "at": 29.18,
+        "tool": "Skill"
+      },
+      {
+        "at": 33.85,
+        "tool": "Read"
+      },
+      {
+        "at": 33.99,
+        "tool": "Read"
+      },
+      {
+        "at": 34.51,
+        "tool": "Read"
+      },
+      {
+        "at": 42.58,
+        "tool": "RunCommand"
+      },
+      {
+        "at": 53.91,
+        "tool": "Read"
+      },
+      {
+        "at": 54.07,
+        "tool": "Read"
+      },
+      {
+        "at": 54.28,
+        "tool": "Read"
+      },
+      {
+        "at": 78.86,
+        "tool": "RunCommand"
+      },
+      {
+        "at": 83.32,
+        "tool": "Glob"
+      },
+      {
+        "at": 83.58,
+        "tool": "Glob"
+      },
+      {
+        "at": 86.0,
+        "tool": "Read"
+      },
+      {
+        "at": 86.2,
+        "tool": "Read"
+      }
+    ],
+    "executions": 0,
+    "previews": 0,
+    "skills": 2,
+    "request_sha256": "84a37f6d85f54043df5bf6c79e437d9d946d83875408a41f29a0864213157ec3",
+    "saved": false,
+    "viewport_screenshot_calls": 0,
+    "angles": [],
+    "limit_s": 600,
+    "budget_ok": false
+  },
+  {
+    "trial": "V3A1/preflight",
+    "model": null,
+    "stop": true,
+    "seconds": 21.74,
+    "tools": [
+      {
+        "at": 4.64,
+        "tool": "Skill"
+      },
+      {
+        "at": 6.88,
+        "tool": "Glob"
+      },
+      {
+        "at": 7.58,
+        "tool": "Glob"
+      },
+      {
+        "at": 12.08,
+        "tool": "get_addon_status"
+      },
+      {
+        "at": 17.49,
+        "tool": "Read"
+      }
+    ],
+    "executions": 0,
+    "previews": 0,
+    "skills": 1,
+    "request_sha256": "84a37f6d85f54043df5bf6c79e437d9d946d83875408a41f29a0864213157ec3",
+    "saved": false,
+    "viewport_screenshot_calls": 0,
+    "angles": [],
+    "limit_s": 600,
+    "budget_ok": false
+  },
+  {
+    "trial": "V3A1",
+    "model": "deepseek-v4.1-flash-1214",
+    "stop": false,
+    "seconds": null,
+    "tools": [
+      {
+        "at": 4.16,
+        "tool": "Skill"
+      },
+      {
+        "at": 9.0,
+        "tool": "get_addon_status"
+      },
+      {
+        "at": 12.81,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 15.74,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 524.86,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 535.76,
+        "tool": "look"
+      },
+      {
+        "at": 542.75,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 546.24,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 568.43,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 572.5,
+        "tool": "look"
+      }
+    ],
+    "executions": 2,
+    "previews": 2,
+    "skills": 1,
+    "request_sha256": "84a37f6d85f54043df5bf6c79e437d9d946d83875408a41f29a0864213157ec3",
+    "saved": false,
+    "viewport_screenshot_calls": 0,
+    "angles": [
+      [
+        "front",
+        "three_quarter",
+        "right"
+      ],
+      [
+        "front",
+        "three_quarter",
+        "back"
+      ]
+    ],
+    "cutoff": "timeout",
+    "limit_s": 600,
+    "budget_ok": false,
+    "artifact": "replayed.blend",
+    "result_sha256": "3369e6fa7a39018c649e5f8d7cfdac6c92740444d01c485762fb13e367799082",
+    "modeling_steps": [
+      {
+        "objects": 48,
+        "bytes": 13343,
+        "status": "success",
+        "save": false
+      },
+      {
+        "objects": 48,
+        "bytes": 2691,
+        "status": "success",
+        "save": false
+      }
+    ]
+  },
+  {
+    "trial": "V3B2",
+    "model": "deepseek-v4.1-flash-1214",
+    "stop": false,
+    "seconds": null,
+    "tools": [
+      {
+        "at": 5.44,
+        "tool": "Skill"
+      },
+      {
+        "at": 7.81,
+        "tool": "Read"
+      },
+      {
+        "at": 8.05,
+        "tool": "Read"
+      },
+      {
+        "at": 8.3,
+        "tool": "Glob"
+      },
+      {
+        "at": 8.63,
+        "tool": "Glob"
+      },
+      {
+        "at": 13.14,
+        "tool": "Read"
+      },
+      {
+        "at": 13.15,
+        "tool": "get_addon_status"
+      },
+      {
+        "at": 13.23,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 21.39,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 436.98,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 442.08,
+        "tool": "look"
+      },
+      {
+        "at": 479.61,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 483.29,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 493.82,
+        "tool": "Read"
+      },
+      {
+        "at": 511.19,
+        "tool": "Grep"
+      },
+      {
+        "at": 511.6,
+        "tool": "Grep"
+      },
+      {
+        "at": 556.34,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 561.73,
+        "tool": "look"
+      }
+    ],
+    "executions": 2,
+    "previews": 2,
+    "skills": 1,
+    "request_sha256": "84a37f6d85f54043df5bf6c79e437d9d946d83875408a41f29a0864213157ec3",
+    "saved": false,
+    "viewport_screenshot_calls": 0,
+    "angles": [
+      [
+        "front",
+        "three_quarter",
+        "right",
+        "top"
+      ],
+      [
+        "front",
+        "three_quarter",
+        "right",
+        "back"
+      ]
+    ],
+    "cutoff": "timeout",
+    "limit_s": 600,
+    "budget_ok": false,
+    "artifact": "replayed.blend",
+    "result_sha256": "657bd90dc752818e6652ca3cd74dd6a3b905d4e66366eb2a00e3bd7ada765cbd",
+    "modeling_steps": [
+      {
+        "objects": 36,
+        "bytes": 21837,
+        "status": "success",
+        "save": false
+      },
+      {
+        "objects": 36,
+        "bytes": 7806,
+        "status": "success",
+        "save": false
+      }
+    ]
+  },
+  {
+    "trial": "V3A2",
+    "model": "deepseek-v4.1-flash-1214",
+    "stop": true,
+    "seconds": 386.53,
+    "tools": [
+      {
+        "at": 3.93,
+        "tool": "Skill"
+      },
+      {
+        "at": 7.68,
+        "tool": "Glob"
+      },
+      {
+        "at": 7.7,
+        "tool": "get_addon_status"
+      },
+      {
+        "at": 11.29,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 190.24,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 190.26,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 203.4,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 206.29,
+        "tool": "Read"
+      },
+      {
+        "at": 334.52,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 338.29,
+        "tool": "look"
+      },
+      {
+        "at": 360.58,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 363.7,
+        "tool": "look"
+      },
+      {
+        "at": 380.73,
+        "tool": "execute_blender_code"
+      }
+    ],
+    "executions": 5,
+    "previews": 2,
+    "skills": 1,
+    "request_sha256": "84a37f6d85f54043df5bf6c79e437d9d946d83875408a41f29a0864213157ec3",
+    "saved": true,
+    "viewport_screenshot_calls": 0,
+    "angles": [
+      [
+        "front",
+        "three_quarter",
+        "right"
+      ],
+      [
+        "front",
+        "three_quarter"
+      ]
+    ],
+    "limit_s": 1200,
+    "budget_ok": false,
+    "artifact": "result.blend",
+    "result_sha256": "b9b7b52831cc8c61f8037a547cccefbd2777278cf1df8d4053a3fe182e2f3d09",
+    "modeling_steps": [
+      {
+        "objects": 38,
+        "bytes": 10632,
+        "status": "error",
+        "save": false
+      },
+      {
+        "objects": 38,
+        "bytes": 1283,
+        "status": "success",
+        "save": false
+      },
+      {
+        "objects": 49,
+        "bytes": 9413,
+        "status": "success",
+        "save": false
+      },
+      {
+        "objects": 49,
+        "bytes": 1106,
+        "status": "success",
+        "save": false
+      },
+      {
+        "objects": 49,
+        "bytes": 2002,
+        "status": "success",
+        "save": true
+      }
+    ]
+  },
+  {
+    "trial": "V3B3",
+    "model": "deepseek-v4.1-flash-1214",
+    "stop": true,
+    "seconds": 813.32,
+    "tools": [
+      {
+        "at": 6.07,
+        "tool": "Skill"
+      },
+      {
+        "at": 6.46,
+        "tool": "Skill"
+      },
+      {
+        "at": 9.55,
+        "tool": "Read"
+      },
+      {
+        "at": 11.68,
+        "tool": "Read"
+      },
+      {
+        "at": 11.68,
+        "tool": "get_addon_status"
+      },
+      {
+        "at": 11.69,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 52.45,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 654.59,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 662.47,
+        "tool": "Read"
+      },
+      {
+        "at": 701.58,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 706.25,
+        "tool": "look"
+      },
+      {
+        "at": 749.41,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 752.8,
+        "tool": "look"
+      },
+      {
+        "at": 791.04,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 793.64,
+        "tool": "Read"
+      },
+      {
+        "at": 797.71,
+        "tool": "get_scene_info"
+      }
+    ],
+    "executions": 4,
+    "previews": 2,
+    "skills": 2,
+    "request_sha256": "84a37f6d85f54043df5bf6c79e437d9d946d83875408a41f29a0864213157ec3",
+    "saved": true,
+    "viewport_screenshot_calls": 0,
+    "angles": [
+      [
+        "front",
+        "three_quarter",
+        "right",
+        "top"
+      ],
+      [
+        "front",
+        "three_quarter",
+        "right",
+        "back"
+      ]
+    ],
+    "limit_s": 1200,
+    "budget_ok": true,
+    "artifact": "result.blend",
+    "result_sha256": "a0489bb82d41e8442517af0ac747275d3aa2a8c80c9866cc4e6f1a89af85a26f",
+    "modeling_steps": [
+      {
+        "objects": 1,
+        "bytes": 18142,
+        "status": "error",
+        "save": false
+      },
+      {
+        "objects": 32,
+        "bytes": 18616,
+        "status": "success",
+        "save": false
+      },
+      {
+        "objects": 32,
+        "bytes": 1969,
+        "status": "success",
+        "save": false
+      },
+      {
+        "objects": 32,
+        "bytes": 5194,
+        "status": "success",
+        "save": true
+      }
+    ]
+  },
+  {
+    "trial": "V3A3",
+    "model": "deepseek-v4.1-flash-1214",
+    "stop": true,
+    "seconds": 202.54,
+    "tools": [
+      {
+        "at": 5.06,
+        "tool": "Skill"
+      },
+      {
+        "at": 8.63,
+        "tool": "get_addon_status"
+      },
+      {
+        "at": 8.66,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 11.72,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 123.24,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 127.64,
+        "tool": "look"
+      },
+      {
+        "at": 152.76,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 156.12,
+        "tool": "Read"
+      },
+      {
+        "at": 160.94,
+        "tool": "look"
+      },
+      {
+        "at": 170.53,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 189.67,
+        "tool": "execute_blender_code"
+      }
+    ],
+    "executions": 4,
+    "previews": 2,
+    "skills": 1,
+    "request_sha256": "84a37f6d85f54043df5bf6c79e437d9d946d83875408a41f29a0864213157ec3",
+    "saved": true,
+    "viewport_screenshot_calls": 1,
+    "angles": [
+      [
+        "three_quarter",
+        "front",
+        "right"
+      ],
+      [
+        "three_quarter",
+        "front"
+      ]
+    ],
+    "limit_s": 1200,
+    "budget_ok": true,
+    "artifact": "result.blend",
+    "result_sha256": "9595b71f02824f900bba6bbebda48b8e2fd48129fc924c21eef6fc67c5e1d345",
+    "modeling_steps": [
+      {
+        "objects": 18,
+        "bytes": 9155,
+        "status": "success",
+        "save": false
+      },
+      {
+        "objects": 18,
+        "bytes": 2648,
+        "status": "success",
+        "save": false
+      },
+      {
+        "objects": 18,
+        "bytes": 2075,
+        "status": "success",
+        "save": true
+      },
+      {
+        "objects": 18,
+        "bytes": 1960,
+        "status": "success",
+        "save": true
+      }
+    ]
+  },
+  {
+    "trial": "V3B4",
+    "model": "deepseek-v4.1-flash-1214",
+    "stop": true,
+    "seconds": 1143.1,
+    "tools": [
+      {
+        "at": 6.28,
+        "tool": "Skill"
+      },
+      {
+        "at": 6.69,
+        "tool": "Glob"
+      },
+      {
+        "at": 10.36,
+        "tool": "Skill"
+      },
+      {
+        "at": 10.57,
+        "tool": "Read"
+      },
+      {
+        "at": 12.98,
+        "tool": "get_addon_status"
+      },
+      {
+        "at": 12.98,
+        "tool": "Read"
+      },
+      {
+        "at": 13.0,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 17.0,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 20.97,
+        "tool": "Glob"
+      },
+      {
+        "at": 21.15,
+        "tool": "Glob"
+      },
+      {
+        "at": 954.29,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 954.3,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 957.6,
+        "tool": "look"
+      },
+      {
+        "at": 967.47,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 970.48,
+        "tool": "Read"
+      },
+      {
+        "at": 977.95,
+        "tool": "get_scene_info"
+      },
+      {
+        "at": 1010.16,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 1015.51,
+        "tool": "look"
+      },
+      {
+        "at": 1070.62,
+        "tool": "execute_blender_code"
+      },
+      {
+        "at": 1136.29,
+        "tool": "execute_blender_code"
+      }
+    ],
+    "executions": 5,
+    "previews": 2,
+    "skills": 2,
+    "request_sha256": "84a37f6d85f54043df5bf6c79e437d9d946d83875408a41f29a0864213157ec3",
+    "saved": true,
+    "viewport_screenshot_calls": 0,
+    "angles": [
+      [
+        "front",
+        "right",
+        "three_quarter"
+      ],
+      [
+        "front",
+        "right",
+        "three_quarter",
+        "top",
+        "back"
+      ]
+    ],
+    "limit_s": 1200,
+    "budget_ok": false,
+    "artifact": "result.blend",
+    "result_sha256": "6975482219fc7134fb31a00de5d91d1e76e3511a75c5f554ac5934876d039a6a",
+    "modeling_steps": [
+      {
+        "objects": 0,
+        "bytes": 2857,
+        "status": "error",
+        "save": false
+      },
+      {
+        "objects": 30,
+        "bytes": 9129,
+        "status": "success",
+        "save": false
+      },
+      {
+        "objects": 54,
+        "bytes": 4808,
+        "status": "success",
+        "save": false
+      },
+      {
+        "objects": 54,
+        "bytes": 4739,
+        "status": "success",
+        "save": false
+      },
+      {
+        "objects": 54,
+        "bytes": 7216,
+        "status": "success",
+        "save": true
+      }
+    ]
+  }
+]

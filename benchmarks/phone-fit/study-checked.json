@@ -1,0 +1,569 @@
+{
+  "subject": "iPhone 18 Pro Max",
+  "units": "mm",
+  "meshes": 159,
+  "faults": {},
+  "checks": [
+    {
+      "name": "机身高",
+      "measured": 163.43001,
+      "target": 163.43,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "机身宽",
+      "measured": 77.98,
+      "target": 77.98,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "机身厚",
+      "measured": 8.75,
+      "target": 8.75,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "平台高出后盖",
+      "measured": 2.78,
+      "target": 2.78,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "镜头1 背视横坐标",
+      "measured": 14.37,
+      "target": 14.37,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "镜头1 纵坐标",
+      "measured": 14.37,
+      "target": 14.37,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "镜头1 筒径",
+      "measured": 16.58,
+      "target": 16.58,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "镜头1 镜片高出平台",
+      "measured": 2.11,
+      "target": 2.11,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "镜头2 背视横坐标",
+      "measured": 14.37,
+      "target": 14.37,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "镜头2 纵坐标",
+      "measured": 33.61,
+      "target": 33.61,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "镜头2 筒径",
+      "measured": 16.58,
+      "target": 16.58,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "镜头2 镜片高出平台",
+      "measured": 2.11,
+      "target": 2.11,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "镜头3 背视横坐标",
+      "measured": 32.49,
+      "target": 32.49,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "镜头3 纵坐标",
+      "measured": 23.99,
+      "target": 23.99,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "镜头3 筒径",
+      "measured": 16.58,
+      "target": 16.58,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "镜头3 镜片高出平台",
+      "measured": 2.11,
+      "target": 2.11,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Flash 背视横坐标",
+      "measured": 64.16,
+      "target": 64.16,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Flash 纵坐标",
+      "measured": 13.82,
+      "target": 13.82,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Flash 直径",
+      "measured": 6.9,
+      "target": 6.9,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "LiDAR 背视横坐标",
+      "measured": 64.16,
+      "target": 64.16,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "LiDAR 纵坐标",
+      "measured": 34.16,
+      "target": 34.16,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "LiDAR 直径",
+      "measured": 6.9,
+      "target": 6.9,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Rear mic 背视横坐标",
+      "measured": 64.16,
+      "target": 64.16,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Rear mic 纵坐标",
+      "measured": 23.99,
+      "target": 23.99,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Rear mic 直径",
+      "measured": 1.15,
+      "target": 1.15,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Action 纵坐标",
+      "measured": 34.28,
+      "target": 34.28,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Action 宽",
+      "measured": 2.66,
+      "target": 2.66,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Action 长",
+      "measured": 6.90001,
+      "target": 6.9,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Action 外凸",
+      "measured": 0.45,
+      "target": 0.45,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Volume + 纵坐标",
+      "measured": 48.43,
+      "target": 48.43,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Volume + 宽",
+      "measured": 2.66,
+      "target": 2.66,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Volume + 长",
+      "measured": 11.2,
+      "target": 11.2,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Volume + 外凸",
+      "measured": 0.45,
+      "target": 0.45,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Volume - 纵坐标",
+      "measured": 62.63,
+      "target": 62.63,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Volume - 宽",
+      "measured": 2.66,
+      "target": 2.66,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Volume - 长",
+      "measured": 11.2,
+      "target": 11.2,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Volume - 外凸",
+      "measured": 0.45,
+      "target": 0.45,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Side 纵坐标",
+      "measured": 55.53,
+      "target": 55.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Side 宽",
+      "measured": 2.66,
+      "target": 2.66,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Side 长",
+      "measured": 17.7,
+      "target": 17.7,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Side 外凸",
+      "measured": 0.45,
+      "target": 0.45,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Camera control 纵坐标",
+      "measured": 111.82,
+      "target": 111.82,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Camera control 宽",
+      "measured": 3.03,
+      "target": 3.03,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Camera control 长",
+      "measured": 17.1,
+      "target": 17.1,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "Camera control 外凸",
+      "measured": 0.0,
+      "target": 0,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "显示宽",
+      "measured": 72.86,
+      "target": 72.86,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "显示高",
+      "measured": 158.31001,
+      "target": 158.31,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "灵动岛宽",
+      "measured": 15.68,
+      "target": 15.68,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "灵动岛高",
+      "measured": 6.07,
+      "target": 6.07,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "灵动岛纵坐标",
+      "measured": 7.91,
+      "target": 7.91,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "SIM 中点",
+      "measured": 125.38001,
+      "target": 125.38,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "标志中点",
+      "measured": 97.51001,
+      "target": 97.51,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "标志宽",
+      "measured": 16.32,
+      "target": 16.32,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "标志高",
+      "measured": 20.04,
+      "target": 20.04,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔1 横坐标",
+      "measured": 15.4,
+      "target": 15.4,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔1 孔径",
+      "measured": 1.53,
+      "target": 1.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔2 横坐标",
+      "measured": 17.65,
+      "target": 17.65,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔2 孔径",
+      "measured": 1.53,
+      "target": 1.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔3 横坐标",
+      "measured": 19.91,
+      "target": 19.91,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔3 孔径",
+      "measured": 1.53,
+      "target": 1.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔4 横坐标",
+      "measured": 22.16,
+      "target": 22.16,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔4 孔径",
+      "measured": 1.53,
+      "target": 1.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔5 横坐标",
+      "measured": 24.42,
+      "target": 24.42,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔5 孔径",
+      "measured": 1.53,
+      "target": 1.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔6 横坐标",
+      "measured": 26.67,
+      "target": 26.67,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔6 孔径",
+      "measured": 1.53,
+      "target": 1.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔7 横坐标",
+      "measured": 51.3,
+      "target": 51.3,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔7 孔径",
+      "measured": 1.53,
+      "target": 1.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔8 横坐标",
+      "measured": 53.56,
+      "target": 53.56,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔8 孔径",
+      "measured": 1.53,
+      "target": 1.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔9 横坐标",
+      "measured": 55.81,
+      "target": 55.81,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔9 孔径",
+      "measured": 1.53,
+      "target": 1.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔10 横坐标",
+      "measured": 58.07,
+      "target": 58.07,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔10 孔径",
+      "measured": 1.53,
+      "target": 1.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔11 横坐标",
+      "measured": 60.32,
+      "target": 60.32,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔11 孔径",
+      "measured": 1.53,
+      "target": 1.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔12 横坐标",
+      "measured": 62.58,
+      "target": 62.58,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "底孔12 孔径",
+      "measured": 1.53,
+      "target": 1.53,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "USB-C 宽",
+      "measured": 9.0,
+      "target": 9,
+      "tolerance": 0.03,
+      "ok": true
+    },
+    {
+      "name": "USB-C 高",
+      "measured": 3.14,
+      "target": 3.14,
+      "tolerance": 0.03,
+      "ok": true
+    }
+  ],
+  "sha256": "53e1662fdc42e8715cf5287f111093b82c52d1a82f9ef183f1299e77641df162"
+}

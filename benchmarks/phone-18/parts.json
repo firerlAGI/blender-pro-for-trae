@@ -1,0 +1,14 @@
+{
+  "A": {
+    "frame": "Titanium Frame", "front": "Front Glass", "back": "Back Glass", "bump": "Camera Plateau",
+    "glass":["Camera 1 Lens Glass","Camera 2 Lens Glass","Camera 3 Lens Glass"],
+    "flash":"Flash Lens", "keys":["Action Button","Volume Up Button","Volume Down Button","Side Button","Camera Control Glass"],
+    "island":"Dynamic Island","port":"USB-C Port"
+  },
+  "B": {
+    "frame":"Frame_Unibody","front":"Front_Glass","back":"Back_Glass","bump":"Camera_Plateau",
+    "glass":["Lens_Tele_Glass","Lens_Main_Glass","Lens_UltraWide_Glass"],
+    "flash":"Flash_Diffuser","keys":["Btn_Action","Btn_VolumeRocker","Btn_Power","CamCtl_Surface"],
+    "island":"Dynamic_Island","port":"USB_C_Cavity"
+  }
+}

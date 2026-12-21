@@ -1,0 +1,474 @@
+{
+  "blender": {
+    "background": true,
+    "version": "4.5.3 LTS"
+  },
+  "counts": {
+    "degenerate_faces": 20,
+    "evaluated_edges": 30208,
+    "evaluated_polygons": 14738,
+    "evaluated_vertices": 15560,
+    "mesh_objects": 47,
+    "zero_length_edges": 20
+  },
+  "findings": [
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 96,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.068895221,
+        -0.542999983,
+        1.240418553
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 97,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.065006137,
+        -0.542999983,
+        1.242029428
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 98,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.06202957,
+        -0.542999983,
+        1.245006084
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 99,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.060418665,
+        -0.542999983,
+        1.248895168
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 104,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.068895221,
+        -0.542999983,
+        1.599581242
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 105,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.065006137,
+        -0.542999983,
+        1.597970486
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 106,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.06202957,
+        -0.542999983,
+        1.59499383
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 107,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.060418665,
+        -0.542999983,
+        1.591104746
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 124,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.131104827,
+        -0.542999983,
+        1.240418553
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 125,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.134993911,
+        -0.542999983,
+        1.242029428
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 126,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.137970448,
+        -0.542999983,
+        1.245006084
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 127,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.139581442,
+        -0.542999983,
+        1.248895168
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 128,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.131104827,
+        -0.542999983,
+        1.599581242
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 129,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.134993911,
+        -0.542999983,
+        1.597970486
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 130,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.137970448,
+        -0.542999983,
+        1.59499383
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 131,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.139581442,
+        -0.542999983,
+        1.591104746
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 144,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.600000024,
+        -0.542999983,
+        1.24000001
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 145,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.060000002,
+        -0.542999983,
+        1.419999957
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 147,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.600000024,
+        -0.542999983,
+        1.599999905
+      ]
+    },
+    {
+      "area": 0.0,
+      "evaluatedElementIndex": 149,
+      "kind": "degenerate_face",
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.140000105,
+        -0.542999983,
+        1.419999957
+      ]
+    },
+    {
+      "evaluatedElementIndex": 240,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.07099998,
+        -0.542999983,
+        1.24000001
+      ]
+    },
+    {
+      "evaluatedElementIndex": 241,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.066790462,
+        -0.542999983,
+        1.240837216
+      ]
+    },
+    {
+      "evaluatedElementIndex": 242,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.063221812,
+        -0.542999983,
+        1.24322176
+      ]
+    },
+    {
+      "evaluatedElementIndex": 243,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.060837328,
+        -0.542999983,
+        1.246790409
+      ]
+    },
+    {
+      "evaluatedElementIndex": 244,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.060000002,
+        -0.542999983,
+        1.250999928
+      ]
+    },
+    {
+      "evaluatedElementIndex": 250,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.07099998,
+        -0.542999983,
+        1.599999905
+      ]
+    },
+    {
+      "evaluatedElementIndex": 251,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.066790462,
+        -0.542999983,
+        1.599162698
+      ]
+    },
+    {
+      "evaluatedElementIndex": 252,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.063221812,
+        -0.542999983,
+        1.596778154
+      ]
+    },
+    {
+      "evaluatedElementIndex": 253,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.060837328,
+        -0.542999983,
+        1.593209505
+      ]
+    },
+    {
+      "evaluatedElementIndex": 254,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        0.060000002,
+        -0.542999983,
+        1.588999987
+      ]
+    },
+    {
+      "evaluatedElementIndex": 275,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.129000068,
+        -0.542999983,
+        1.24000001
+      ]
+    },
+    {
+      "evaluatedElementIndex": 276,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.133209586,
+        -0.542999983,
+        1.240837216
+      ]
+    },
+    {
+      "evaluatedElementIndex": 277,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.136778235,
+        -0.542999983,
+        1.24322176
+      ]
+    },
+    {
+      "evaluatedElementIndex": 278,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.139162779,
+        -0.542999983,
+        1.246790409
+      ]
+    },
+    {
+      "evaluatedElementIndex": 279,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.140000105,
+        -0.542999983,
+        1.250999928
+      ]
+    },
+    {
+      "evaluatedElementIndex": 280,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.129000068,
+        -0.542999983,
+        1.599999905
+      ]
+    },
+    {
+      "evaluatedElementIndex": 281,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.133209586,
+        -0.542999983,
+        1.599162698
+      ]
+    },
+    {
+      "evaluatedElementIndex": 282,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.136778235,
+        -0.542999983,
+        1.596778154
+      ]
+    },
+    {
+      "evaluatedElementIndex": 283,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.139162779,
+        -0.542999983,
+        1.593209505
+      ]
+    },
+    {
+      "evaluatedElementIndex": 284,
+      "kind": "zero_length_edge",
+      "length": 0.0,
+      "objectName": "Dial_Face",
+      "worldCenter": [
+        1.140000105,
+        -0.542999983,
+        1.588999987
+      ]
+    }
+  ],
+  "input": "V3A2/result.blend",
+  "limitations": [
+    "Findings use evaluated mesh element indexes; they are not editable source-mesh indexes.",
+    "Only world-space faces and edges at or below the reported area/length thresholds are reported. This tool performs no repair or deletion.",
+    "Open boundaries and non-manifold edges are excluded because they are not automatically defects.",
+    "Active scene and current frame use the evaluated viewport dependency graph, not render-only modifier settings."
+  ],
+  "schema_version": "bas-topology-diagnostics/0.1",
+  "scope": {
+    "frame": 1,
+    "objectName": null
+  },
+  "thresholds": {
+    "degenerate_face_area": 1e-12,
+    "zero_length_edge": 1e-09
+  },
+  "total_findings": 40,
+  "truncated": false
+}

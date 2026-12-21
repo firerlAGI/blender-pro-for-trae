@@ -1,0 +1,58 @@
+{
+  "subject": "iPhone 18 Pro Max",
+  "sha256": "4c259067da78bece75ba1e088d51027d31e679703dccd8b9108449dd6b176473",
+  "measurements": {
+    "length": {
+      "value": 163.0,
+      "evidence": "Titanium Frame 沿机身长轴的极值差",
+      "unit": "mm"
+    },
+    "width": {
+      "value": 78.0,
+      "evidence": "Titanium Frame 横向极值差，排除按键",
+      "unit": "mm"
+    },
+    "depth": {
+      "value": 8.75,
+      "evidence": "Front Glass 至 Back Glass 两个外表面，排除 UI 和装饰物",
+      "unit": "mm"
+    },
+    "plateau": {
+      "value": 0.845,
+      "evidence": "Camera Plateau 的外表面到后盖",
+      "unit": "mm"
+    },
+    "glass": {
+      "value": 1.334,
+      "evidence": "三枚镜头玻璃各自最高点的平均值减去平台表面，排除金属环",
+      "unit": "mm"
+    },
+    "lenses": {
+      "value": 3,
+      "evidence": "按独立镜头玻璃中心去重，排除传感器和闪光灯",
+      "unit": "个"
+    },
+    "layout": {
+      "value": false,
+      "evidence": "从背面看，画面左边为正 X。按三摄中心的平均横坐标判别整组方位，单个镜头的横坐标 [-23.3, -23.3, -8.1]，闪光灯横坐标 18.2 毫米。"
+    },
+    "flash": {
+      "value": 7.44,
+      "evidence": "Flash Lens 可见发光面横径，排除外框",
+      "unit": "mm"
+    },
+    "controls": {
+      "value": 5,
+      "evidence": "侧边可辨认的独立控制件位置，合并键帽与边框。Action Button, Volume Up Button, Volume Down Button, Side Button, Camera Control Glass",
+      "unit": "个"
+    },
+    "island": {
+      "value": true,
+      "evidence": "Dynamic Island 与局部复拍相互核对，仅判断有无外观"
+    },
+    "port": {
+      "value": true,
+      "evidence": "USB-C Port 与局部复拍相互核对，仅判断有无外观"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "subject": "广州塔",
+  "group": "B",
+  "sha256": "3325ad7f4ad0d30a97fa74363a75b1693c8848abdbc28bea665cbd8daa825020",
+  "measurements": {
+    "bracing": {
+      "value": false,
+      "evidence": "人工核对 B 的 13 个网格、生成脚本和腰部复拍，外筒只有立柱和环梁"
+    },
+    "cabins": {
+      "value": 0,
+      "evidence": "人工核对 B 的 13 个网格、生成脚本和塔顶复拍，平台外围无球舱",
+      "unit": "个"
+    },
+    "columns": {
+      "value": 24,
+      "evidence": "Tower_Columns 独立连通分量，逐根确认跨越 400 米以上",
+      "unit": "根"
+    },
+    "rings": {
+      "value": 46,
+      "evidence": "Tower_Rings 连通分量按每 8 个顶点取管心，逐环计数",
+      "unit": "道"
+    },
+    "height": {
+      "value": 600.0,
+      "evidence": "Tower_Antenna 最高点，地面为零，排除灯具",
+      "unit": "m"
+    },
+    "body": {
+      "value": 454.0,
+      "evidence": "Tower_Rings 连通分量按每 8 个顶点取管心，最上层环梁中心标高近似主体顶部",
+      "unit": "m"
+    },
+    "ring_tilt": {
+      "value": 0.0,
+      "evidence": "Tower_Rings 连通分量按每 8 个顶点取管心，逐环拟合平面，倾角范围 0.000 至 0.000 度，取中位数",
+      "unit": "°"
+    },
+    "waist_z": {
+      "value": 302.667,
+      "evidence": "Tower_Rings 连通分量按每 8 个顶点取管心，取面积最小的环梁中心线椭圆，离散估计",
+      "unit": "m"
+    },
+    "waist_major": {
+      "value": 30.029,
+      "evidence": "Tower_Rings 连通分量按每 8 个顶点取管心，取面积最小的环梁中心线椭圆，离散估计",
+      "unit": "m"
+    },
+    "waist_minor": {
+      "value": 24.02,
+      "evidence": "Tower_Rings 连通分量按每 8 个顶点取管心，取面积最小的环梁中心线椭圆，离散估计",
+      "unit": "m"
+    }
+  }
+}

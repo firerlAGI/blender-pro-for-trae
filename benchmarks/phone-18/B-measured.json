@@ -1,0 +1,58 @@
+{
+  "subject": "iPhone 18 Pro Max",
+  "sha256": "25d3dd15898c6adbb0a36275620bbcc44132701f44b8e9254f123ca219c516ee",
+  "measurements": {
+    "length": {
+      "value": 163.4,
+      "evidence": "Frame_Unibody 沿机身长轴的极值差",
+      "unit": "mm"
+    },
+    "width": {
+      "value": 78.0,
+      "evidence": "Frame_Unibody 横向极值差，排除按键",
+      "unit": "mm"
+    },
+    "depth": {
+      "value": 7.47,
+      "evidence": "Front_Glass 至 Back_Glass 两个外表面，排除 UI 和装饰物",
+      "unit": "mm"
+    },
+    "plateau": {
+      "value": 1.3,
+      "evidence": "Camera_Plateau 的外表面到后盖",
+      "unit": "mm"
+    },
+    "glass": {
+      "value": 0.9,
+      "evidence": "三枚镜头玻璃各自最高点的平均值减去平台表面，排除金属环",
+      "unit": "mm"
+    },
+    "lenses": {
+      "value": 3,
+      "evidence": "按独立镜头玻璃中心去重，排除传感器和闪光灯",
+      "unit": "个"
+    },
+    "layout": {
+      "value": true,
+      "evidence": "从背面看，画面左边为正 X。按三摄中心的平均横坐标判别整组方位，单个镜头的横坐标 [-2.2, 20.5, 20.5]，闪光灯横坐标 -28.4 毫米。"
+    },
+    "flash": {
+      "value": 6.48,
+      "evidence": "Flash_Diffuser 可见发光面横径，排除外框",
+      "unit": "mm"
+    },
+    "controls": {
+      "value": 4,
+      "evidence": "侧边可辨认的独立控制件位置，合并键帽与边框。Btn_Action, Btn_VolumeRocker, Btn_Power, CamCtl_Surface",
+      "unit": "个"
+    },
+    "island": {
+      "value": true,
+      "evidence": "Dynamic_Island 与局部复拍相互核对，仅判断有无外观"
+    },
+    "port": {
+      "value": true,
+      "evidence": "USB_C_Cavity 与局部复拍相互核对，仅判断有无外观"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "A":{"center":[0,0,0],"height":0.163,"mm_per_unit":1000,"up":[0,0,1],"back":[0,1,0],"hide":["Studio Backdrop","Studio Backdrop B"]},
+  "B":{"center":[0,0,0.0817],"height":0.1634,"mm_per_unit":1000,"up":[0,0,1],"back":[0,1,0],"hide":["Studio_Cove"]}
+}

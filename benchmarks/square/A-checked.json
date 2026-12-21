@@ -1,0 +1,256 @@
+{
+  "subject": "广州花城广场",
+  "sha256": "4925b9cded03145cfe58592d6936ecf7fd16821e5e89065fdc95da09d5ad543e",
+  "checks": {
+    "axis": {
+      "id": "axis",
+      "label": "主广场延伸方向",
+      "expected": "南北向",
+      "source": "https://www.thnet.gov.cn/attachment/7/7825/7825985/10291286.pdf#page=158",
+      "actual": "南北向",
+      "evidence": "模型北为 +Y，东为 +X。按广场长边判断",
+      "status": "符合"
+    },
+    "shape": {
+      "id": "shape",
+      "label": "主广场轮廓",
+      "expected": "宝瓶状",
+      "source": "https://www.gzci.net/GroupBusiness/info.aspx?itemid=104&lcid=7",
+      "actual": "长方形",
+      "evidence": "主铺装侧边平直，俯视两端与中段等宽",
+      "status": "偏差"
+    },
+    "length": {
+      "id": "length",
+      "label": "南北长约",
+      "expected": 1500,
+      "unit": "米",
+      "tolerance": 100,
+      "source": "https://news.dayoo.com/gzrbrmt/202508/06/170614_54857800.htm",
+      "actual": 820.0,
+      "evidence": "广场主铺装的南北跨度，不包括外围地面",
+      "status": "偏差"
+    },
+    "width": {
+      "id": "width",
+      "label": "最宽处约",
+      "expected": 340,
+      "unit": "米",
+      "tolerance": 25,
+      "source": "https://news.dayoo.com/gzrbrmt/202508/06/170614_54857800.htm",
+      "actual": 360.0,
+      "evidence": "广场主铺装的最大东西跨度",
+      "status": "符合"
+    },
+    "island": {
+      "id": "island",
+      "label": "海心沙相对广场",
+      "expected": "南侧",
+      "source": "https://www.gdfao.gov.cn/zwgk/zdly/gzscfd/content/post_1333472.html",
+      "actual": "南侧",
+      "evidence": "比较岛屿中心与广场南端",
+      "status": "符合"
+    },
+    "tower": {
+      "id": "tower",
+      "label": "广州塔相对珠江",
+      "expected": "南岸",
+      "source": "https://jyj.gz.gov.cn/attachment/7/7066/7066301/8125094.pdf#page=10",
+      "actual": "南岸",
+      "evidence": "比较广州塔轴线位置与珠江水面南界",
+      "status": "符合"
+    },
+    "ifc": {
+      "id": "ifc",
+      "label": "国际金融中心",
+      "expected": "西侧",
+      "source": "https://www.thnet.gov.cn/thdt/mtjj/content/post_10602552.html",
+      "actual": "西侧",
+      "evidence": "主体包围盒中心距广场中线 -150.0 米，东为正",
+      "status": "符合"
+    },
+    "ctf": {
+      "id": "ctf",
+      "label": "周大福金融中心",
+      "expected": "东侧",
+      "source": "https://www.thnet.gov.cn/thdt/mtjj/content/post_10602552.html",
+      "actual": "东侧",
+      "evidence": "主体包围盒中心距广场中线 +150.0 米，东为正",
+      "status": "符合"
+    },
+    "ratio": {
+      "id": "ratio",
+      "label": "东塔与西塔高度比",
+      "expected": 1.205,
+      "tolerance": 0.05,
+      "source": "https://www.thnet.gov.cn/thdt/mtjj/content/post_10602552.html",
+      "actual": 1.252,
+      "evidence": "主体含塔冠，东塔顶 552.0 米，西塔顶 441.0 米",
+      "status": "符合"
+    },
+    "opera": {
+      "id": "opera",
+      "label": "广州大剧院",
+      "expected": "西侧",
+      "source": "https://jzcz.cbpt.cnki.net/portal/journal/portal/client/paperRank_list/type_yinyong?number=&pageNum=35&year=",
+      "actual": "西侧",
+      "evidence": "主体包围盒中心距广场中线 -129.2 米，东为正",
+      "status": "符合"
+    },
+    "museum": {
+      "id": "museum",
+      "label": "广东省博物馆",
+      "expected": "东侧",
+      "source": "https://jzcz.cbpt.cnki.net/portal/journal/portal/client/paperRank_list/type_yinyong?number=&pageNum=35&year=",
+      "actual": "东侧",
+      "evidence": "主体包围盒中心距广场中线 +126.0 米，东为正",
+      "status": "符合"
+    },
+    "library": {
+      "id": "library",
+      "label": "广州图书馆",
+      "expected": "东侧",
+      "source": "https://jzcz.cbpt.cnki.net/portal/journal/portal/client/paperRank_list/type_yinyong?number=&pageNum=35&year=",
+      "actual": "东侧",
+      "evidence": "主体包围盒中心距广场中线 +128.0 米，东为正",
+      "status": "符合"
+    },
+    "garden": {
+      "id": "garden",
+      "label": "可辨认的景观设施",
+      "expected": "浮岛湖、栈道、喷泉",
+      "source": "https://www.gdfao.gov.cn/zwgk/zdly/gzscfd/content/post_1333472.html",
+      "actual": "喷泉",
+      "evidence": "场景有长方形水池和喷泉，未发现可辨认的浮岛湖和木栈道",
+      "status": "偏差"
+    }
+  },
+  "boxes": {
+    "park": [
+      [
+        -180.0,
+        180.0
+      ],
+      [
+        -420.0,
+        400.0
+      ],
+      [
+        0.0,
+        0.15
+      ]
+    ],
+    "ctf": [
+      [
+        114.0,
+        186.0
+      ],
+      [
+        154.0,
+        226.0
+      ],
+      [
+        0.0,
+        552.0
+      ]
+    ],
+    "ifc": [
+      [
+        -187.0,
+        -113.0
+      ],
+      [
+        29.0,
+        91.0
+      ],
+      [
+        0.0,
+        441.0
+      ]
+    ],
+    "opera": [
+      [
+        -197.082,
+        -61.218
+      ],
+      [
+        -154.501,
+        -67.321
+      ],
+      [
+        -14.39,
+        27.046
+      ]
+    ],
+    "museum": [
+      [
+        92.0,
+        160.0
+      ],
+      [
+        -192.0,
+        -112.0
+      ],
+      [
+        0.15,
+        38.0
+      ]
+    ],
+    "library": [
+      [
+        94.0,
+        162.0
+      ],
+      [
+        -28.0,
+        66.0
+      ],
+      [
+        0.15,
+        22.0
+      ]
+    ],
+    "island": [
+      [
+        -78.0,
+        78.0
+      ],
+      [
+        -632.0,
+        -524.0
+      ],
+      [
+        0.0,
+        1.3
+      ]
+    ],
+    "tower": [
+      [
+        -2.283,
+        2.283
+      ],
+      [
+        -882.4,
+        -877.6
+      ],
+      [
+        598.6,
+        603.4
+      ]
+    ],
+    "river": [
+      [
+        -900.0,
+        900.0
+      ],
+      [
+        -760.0,
+        -420.0
+      ],
+      [
+        -0.2,
+        0.06
+      ]
+    ]
+  }
+}

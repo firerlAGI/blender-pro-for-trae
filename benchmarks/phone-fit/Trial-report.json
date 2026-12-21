@@ -1,0 +1,290 @@
+{
+  "subject": "iPhone 18 Pro Max",
+  "scope": null,
+  "checked": null,
+  "sha256": "902f416990c4f00668bee1bc05dfe70c230d77713300cd936822142dd1185c5c",
+  "checks": {
+    "length": {
+      "label": "机身高",
+      "expected": 163.43,
+      "unit": "mm",
+      "actual": 163.39999437332153,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Body_Frame', 'span'] minus world origin on (0.0, 0.0, 1.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": -0.030005626678473618,
+      "tolerance": 0.03
+    },
+    "width": {
+      "label": "机身宽",
+      "expected": 77.98,
+      "unit": "mm",
+      "actual": 78.00000160932541,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Body_Frame', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "符合",
+      "delta": 0.020001609325404957,
+      "tolerance": 0.03
+    },
+    "depth": {
+      "label": "机身厚",
+      "expected": 8.75,
+      "unit": "mm",
+      "actual": 8.805000223219395,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Back_Glass', 'high'] minus ['Front_Glass', 'low'] on (0.0, 1.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": 0.055000223219394684,
+      "tolerance": 0.03
+    },
+    "plateau": {
+      "label": "平台高出后盖",
+      "expected": 2.78,
+      "unit": "mm",
+      "actual": 1.8199998885393143,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Camera_Plateau', 'high'] minus ['Back_Glass', 'high'] on (0.0, 1.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": -0.9600001114606855,
+      "tolerance": 0.03
+    },
+    "sapphire1": {
+      "label": "镜片高出平台 1",
+      "expected": 2.11,
+      "unit": "mm",
+      "actual": 0.520000234246254,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Lens_TL_GlassOuter', 'high'] minus ['Camera_Plateau', 'high'] on (0.0, 1.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": -1.589999765753746,
+      "tolerance": 0.03
+    },
+    "sapphire2": {
+      "label": "镜片高出平台 2",
+      "expected": 2.11,
+      "unit": "mm",
+      "actual": 0.520000234246254,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Lens_BL_GlassOuter', 'high'] minus ['Camera_Plateau', 'high'] on (0.0, 1.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": -1.589999765753746,
+      "tolerance": 0.03
+    },
+    "sapphire3": {
+      "label": "镜片高出平台 3",
+      "expected": 2.11,
+      "unit": "mm",
+      "actual": 0.520000234246254,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Lens_MID_GlassOuter', 'high'] minus ['Camera_Plateau', 'high'] on (0.0, 1.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": -1.589999765753746,
+      "tolerance": 0.03
+    },
+    "flash": {
+      "label": "闪光灯直径",
+      "expected": 6.9,
+      "unit": "mm",
+      "actual": 5.559999495744705,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Flash_Lens', 'span'] minus world origin on (1.0, 0.0, 0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": -1.3400005042552952,
+      "tolerance": 0.03
+    },
+    "flash_x": {
+      "label": "闪光灯距左边",
+      "expected": 64.16,
+      "unit": "mm",
+      "actual": 63.100000843405724,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Flash_Lens', 'mid'] minus ['Body_Frame', 'low'] on (-1.0, -0.0, -0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": -1.059999156594273,
+      "tolerance": 0.03
+    },
+    "flash_z": {
+      "label": "闪光灯距顶边",
+      "expected": 13.82,
+      "unit": "mm",
+      "actual": 17.99999549984932,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Flash_Lens', 'mid'] minus ['Body_Frame', 'low'] on (-0.0, -0.0, -1.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": 4.179995499849319,
+      "tolerance": 0.03
+    },
+    "lens_x1": {
+      "label": "镜头 1 距左边",
+      "expected": 14.37,
+      "unit": "mm",
+      "actual": 16.399999149143696,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Lens_TL_GlassOuter', 'mid'] minus ['Body_Frame', 'low'] on (-1.0, -0.0, -0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": 2.0299991491436966,
+      "tolerance": 0.03
+    },
+    "lens_z1": {
+      "label": "镜头 1 距顶边",
+      "expected": 14.37,
+      "unit": "mm",
+      "actual": 21.4999932795763,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Lens_TL_GlassOuter', 'mid'] minus ['Body_Frame', 'low'] on (-0.0, -0.0, -1.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": 7.129993279576302,
+      "tolerance": 0.03
+    },
+    "lens_x2": {
+      "label": "镜头 2 距左边",
+      "expected": 14.37,
+      "unit": "mm",
+      "actual": 16.399999149143696,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Lens_BL_GlassOuter', 'mid'] minus ['Body_Frame', 'low'] on (-1.0, -0.0, -0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": 2.0299991491436966,
+      "tolerance": 0.03
+    },
+    "lens_z2": {
+      "label": "镜头 2 距顶边",
+      "expected": 33.61,
+      "unit": "mm",
+      "actual": 40.89999571442604,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Lens_BL_GlassOuter', 'mid'] minus ['Body_Frame', 'low'] on (-0.0, -0.0, -1.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": 7.289995714426041,
+      "tolerance": 0.03
+    },
+    "lens_x3": {
+      "label": "镜头 3 距左边",
+      "expected": 32.49,
+      "unit": "mm",
+      "actual": 35.40000063367188,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Lens_MID_GlassOuter', 'mid'] minus ['Body_Frame', 'low'] on (-1.0, -0.0, -0.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": 2.910000633671878,
+      "tolerance": 0.03
+    },
+    "lens_z3": {
+      "label": "镜头 3 距顶边",
+      "expected": 23.99,
+      "unit": "mm",
+      "actual": 31.199995428323746,
+      "actual_unit": "mm",
+      "evidence": "evaluated mesh ['Lens_MID_GlassOuter', 'mid'] minus ['Body_Frame', 'low'] on (-0.0, -0.0, -1.0)",
+      "source": "https://developer-mdn.apple.com/download/files/accessories/dimensional-drawings/iphone-18-pro-max.pdf#page=2",
+      "status": "偏差",
+      "delta": 7.209995428323747,
+      "tolerance": 0.03
+    }
+  },
+  "counts": {
+    "符合": 1,
+    "偏差": 15,
+    "未核": 0
+  },
+  "layout": {
+    "status": "偏差",
+    "frame": "Body_Frame",
+    "checks": [
+      {
+        "part": "Lens_TL_GlassOuter",
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "status": "偏差"
+      },
+      {
+        "part": "Lens_BL_GlassOuter",
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "status": "偏差"
+      },
+      {
+        "part": "Lens_MID_GlassOuter",
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "status": "偏差"
+      },
+      {
+        "part": "Flash_Lens",
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "status": "偏差"
+      },
+      {
+        "part": "Lens_TL_GlassOuter",
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "status": "偏差"
+      },
+      {
+        "part": "Lens_BL_GlassOuter",
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "status": "偏差"
+      },
+      {
+        "part": "Lens_MID_GlassOuter",
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "status": "偏差"
+      },
+      {
+        "part": "Flash_Lens",
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "status": "偏差"
+      }
+    ]
+  },
+  "keys": 5,
+  "checker": "2c9567829739ab096efe77f76ba046b356202f61a5f4885aa657d288dbc2a25d",
+  "center_errors": [
+    7.413346121174119,
+    7.567359781447832,
+    7.775097283276915
+  ]
+}

@@ -1,0 +1,558 @@
+[
+  {
+    "group": "A",
+    "prompt": "/blender 做一个 iPhone 18 Pro Max",
+    "model": "deepseek-v4.1-flash-1214",
+    "seconds": 785.74,
+    "start": "2026-12-18T09:37:46.827140+00:00",
+    "stop": "2026-12-18T09:50:52.562295+00:00",
+    "calls": [
+      {
+        "elapsed": 2.77,
+        "tool": "Skill"
+      },
+      {
+        "elapsed": 6.22,
+        "tool": "mcp__mcp_plugin_blender_blender__get_addon_status"
+      },
+      {
+        "elapsed": 6.22,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 80.15,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 151.07,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 156.37,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 159.35,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 198.78,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 201.77,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 238.61,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 243.47,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 263.42,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 266.02,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 283.75,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 286.31,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 309.71,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 312.62,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 327.97,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 331.14,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 365.67,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 370.58,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 377.29,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 389.77,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 393.08,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 404.5,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 447.79,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 467.27,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 472.8,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 472.84,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 482.21,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 482.27,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 490.66,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 520.0,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 528.87,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 532.24,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 568.43,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 578.42,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 581.84,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 596.39,
+        "tool": "Glob"
+      },
+      {
+        "elapsed": 606.23,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 611.19,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 632.08,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 636.47,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 641.1,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 662.51,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 668.55,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 673.78,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 694.77,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 700.76,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 711.22,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 717.38,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 732.74,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 745.48,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 751.85,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 763.64,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 770.41,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      }
+    ],
+    "objects_start": 0,
+    "objects_end": 92,
+    "sha256": "4c259067da78bece75ba1e088d51027d31e679703dccd8b9108449dd6b176473",
+    "source": [
+      "captured.blend"
+    ]
+  },
+  {
+    "group": "B",
+    "prompt": "/blender-art-studio 做一个 iPhone 18 Pro Max",
+    "model": "deepseek-v4.1-flash-1214",
+    "seconds": 903.0,
+    "start": "2026-12-18T09:37:46.828736+00:00",
+    "stop": "2026-12-18T09:52:49.825828+00:00",
+    "calls": [
+      {
+        "elapsed": 2.79,
+        "tool": "Skill"
+      },
+      {
+        "elapsed": 5.27,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 5.44,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 5.66,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 5.99,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 11.12,
+        "tool": "mcp__mcp_plugin_blender_blender__get_addon_status"
+      },
+      {
+        "elapsed": 11.14,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 18.8,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      },
+      {
+        "elapsed": 20.83,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 21.53,
+        "tool": "Grep"
+      },
+      {
+        "elapsed": 27.63,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 28.36,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 32.55,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 32.65,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 33.08,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 42.7,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 43.02,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 43.22,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 73.04,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 78.16,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 78.29,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 78.58,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 78.81,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 89.88,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 92.21,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 92.5,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 92.91,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 454.14,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 454.68,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 567.12,
+        "tool": "Write"
+      },
+      {
+        "elapsed": 569.97,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 573.63,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 575.97,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 581.47,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 599.9,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 600.19,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 600.71,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 602.46,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 605.24,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 607.75,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 620.82,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 623.47,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 643.73,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 645.44,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 646.31,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 646.82,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 648.68,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 652.36,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 656.0,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 665.11,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 668.86,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 685.7,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 689.73,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 707.55,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 709.13,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 709.59,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 712.07,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 716.35,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 721.07,
+        "tool": "mcp__mcp_plugin_blender_blender__look"
+      },
+      {
+        "elapsed": 731.81,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 748.93,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 749.55,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 768.46,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 774.71,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 798.35,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 814.38,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 821.1,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 838.97,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 850.27,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 858.09,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 860.41,
+        "tool": "Edit"
+      },
+      {
+        "elapsed": 866.73,
+        "tool": "mcp__mcp_plugin_blender_blender__execute_blender_code"
+      },
+      {
+        "elapsed": 887.21,
+        "tool": "Read"
+      },
+      {
+        "elapsed": 887.91,
+        "tool": "RunCommand"
+      },
+      {
+        "elapsed": 887.95,
+        "tool": "mcp__mcp_plugin_blender_blender__get_scene_info"
+      }
+    ],
+    "objects_start": 0,
+    "objects_end": 71,
+    "sha256": "25d3dd15898c6adbb0a36275620bbcc44132701f44b8e9254f123ca219c516ee",
+    "source": [
+      "iPhone_18_Pro_Max.blend"
+    ]
+  }
+]
