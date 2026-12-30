@@ -1,10 +1,48 @@
 # Blender Pro for TRAE
 
-TRAE CN 桌面端 IDE 扩展，配合官方 Blender 插件使用。[下载 0.9.2 VSIX](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.9.2/blender-pro-for-trae-0.9.2.vsix) · [完整安装说明](https://github.com/firerlAGI/blender-pro-for-trae#在-trae-cn-中安装) · [第三方声明](https://github.com/firerlAGI/blender-pro-for-trae/blob/v0.9.2/.trae/skills/blender-pro-for-trae/NOTICE.md)
+TRAE CN 桌面端 IDE 扩展，配合官方 Blender 插件使用。[下载 0.12.1 VSIX](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.12.1/blender-pro-for-trae-0.12.1.vsix) · [完整安装说明](https://github.com/firerlAGI/blender-pro-for-trae#在-trae-cn-中安装) · [第三方声明](https://github.com/firerlAGI/blender-pro-for-trae/blob/v0.12.1/.trae/skills/blender-pro-for-trae/NOTICE.md)
 
 在左侧「扩展 → ··· → 从 VSIX 安装」选择安装包。打开可信的本地项目，连接官方 Blender 插件。在命令面板运行 **Blender Pro for TRAE: 为当前项目启用美术增强**，然后在新对话里选择 Blender，试试 `/blender-pro-for-trae 做一个陶瓷杯，先看白模`。基础建模无需另配项目 MCP。
 
 旧版试用项目请在项目技能管理中停用旧技能，再运行启用命令。新技能会写入 `.trae/skills/blender-pro-for-trae/`，原有目录和自定义内容保留。
+
+## 0.12.1 一键成片
+
+安装 0.12.1 VSIX。在 TRAE CN 的可信项目中新建 Agent 任务，选择 MiniMax-M4。运行 **Blender Pro for TRAE: 一键成片**，输入故事目标、时长和可用素材，把生成的指令粘贴到该任务发送一次。项目中已有模型时，可右键可信的 .blend 选择「一键成片」，自动填入本地素材路径。「影视编导 → 完整制作」也使用同一入口。它沿用当前会话的模型，不代替你切换模型，不需要另填 API 密钥。已有本版项目技能时也可直接输入
+
+> /blender-pro-for-trae 一键成片。用三颗彩球做一段 8 秒关于勇气的几何动画，自选故事和分镜，直接在本项目新目录制作动画和 MP4。
+
+在创意里写明 **纯画面**，模型会在启动时加 `--visual-only`。构图不为字幕留空，插件跳过标题和字卡，验收时确认 MP4 只有一条视频轨。模型自带的标识和纹理保持原样。仅要求无配音时仍可指定字幕。
+
+**运行条件。** 允许工具在当前本地项目执行命令、创建新目录。需要 Python 3.9+、Blender 4.5 和支持 libx264 的 FFmpeg，ffprobe 放在 FFmpeg 旁边。优先使用 PATH 和 macOS 标准安装路径。可用 BLENDER_BIN 指定 Blender，或在指令中给出 Blender 和 FFmpeg 的绝对路径。中文标题使用本机字体，可在要求中指定字体路径。遵守 TRAE 的工作区权限和审批设置。此入口直接用独立 Blender 后台进程，不依赖正在运行的编辑器或端口。
+
+**制作范围。** 支持一组已有静态网格和球、方块、圆柱、锥体。使用独立可信、贴图已打包的 .blend 时，写明文件和要排除的网格名，提供主体方向。工具读取当前视图层可渲染网格的静态快照，整体运动。复杂人物表演、骨骼、布料、模拟或实时场景编辑请走专门的 Blender 流程。默认 8 秒、24 fps、960 × 540、静音，3 至 16 镜。标题和副标题作为图层打包进工程，可在合成器替换。不会自动配音乐或旁白。
+
+**成果。** 工作目录中的 output/film.mp4 为可播放视频，film.blend 为可编辑场景，director.json、choice.json、stories.json 和 cues.json 保留创作依据。overview.png 每行展示一镜的三个时刻。保留 frames 下的 PNG 与 index.html 可逐帧审片。done.json 记录解码后的帧数、时长和文件校验值。技术检查不替代创意审片。
+
+**中断后。** 每次工具调用只提交一个步骤。相同记录可重试，未通过校验的表不会推进。后台渲染独立运行，进程异常退出时自动接续一次，完整帧不重拍。若 TRAE 会话本身在创作中被服务器终止，插件无法自行重启远端模型。回到任务后让同一模型按原工作目录的 status 接着做，不必重写已交的表。使用命令行时把 F 换成随包 scripts/film.py 的路径，movie 换成该次工作目录。
+
+```sh
+python3 F movie status
+python3 F movie status --wait 90
+python3 F movie render --wait 30
+```
+
+最后一条用于已具备全部镜头、渲染确已停止的情况。不要在运行中改动素材、检查点和已输出的帧。出现输入差异时会保留旧结果。已完成的工程请另存新版本后编辑。
+
+## 影视编导与预演
+
+命令面板中运行 **Blender Pro for TRAE: 影视编导**。选择「分镜与三维预演」「完整制作」「只写导演稿」或「审片与改稿」，填写要求后把生成的指令粘贴到 TRAE 对话。编导沿用当前模型。单独预演和操作当前场景时使用官方 Blender 插件。
+
+例如「只用一台收音机和一间空房拍一段 10 秒广告，让人感到陪伴。」从零创作默认先写三套故事，逐对检查更换关键动作后因果是否成立，重写雷同方案。当前模型按切题、因果、记忆点和可拍性排名，工具汇总后只拍入选故事。只写导演稿时在对话里完成评选。
+
+已有剧本或分镜可随指令附上。旧项目已有同名技能时，命令直接引用随扩展安装的指南和工具，保留项目里的自定义版本。
+
+已有 `director.json` 时，右键选 **Blender Pro for TRAE: 用分镜文件预演**。选择关键剪点、整片分镜、关键镜连续预演或全片连续预演，将指令粘贴到已连接 Blender 的 TRAE 对话。第二稿起会要求提供上一版以核对锁定镜头。预演工具创建独立场景、相机标记与关键帧，在分镜文件旁新建输出目录。
+
+用浏览器打开预演文件夹的 `index.html`，保留同目录的 PNG。自主选稿的作品可展开各案、取舍依据和风险，从铺垫、转折和结果跳到相应的镜头。选择处理意见后导出 JSON，在原会话中附上意见和原稿要求改稿。已锁定镜头的定义和引用的演员会在改稿时复核。原模型的手工修改、共享材质与画面质量还需要看片确认。
+
+单独预演用于调度与审片，声音和标题保留为后期提示。在「查阅美术方法」中搜索「影视编导」可查看完整字段和调用方法。
 
 ## 0.9.2 角色验收与悬空部件检查
 

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>编导审片 · Blender Pro</title>
+<style>
+:root{color-scheme:dark;--mint:#8fe9c5;--muted:#a4b1b9;--line:#344047}
+*{box-sizing:border-box}
+body{margin:auto;padding:4vh 3%;max-width:1340px;background:#101518;color:#ecf1f3;font:15px/1.55 system-ui,sans-serif}
+h1{font-size:clamp(24px,3vw,32px);font-weight:580;margin:4px 0}
+header,nav,.row,.foot{display:flex;align-items:center;gap:9px;justify-content:space-between}
+header,nav{flex-wrap:wrap}
+p{margin:4px 0 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+small,.muted,output{font-size:13px;color:var(--muted)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:30px;border-top:1px solid var(--line);margin-top:14px;padding-top:22px}
+aside{min-width:0}
+button,select,textarea{background:#222c32;color:inherit;border:1px solid var(--line);font:inherit;border-radius:7px;padding:7px 12px}
+button{cursor:pointer}
+button:hover{border-color:var(--mint)}
+button[aria-current=true],#download,#play{background:var(--mint);color:#101518;border-color:transparent}
+button:disabled{opacity:.45;cursor:default}
+#picture{display:block;width:100%;max-height:62vh;object-fit:contain;background:#090c0f;border-radius:8px}
+.row{padding:12px 0}
+.row button{font-size:14px;min-width:40px}
+input{accent-color:var(--mint);flex:1;min-width:20px}
+output{font-variant-numeric:tabular-nums}
+nav{justify-content:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+nav button{text-align:left;min-width:96px;font-size:13px}
+b{color:var(--mint);font-size:13px}
+#goal{font-size:20px;font-weight:550}
+details{border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;margin-bottom:10px}
+#stories{overflow-wrap:anywhere}
+#stories summary{color:var(--mint);font-weight:550}
+#pitches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:20px}
+#pitches article{border-top:2px solid var(--line);padding:12px 0 18px}
+#pitches article:first-child{border-color:var(--mint)}
+#pitches h2{margin:4px 0 8px;font-size:18px;font-weight:560}
+#pitches p{margin-bottom:8px}
+#event{padding:0 0 0 12px;border-left:2px solid var(--mint);color:#cae3db}
+#basis,#differences{font-size:14px}
+#beats{display:flex;gap:10px;flex-wrap:wrap;padding-bottom:12px}
+#beats button{text-align:left;font-size:13px;max-width:100%}
+textarea,select{display:block;width:100%;margin:8px 0;font-size:14px}
+textarea{resize:vertical;min-height:62px}
+.foot{margin:14px 0}
+#message{color:#f2c089}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);gap:8px}body{padding:12px 4%}.row{gap:5px}.row button{padding:7px}#picture{max-height:45vh}}
+</style>
+<body>
+<header><div><small id="slug"></small><h1></h1></div><button id="download">导出审片意见</button></header>
+<p id="intent" class="muted"></p>
+<details id="stories" hidden>
+<summary id="choice"></summary>
+<p class="muted" id="brief"></p>
+<div id="pitches"></div>
+<details><summary>互换关键动作，故事还成立吗？</summary><div id="differences"></div></details>
+<details><summary>查看四项评选依据</summary><div id="basis"></div></details>
+<b>入选故事 · 跳到对应镜头</b>
+<div id="beats"></div>
+</details>
+<main>
+<section>
+<img id="picture" alt="当前分镜的 Blender 预演">
+<div class="row">
+<button id="back" aria-label="上一帧">‹</button>
+<button id="play">播放</button>
+<button id="next" aria-label="下一帧">›</button>
+<input id="scrub" type="range" min="0" value="0" aria-label="预演进度">
+<output id="count"></output>
+</div>
+<nav id="shots" aria-label="镜头列表"></nav>
+<p id="framing" class="muted"></p>
+<p id="action"></p>
+<p id="bridge" class="muted"></p>
+<p class="muted" id="hint"></p>
+</section>
+<aside>
+<b id="sid"></b>
+<p id="goal"></p>
+<p id="event" hidden></p>
+<small>画面证据</small><p id="proof"></p>
+<small>看片时判断</small><p id="question"></p>
+<details open><summary>记录这条镜头的意见</summary>
+<select id="decision" aria-label="处理意见">
+<option value="unseen">未审</option><option value="keep">保留</option><option value="trim">改时长</option>
+<option value="restage">补拍或调度</option><option value="cut">删除</option></select>
+<textarea id="observation" aria-label="观察" placeholder="在哪一帧看到了什么？"></textarea>
+<textarea id="change" aria-label="修改" placeholder="若需修改，下一版怎么拍？"></textarea>
+<div class="foot"><button id="pin">记在当前帧</button><small id="saved"></small></div>
+<p id="message" role="status"></p>
+<small>每镜保留一条意见。本页只在内存中记录，离开前请导出。</small>
+</details>
+</aside>
+</main>
+<script type="application/json" id="data">__DIRECTOR_DATA__</script>
+<script>
+const $=id=>document.getElementById(id);
+const {plan,choice,frames,mode,samples}=JSON.parse($('data').textContent);
+const notes=new Map(),tabs=new Map(),fields=['decision','observation','change'];
+const eventsByShot=new Map();
+let i=0,current,timer;
+const motion=mode==='motion'||mode==='full';
+const imagePath=f=>'f'+String(f).padStart(6,'0')+'.png';
+document.querySelector('h1').textContent=document.title=plan.title;
+$('intent').textContent=plan.intent;
+$('slug').textContent='BLENDER PRO　/　审片　·　第 '+plan.revision+' 稿　·　'+plan.fps+' fps';
+$('hint').textContent=motion?'无声预演。播放按设定帧率取图，慢设备可能跳帧。':'抽帧预览。仅用于比较构图、状态和剪点，动作节奏请看连续预演。';
+$('scrub').max=frames.length-1;
+$('play').hidden=!motion;
+for(const shot of plan.shots){
+  const start=frames.findIndex(f=>f>=shot.start&&f<=shot.end);
+  const tab=document.createElement('button');tab.disabled=start<0;
+  tab.textContent=shot.id+'　'+shot.start+'–'+shot.end+(shot.locked?' · 锁定':'');
+  tab.title=shot.beat;tab.onclick=()=>seek(start);
+  $('shots').append(tab);tabs.set(shot.id,tab);
+}
+if(choice){
+  const {options,contrasts,ranking,constraints}=plan.stories;
+  const byId=new Map(options.map(o=>[o.id,o]));
+  const title=id=>byId.get(id).title;
+  function line(parent,tag,content){
+    const el=document.createElement(tag);el.textContent=content;parent.append(el);return el;
+  }
+  $('stories').hidden=false;
+  $('choice').textContent=options.length+' 套故事 · 选中《'+title(choice.selected)+'》 · 查看取舍与分镜';
+  $('brief').textContent=constraints;
+  choice.order.forEach((id,index)=>{
+    const o=byId.get(id),box=document.createElement('article');
+    line(box,index?'small':'b',(index?'备选':'入选')+' · '+o.id+' · 名次和 '+choice.rank_sums[id]);
+    line(box,'h2',o.title);
+    line(box,'b',o.engine);
+    line(box,'p',[o.setup,o.turn,o.payoff].join('\n'));
+    line(box,'small','风险 · '+o.risk);
+    $('pitches').append(box);
+  });
+  for(const row of contrasts){
+    line($('differences'),'b',title(row.a)+' / '+title(row.b));
+    line($('differences'),'p',row.difference);
+  }
+  line($('basis'),'p','各项从优到次。名次相加，较小者入选。同分时按下列顺序逐项比较。');
+  for(const [key,label] of Object.entries({fit:'切题',cause:'因果清楚',memory:'记忆点',feasibility:'能拍出来'})){
+    line($('basis'),'b',label+'　'+ranking[key].order.map(title).join(' › '));
+    line($('basis'),'p',ranking[key].why);
+  }
+  for(const [key,label] of Object.entries({setup:'铺垫',turn:'转折',payoff:'结果'})){
+    const id=plan.beats[key],tab=tabs.get(id);
+    const button=line($('beats'),'button',label+' · '+id+(tab.disabled?'（未预演）':''));
+    button.title=byId.get(choice.selected)[key];button.disabled=tab.disabled;
+    if(!eventsByShot.has(id))eventsByShot.set(id,[]);
+    eventsByShot.get(id).push(label+' · '+button.title);
+    button.onclick=()=>{tab.click();$('picture').scrollIntoView({block:'center'})};
+  }
+}
+function pause(){cancelAnimationFrame(timer);timer=0;$('play').textContent='播放'}
+function show(index){
+  i=index;
+  const f=frames[i],shot=plan.shots.find(s=>s.start<=f&&f<=s.end);
+  $('count').textContent=f+' / '+plan.frames;
+  $('scrub').value=i;
+  $('picture').src=imagePath(f);
+  const sample=samples[i],flags=[];
+  if(!sample.in_frame)flags.push('主体转轴在画外。特写时请看实际取景。');
+  if(sample.cut_distance!==undefined)flags.push('剪点前后焦点的画面距离为 '+sample.cut_distance.toFixed(2)+'（宽高各按 1 计）。');
+  $('framing').hidden=!flags.length;
+  $('framing').textContent=flags.join(' ');
+  $('back').disabled=i===0;$('next').disabled=i===frames.length-1;
+  if(current===shot)return;
+  current=shot;
+  for(const [key,tab] of tabs)tab.setAttribute('aria-current',key===shot.id);
+  $('sid').textContent=shot.id+(shot.locked?' · 已锁定':'')+(shot.id===plan.priority?' · 关键镜头':'');
+  $('event').textContent=(eventsByShot.get(shot.id)||[]).join('\n');
+  $('event').hidden=!eventsByShot.has(shot.id);
+  $('goal').textContent=shot.beat;$('proof').textContent=shot.evidence;$('question').textContent=shot.review;
+  $('action').textContent=shot.entry+' → '+shot.action+' → '+shot.exit;
+  $('bridge').textContent=[shot.cut,shot.sound,shot.voice].filter(Boolean).join('　·　');
+  const note=notes.get(shot.id);
+  for(const key of fields)$(key).value=note?.[key]??(key==='decision'?'unseen':'');
+  $('saved').textContent=note?'第 '+note.frame+' 帧':'';
+  $('message').textContent='';
+}
+function seek(n){pause();show(Math.min(Math.max(n,0),frames.length-1))}
+$('picture').onerror=()=>{pause();$('message').textContent='无法读取帧图片。请保留同目录的 PNG。'};
+$('back').onclick=()=>seek(i-1);$('next').onclick=()=>seek(i+1);
+$('scrub').oninput=()=>seek(+$('scrub').value);
+$('play').onclick=()=>{
+  if(timer)return pause();
+  if(i===frames.length-1)show(0);
+  const base=i,start=performance.now();
+  $('play').textContent='暂停';
+  function tick(t){
+    const n=Math.min(frames.length-1,base+Math.floor(Math.max(t-start,0)*plan.fps/1000));
+    if(i!==n)show(n);
+    if(n<frames.length-1)timer=requestAnimationFrame(tick);else pause();
+  }
+  timer=requestAnimationFrame(tick);
+};
+document.onkeydown=e=>{
+  if(e.target.closest('textarea,select,input,button,summary'))return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(i+(e.key==='ArrowLeft'?-1:1))}
+  if(e.code==='Space'&&motion){e.preventDefault();$('play').click()}
+};
+function pin(){
+  pause();
+  const row={id:current.id,frame:frames[i]};
+  for(const k of fields)row[k]=$(k).value.trim();
+  notes.set(row.id,row);$('saved').textContent='第 '+row.frame+' 帧';
+  $('message').textContent=current.locked&&!['unseen','keep'].includes(row.decision)?'此镜已锁定，请先核对修改范围。':'';
+}
+for(const field of fields)$(field).oninput=pin;
+$('pin').onclick=pin;
+$('download').onclick=()=>{
+  pause();
+  const rows=[...notes.values()];
+  const bad=rows.find(n=>n.decision!=='unseen'&&(!n.observation||(n.decision!=='keep'&&!n.change)));
+  if(bad||!rows.length){$('message').textContent=bad?bad.id+' 请补齐观察和修改办法。':'请先记录审片意见。';return}
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(rows,null,2)],{type:'application/json'}));
+  link.download='review-r'+plan.revision+'.json';link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+};
+show(0);
+</script>
+</body>
+</html>

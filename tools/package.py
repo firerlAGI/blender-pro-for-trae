@@ -30,8 +30,8 @@ with tempfile.TemporaryDirectory() as tmp:
     # Agent-format companion uses the already installed Blender provider, no duplicate TCP bridge.
     meta = dict(name=pkg['name'],version=version,description=pkg['description'],
                 author={'name':'firerlAGI'},skills='./skills/',
-                interface=dict(displayName=pkg['displayName'],shortDescription='Blender 美术指导与建模验收',
-                               longDescription='配合 TRAE 官方 Blender 插件使用。提供美术设计、产品和角色造型、实物事实核查、参考校准、材质灯光、动作与多视图评审。',
+                interface=dict(displayName=pkg['displayName'],shortDescription='Blender 影视编导、美术指导与建模验收',
+                               longDescription='配合 TRAE 官方 Blender 插件使用。提供一键成片、断点续渲、多套故事构思、自主选稿、分镜、三维预演、审片改稿、美术设计、产品和角色造型、实物事实核查、参考校准、材质灯光、动作与多视图评审。',
                                developerName='firerlAGI', category='Design Tools',
                                defaultPrompt=['使用 /blender-pro-for-trae 检查白模的轮廓与装配关系。']))
     with zipfile.ZipFile(out/(base+'-agent.zip'),'w',zipfile.ZIP_DEFLATED) as z:

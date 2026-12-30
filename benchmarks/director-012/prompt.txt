@@ -1,0 +1,4 @@
+使用当前 TRAE 模型一键成片。用本项目 phone.blend 拍 30 秒 iPhone 17 中文发布会动画，24fps、768x432、静音、无真人。三案、选稿、镜头和节奏全由你定。请用画面讲清一个可见的转折。已核对的青雾蓝色机身朝 -Y，排除名为「地面」的网格。字幕须出现 iPhone 17、4800 万像素融合式双摄、256GB 起步、中国大陆首发价 5999 元起。不联网。渲染使用 --blender "<BLENDER>" 和 --ffmpeg <FFMPEG>。
+按随包指南 ".trae/skills/blender-pro-for-trae/references/film-run.md"，调用 ".trae/skills/blender-pro-for-trae/scripts/film.py"。
+保留原件，允许在当前项目新目录用本地 Python、后台 Blender、FFmpeg 完成动画。遵守我的素材与交付限制。
+三套不同故事、评选、入选分镜和逐镜动作分别用简短工具调用提交，每次按下一步自动继续，直到 render 和 status 验证视频。不要一次写完整 JSON，不要让我选稿。

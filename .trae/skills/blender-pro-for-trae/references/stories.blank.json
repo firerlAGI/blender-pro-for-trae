@@ -1,0 +1,12 @@
+{
+  "format": "blender-pro-stories-1",
+  "intent": "",
+  "constraints": "",
+  "fps": null,
+  "frames": null,
+  "options": [
+    {"id": "a", "title": "", "engine": "", "setup": "", "turn": "", "payoff": "", "risk": ""},
+    {"id": "b", "title": "", "engine": "", "setup": "", "turn": "", "payoff": "", "risk": ""},
+    {"id": "c", "title": "", "engine": "", "setup": "", "turn": "", "payoff": "", "risk": ""}
+  ]
+}

@@ -30,11 +30,30 @@ node --test tests/extension.test.js
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tests/stack_smoke.py
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tests/art_smoke.py
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tests/photo_smoke.py
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tests/director_smoke.py
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tests/breakdown_smoke.py -- work/new-breakdown
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tests/cup_study.py -- work/new-cup
 ```
 
 [Live 视口测试](benchmarks/live-07/README.md)需要桌面会话，可用上一步的 `work/new-cup/cup.blend` 替换历史路径。[MCP 集成测试](benchmarks/mcp-06/README.md)还依赖两份原始收音机工程。历史对照图生成脚本（`.cjs`）另需 `playwright-core` 和浏览器。历史实验中的 `dist/` 文件、导出的网格缓存和旧版安装包不随源码提供。旧版技能快照中的相对链接按当时的安装目录保留。
+
+## 一键成片测试
+
+用 `python3 tests/film_smoke.py --blender /path/to/blender --ffmpeg /path/to/ffmpeg` 复测短表提交、最后一镜启动、真实编码和重开工程。使用测试虚拟环境，普通 Python 启动该测试。加 `--skill 解包目录/extension/skills/blender-pro-for-trae` 可测 VSIX 内容。POSIX 下会在测试子进程生成四张图后主动中止它，确认后台能接续、已有帧修改时间不变、同一视频重复请求不会重新制作。只操作临时目录。普通单测还覆盖顺序错误、回执丢失、半份素材、中途换稿、损坏帧、进程锁与无效安装路径。
+
+TRAE 验证另用全新的本地项目和单次对话。核对当前模型、只发送一次创意、核查磁盘记录顺序和视频时钟。模型服务停止、手工续发或另写动画调度都须单独注明。不要把本地短表回归算成模型实测。
+
+## 影视编导测试
+
+用普通 Python 复核选稿和生成分镜表头。候选阶段去掉 ranking 和 contrasts 后运行第一条 Python 命令，可以查看待比较的故事对。输出目录须尚未存在。
+
+```sh
+skill=.trae/skills/blender-pro-for-trae
+python3 "$skill/scripts/director.py" "$skill/references/stories.example.json"
+python3 "$skill/scripts/director.py" "$skill/references/stories.example.json" --out work/selection-01
+```
+
+示例应选中 place，名次和为 5。未排名的候选加 `--out` 只输出候选和空评选表，填好后用 `--ballot` 继续。评选表不能修改候选或指定赢家。二版分镜须保留选稿记录，beats 对应 stop、gap、together。普通 Python 可运行 `python3 .trae/skills/blender-pro-for-trae/scripts/director.py .trae/skills/blender-pro-for-trae/references/director.example.json`。使用 `--previous 上一版.json` 校验改稿、`--review 审片.json` 汇总修改意见、`--out 新目录` 输出分镜与后期时间表。上方 Blender 测试还会实际渲染不同帧、核对已求值网格与场景隔离、另存后重载。用 `-- 绝对技能目录` 可复测 VSIX 中的版本。
 
 ## 提交改动
 

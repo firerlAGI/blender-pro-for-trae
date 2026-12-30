@@ -1,8 +1,8 @@
 # Blender Pro for TRAE
 
-**[下载 0.9.2 安装包（VSIX）](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.9.2/blender-pro-for-trae-0.9.2.vsix)** · [版本说明与校验值](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.9.2) · [使用与升级](extension/README.md) · [从源码构建](CONTRIBUTING.md)
+**[下载 0.12.1 安装包（VSIX）](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.12.1/blender-pro-for-trae-0.12.1.vsix)** · [版本说明与校验值](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.12.1) · [使用与升级](extension/README.md) · [从源码构建](CONTRIBUTING.md)
 
-Blender Pro for TRAE 是一款独立开发的 **TRAE CN 桌面端 IDE 扩展**。它帮助你按照片拆分模型、检查轮廓与装配间隙，并从多个角度复查白模。TRAE 官方 Blender 插件负责连接和操作当前场景。
+Blender Pro for TRAE 是一款独立开发的 **TRAE CN 桌面端 IDE 扩展**。在 TRAE 里输入创意，扩展可配合当前模型完成选稿、分镜和三维动画，输出 MP4 和可编辑的 Blender 工程。它也能帮助你按照片拆分模型、检查轮廓与装配间隙，并从多个角度复查白模。TRAE 官方 Blender 插件负责连接和操作当前场景。
 
 ## 在 TRAE CN 中安装
 
@@ -11,6 +11,30 @@ Blender Pro for TRAE 是一款独立开发的 **TRAE CN 桌面端 IDE 扩展**�
 ```text
 帮我安装这个仓库的插件，并在当前项目中启用它：https://github.com/firerlAGI/blender-pro-for-trae
 ```
+
+## 一键成片 · 0.12.1
+
+在 TRAE 打开可信的本地项目，选 **MiniMax-M4**。安装 0.12.1 VSIX 后，运行 **Blender Pro for TRAE: 一键成片** 命令，填写创意并把复制的指令发送一次。已有模型时，可以右键可信的 .blend 选择「一键成片」。也可以在已有本版项目技能的新对话直接输入
+
+> /blender-pro-for-trae 一键成片。用一颗橙球和两扇蓝门拍 8 秒无对白动画，讲一个关于信任的故事。你自主选稿、分镜并在当前项目新目录制作 MP4 和可编辑工程。
+
+在创意里写明 **纯画面**，模型会在启动时加 `--visual-only`。构图不为字幕留空，插件跳过标题和字卡，验收时确认 MP4 只有一条视频轨。模型自带的标识和纹理保持原样。仅要求无配音时仍可指定字幕。
+
+TRAE 里的模型分别提交三套故事、差异与排名、入选分镜和逐镜动作。每步都记在项目里。随包工具计算帧号、驱动相机和演员、合成标题，在独立的后台 Blender 进程制作动画，核实 MP4 帧数与时长。不会改动打开的场景。已有静态模型请提供可信、贴图已打包的独立 .blend，并说明需要排除的地面等网格。没有素材时可用基本几何体。默认输出静音视频。
+
+需要本机 Python 3.9+、Blender 4.5、带 libx264 的 FFmpeg 和同目录的 ffprobe。模型由 TRAE 选择，扩展不单独请求模型服务。遇到模型服务中止可从已提交的步骤继续。后台已启动时渲染可独立完成。[MiniMax-M4 单指令成片记录](benchmarks/director-012/README.md) · [成片指南](.trae/skills/blender-pro-for-trae/references/film-run.md) · [故障恢复与限制](extension/README.md) · [测试方法](CONTRIBUTING.md)
+
+## 影视编导与预演
+
+在命令面板选择 **Blender Pro for TRAE: 影视编导**，选择工作范围，填入一句创意，粘贴到 TRAE 对话。当前项目已启用新版技能时也可以直接输入下面这句话。
+
+> /blender-pro-for-trae 给一台分拣机器人拍一段 8 秒无对白短片，让人相信它有自己的心事。故事由你决定，先做到预演。
+
+从零创作时，当前模型先写三套故事，拿掉灯光、运镜和口号，再逐对互换关键动作，仍能讲通的重写。它按切题、因果、记忆点和可拍性分别排名，工具汇总名次，只把入选故事交给分镜。给定剧本、分镜或只改片时会保留原意。
+
+官方 Blender 插件把关键剪点拍进独立场景。已有分镜可右键 `director.json` 选择「用分镜文件预演」。打开预演目录的 `index.html` 可查看各案和取舍，从故事的铺垫、转折、结果跳到具体镜头，标记补拍并导出意见。改稿时保留原稿并校验锁定镜头。抽帧预览适合判断构图，连续预演才能复核动作节奏。
+
+[使用方法](.trae/skills/blender-pro-for-trae/references/film-direction.md) · [MiniMax M4 选稿实测](benchmarks/director-011/iphone17/README.md) · [三案评选与五秒预演](benchmarks/director-011/README.md) · [TRAE 实测《月亮是镜头》](benchmarks/director-010/README.md) · [可运行分镜](.trae/skills/blender-pro-for-trae/references/director.example.json) · [构建与测试](CONTRIBUTING.md)
 
 ## 同题对照 · iPhone 17
 

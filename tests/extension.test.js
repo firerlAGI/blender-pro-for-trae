@@ -37,6 +37,16 @@ test('paired projects share only the task and never replace local work', t=>{
   assert.ok(fs.existsSync(path.join(enabled,'scripts/character_guard.py')));
   assert.ok(fs.existsSync(path.join(enabled,'references/metrology.md')));
   assert.ok(fs.existsSync(path.join(enabled,'scripts/measure_geometry.py')));
+  for(const part of ['references/director.example.json','references/stories.example.json',
+      'references/stories.blank.json','references/film-direction.md',
+      'scripts/director.py','scripts/director_review.html','references/film-run.md',
+      'scripts/film.py','scripts/film_render.py','scripts/film_blender.py']){
+    assert.ok(fs.existsSync(path.join(enabled,part)),part);
+  }
+  assert.ok(pkg.contributes.commands.some(c=>c.command==='blenderPro.director'));
+  assert.ok(pkg.contributes.commands.some(c=>c.command==='blenderPro.film'));
+  assert.ok(pkg.contributes.menus['explorer/context'].some(c=>c.command==='blenderPro.film'&&c.when.includes('.blend')));
+  assert.ok(pkg.contributes.commands.some(c=>c.command==='blenderPro.previs'));
   assert.ok(!fs.existsSync(path.join(enabled,'references/canton-tower.json')));
   assert.ok(!fs.existsSync(path.join(enabled,'scripts/iphone18')));
   fs.writeFileSync(skill(b),'custom edit');
@@ -98,10 +108,95 @@ test('library command opens the selected bundled page without a workspace', asyn
   editor.window.showQuickPick = items=>items.find(i=>i.label==='单张照片建模');
   await handlers.get('blenderPro.library')();
   assert.match(opened,/photo_fit\.py/);
+  editor.window.showQuickPick = items=>items.find(i=>i.label==='影视编导');
+  await handlers.get('blenderPro.library')();
+  assert.match(opened,/director\.py/);
   let clipboard;
   editor.Uri.joinPath = (...parts)=>({fsPath:path.join(...parts)});
   editor.env = {clipboard:{writeText:value=>{clipboard=value;}}};
   editor.window.showInformationMessage = ()=>{};
+  for(const mode of ['previs','film','plan','review']){
+    editor.window.showQuickPick = items=>items.find(i=>i.id===mode);
+    editor.window.showInputBox = ({validateInput})=>{
+      assert.ok(validateInput('   '));
+      return '测试片 '+mode;
+    };
+    await handlers.get('blenderPro.director')();
+    assert.ok(clipboard.includes('测试片 '+mode));
+    if (mode==='film'){
+      const check=clipboard;
+      for(const name of ['references/film-run.md','scripts/film.py']){
+        assert.ok(clipboard.includes(JSON.stringify(path.join(source,'skills','blender-pro-for-trae',name))));
+      }
+      assert.match(clipboard,/三套.*评选.*逐镜.*render.*status/);
+      assert.doesNotMatch(clipboard,/调用.*director[.]py|stories[.]blank|check_options/);
+      clipboard='';
+      await handlers.get('blenderPro.film')();
+      assert.equal(clipboard,check);
+      continue;
+    }
+    assert.ok(clipboard.includes(JSON.stringify(path.join(source,'skills','blender-pro-for-trae','scripts','director.py'))));
+    assert.match(clipboard,/film-direction\.md/);
+    if(mode==='review'){
+      assert.match(clipboard,/锁定镜头/);
+      assert.doesNotMatch(clipboard,/三套|check_options/);
+    }else{
+      assert.match(clipboard,/三套真正不同的故事.*互换关键动作.*自主选定一套再写分镜/);
+      if(mode==='plan'){
+        assert.match(clipboard,/不改场景、不写文件/);
+        assert.doesNotMatch(clipboard,/check_options|new_plan/);
+      }else{
+        assert.match(clipboard,/check_options.*choose.*new_plan.*一镜一行.*beats/);
+        assert.match(clipboard,/stories\.blank\.json.*每格一句/);
+      }
+    }
+  }
+  clipboard='preserve';
+  editor.window.showInputBox=()=>undefined;
+  await handlers.get('blenderPro.film')();
+  assert.equal(clipboard,'preserve');
+  const sourceBlend=path.join(parent,'我的 "原件".blend');
+  fs.writeFileSync(sourceBlend,'original');
+  editor.window.showInputBox=()=> '12 秒无声动画';
+  await handlers.get('blenderPro.film')({scheme:'file',fsPath:sourceBlend});
+  assert.ok(clipboard.includes(JSON.stringify(sourceBlend)));
+  assert.match(clipboard,/12 秒无声动画/);
+  assert.match(clipboard,/若创意明确要求纯画面.*start 加 --visual-only/);
+  assert.equal(fs.readFileSync(sourceBlend,'utf8'),'original');
+  clipboard='preserve';
+  editor.window.showInputBox=()=>undefined;
+  await handlers.get('blenderPro.director')();
+  editor.window.showQuickPick=()=>undefined;
+  await handlers.get('blenderPro.director')();
+  assert.equal(clipboard,'preserve');
+  const example = path.join(source,'skills','blender-pro-for-trae','references','director.example.json');
+  const plan = JSON.parse(fs.readFileSync(example,'utf8'));
+  const original = {scheme:'file',fsPath:path.join(parent,'分镜 "1".json')};
+  const draft = {scheme:'file',fsPath:path.join(parent,'director.json')};
+  fs.writeFileSync(original.fsPath,JSON.stringify(plan));
+  fs.writeFileSync(draft.fsPath,JSON.stringify({...plan,revision:2}));
+  editor.window.showQuickPick = items=>items.find(i=>i.id==='key');
+  editor.window.showOpenDialog = ()=>assert.fail('context menu already supplied first draft');
+  await handlers.get('blenderPro.previs')(original);
+  assert.ok(clipboard.includes(JSON.stringify(original.fsPath)));
+  assert.match(clipboard,/previous = None/);
+  assert.match(clipboard,/output, "key"/);
+  assert.match(clipboard,/execute_blender_code/);
+  assert.ok(!clipboard.includes(plan.story));
+  clipboard='keep';
+  editor.window.showOpenDialog=()=>undefined;
+  await handlers.get('blenderPro.previs')(draft);
+  assert.equal(clipboard,'keep');
+  editor.window.showOpenDialog=()=>[original];
+  editor.window.showQuickPick = items=>items.find(i=>i.id==='motion');
+  await handlers.get('blenderPro.previs')(draft);
+  assert.ok(clipboard.includes('previous = d["read"]('+JSON.stringify(original.fsPath)+')'));
+  assert.ok(clipboard.includes(JSON.stringify(draft.fsPath)));
+  assert.match(clipboard,/output, "motion"/);
+  fs.writeFileSync(draft.fsPath,JSON.stringify({...plan,format:'blender-pro-director-2'}));
+  await handlers.get('blenderPro.previs')(draft);
+  assert.match(clipboard,/previous = None/);
+  assert.ok(clipboard.includes(JSON.stringify(draft.fsPath)));
   const photo = {scheme:'file',fsPath:path.join(parent, '照片 01.JPG')};
   fs.writeFileSync(photo.fsPath, 'dialog mock');
   editor.window.showOpenDialog = ()=>[photo];
