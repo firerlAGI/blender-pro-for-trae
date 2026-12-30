@@ -1,6 +1,6 @@
 # Blender Pro for TRAE
 
-**[下载稳定版 0.12.1 安装包（VSIX）](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.12.1/blender-pro-for-trae-0.12.1.vsix)** · [版本说明与校验值](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.12.1) · [使用与升级](extension/README.md) · [从源码构建](CONTRIBUTING.md)
+**[下载人物版 0.16 RC1（VSIX）](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.16.0-rc.1/blender-pro-for-trae-0.16.0-rc.1.vsix)** · [版本说明与 SHA-256](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.16.0-rc.1) · [稳定版 0.12.1（不含人物库）](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.12.1) · [从源码构建](CONTRIBUTING.md)
 
 Blender Pro for TRAE 是一款独立开发的 **TRAE CN 桌面端 IDE 扩展**。在 TRAE 里输入创意，扩展可配合当前模型完成选稿、分镜和三维动画，输出 MP4 和可编辑的 Blender 工程。它也能帮助你按照片拆分模型、检查轮廓与装配间隙，并从多个角度复查白模。TRAE 官方 Blender 插件负责连接和操作当前场景。
 
@@ -10,7 +10,7 @@ Blender Pro for TRAE 是一款独立开发的 **TRAE CN 桌面端 IDE 扩展**�
 
 ![人物库新增造型](benchmarks/human-016/full.jpg)
 
-**试用候选版**　[下载 main 分支源码](https://github.com/firerlAGI/blender-pro-for-trae/archive/refs/heads/main.zip)，解压后用 TRAE CN 打开含 `.trae` 的仓库根目录，在 Agent 新对话中选择 `/blender-pro-for-trae`。也可将 `.trae/skills/blender-pro-for-trae` 完整复制到可信项目的同一路径。已有同名目录时先保留原件。下方 0.12.1 稳定版不含该人物库。
+安装人物版并启用项目技能后，在 TRAE CN 新建 Agent 对话，选择 `/blender-pro-for-trae`，试试下面这句话。也可[下载候选版源码](https://github.com/firerlAGI/blender-pro-for-trae/archive/refs/tags/v0.16.0-rc.1.zip)，解压后直接打开含 `.trae` 的仓库根目录。
 
 > 做一个扎栗色双辫、有雀斑、穿松绿连帽衫的成年人，用 Maple 模板，另存为新工程。
 
@@ -20,10 +20,14 @@ Blender Pro for TRAE 是一款独立开发的 **TRAE CN 桌面端 IDE 扩展**�
 
 ## 在 TRAE CN 中安装
 
-把下面这句话发给 TRAE 即可。
+1. 下载上方的 **0.16 RC1**，在 TRAE CN 的 IDE 窗口选择「扩展 → ··· → 从 VSIX 安装」，选择下载的文件，按提示重新加载窗口。扩展管理器显示 0.16.0，描述中标明 RC1。
+2. 打开新的可信本地项目，运行命令 **Blender Pro for TRAE: 为当前项目启用美术增强**。已有同名项目技能不会被覆盖。旧项目请先备份并移走原来的 `.trae/skills/blender-pro-for-trae` 目录，再启用新版。
+3. 在新对话里选择技能并发送上方示例。需要操作当前场景时，请连接官方 Blender 插件。[更多安装与升级说明](extension/README.md)
+
+也可以把下面这句话发给 TRAE。
 
 ```text
-帮我安装这个仓库的插件，并在当前项目中启用它：https://github.com/firerlAGI/blender-pro-for-trae
+请安装 https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.16.0-rc.1 的人物版 VSIX，在当前项目中启用它，保留已有自定义技能。
 ```
 
 ## 一键成片 · 0.12.1

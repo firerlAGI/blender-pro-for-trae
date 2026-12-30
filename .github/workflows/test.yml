@@ -20,3 +20,40 @@ jobs:
       - run: npm exec --yes --package=@vscode/vsce@4.1.1 -- python3 tools/package.py
       - run: node --test tests/extension.test.js
       - run: python3 -m unittest discover -s tests -p 'test_*.py'
+      - name: Prepare tested RC1 installer
+        if: github.event_name == 'push' && github.ref == 'refs/tags/v0.16.0-rc.1'
+        working-directory: dist
+        run: |
+          mv blender-pro-for-trae-0.16.0.vsix blender-pro-for-trae-0.16.0-rc.1.vsix
+          sha256sum blender-pro-for-trae-0.16.0-rc.1.vsix > SHA256SUMS.txt
+          cp ../docs/0.16.0-rc.1.md release.md
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push' && github.ref == 'refs/tags/v0.16.0-rc.1'
+        with:
+          name: installer-rc1
+          if-no-files-found: error
+          path: |
+            dist/blender-pro-for-trae-0.16.0-rc.1.vsix
+            dist/SHA256SUMS.txt
+            dist/release.md
+
+  prerelease:
+    needs: source
+    if: github.repository == 'firerlAGI/blender-pro-for-trae' && github.event_name == 'push' && github.ref == 'refs/tags/v0.16.0-rc.1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: installer-rc1
+      - name: Publish tested VSIX and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum -c SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
+            --verify-tag --prerelease --latest=false \
+            --title "Blender Pro for TRAE 0.16 RC1 · 20 套可编辑人物" \
+            --notes-file release.md blender-pro-for-trae-0.16.0-rc.1.vsix SHA256SUMS.txt

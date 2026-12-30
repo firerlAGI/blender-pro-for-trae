@@ -4,11 +4,11 @@
 
 在新项目启用扩展后，在 TRAE CN 的 Agent 对话中输入 `/blender-pro-for-trae 做一个穿松绿连帽衫的成年人，用 Maple 模板`。已在 Windows 和 Blender 5.3.0 验证本地生成与重开。无需额外下载人物推理权重。查看[参数说明](https://github.com/firerlAGI/blender-pro-for-trae/blob/main/.trae/skills/blender-pro-for-trae/references/human.md)。
 
-[下载旧稳定版 0.12.1 VSIX，不含人物库](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.12.1/blender-pro-for-trae-0.12.1.vsix) · [完整安装说明](https://github.com/firerlAGI/blender-pro-for-trae#在-trae-cn-中安装) · [第三方声明](https://github.com/firerlAGI/blender-pro-for-trae/blob/main/.trae/skills/blender-pro-for-trae/NOTICE.md)
+[下载人物版 0.16 RC1 VSIX](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.16.0-rc.1/blender-pro-for-trae-0.16.0-rc.1.vsix) · [完整安装说明](https://github.com/firerlAGI/blender-pro-for-trae#在-trae-cn-中安装) · [第三方声明](https://github.com/firerlAGI/blender-pro-for-trae/blob/main/.trae/skills/blender-pro-for-trae/NOTICE.md) · [旧稳定版 0.12.1](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.12.1)
 
 在左侧「扩展 → ··· → 从 VSIX 安装」选择安装包。打开可信的本地项目，连接官方 Blender 插件。在命令面板运行 **Blender Pro for TRAE: 为当前项目启用美术增强**，然后在新对话里选择 Blender，试试 `/blender-pro-for-trae 做一个陶瓷杯，先看白模`。基础建模无需另配项目 MCP。
 
-旧版试用项目请在项目技能管理中停用旧技能，再运行启用命令。新技能会写入 `.trae/skills/blender-pro-for-trae/`，原有目录和自定义内容保留。
+升级时请先备份并移走旧项目的 `.trae/skills/blender-pro-for-trae/`，再运行启用命令。若同名目录仍在，扩展会保留原件并停止写入。也可以直接在新项目中启用新版。
 
 ## 0.12.1 一键成片
 
