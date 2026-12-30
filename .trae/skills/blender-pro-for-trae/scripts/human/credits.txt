@@ -1,0 +1,20 @@
+Blender Pro for TRAE 0.16.0 RC1 | Character sources | 2026-12-31
+Original program and procedural additions: Blender Pro for TRAE contributors, GPL-3.0-or-later.
+https://github.com/firerlAGI/blender-pro-for-trae
+MakeHuman HM08 mesh, helpers, UV and joints via MPFB2, plus MakeHuman target data. CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+https://github.com/makehumancommunity/mpfb2/blob/master/src/mpfb/data/3dobjs/base.obj
+Git blob d26635e9326e3cca30778fd7b9c00062b03cce09
+Targets https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data/targets
+Original copyright (C) 2014 Manuel Bastioni (targets)
+Copyright (C) 2020 Data Collection AB, https://www.datacollection.se
+Copyright (C) 2020 Joel Palmius
+Copyright (C) 2020 Jonas Hauquier
+Modifications: extracted, mixed and reindexed mesh data, fitted body and face, custom hair,
+materials, clothing, accessories and skeleton. Local inputs: figure.npz and hm08.npz.
+MediaPipe Authors, canonical face geometry, Apache-2.0 project. Eight measured ratios only.
+https://github.com/google-ai-edge/mediapipe/blob/master/mediapipe/modules/face_geometry/data/canonical_face_model.obj
+Git blob 0e666d1c4e75949d1639c2bcf347a38da4834164. No MediaPipe mesh, code or model weights included.
+0.16 adds original procedural garment patterns, hair, face recipes and skin materials.
+See NOTICE.md, scripts/human/provenance.json and licenses/ in the accompanying source.
+

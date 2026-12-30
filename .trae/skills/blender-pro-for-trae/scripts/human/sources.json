@@ -1,0 +1,19 @@
+{
+  "nose-scale-vert-incr": "makehuman/data/targets/nose/nose-scale-vert-incr.target",
+  "nose-scale-depth-incr": "makehuman/data/targets/nose/nose-scale-depth-incr.target",
+  "chin-prominent-incr": "makehuman/data/targets/chin/chin-prominent-incr.target",
+  "l-cheek-bones-incr": "makehuman/data/targets/cheek/l-cheek-bones-incr.target",
+  "mouth-scale-vert-incr": "makehuman/data/targets/mouth/mouth-scale-vert-incr.target",
+  "chin-height-incr": "makehuman/data/targets/chin/chin-height-incr.target",
+  "asian-male-young": "makehuman/data/targets/macrodetails/asian-male-young.target",
+  "caucasian-female-young": "makehuman/data/targets/macrodetails/caucasian-female-young.target",
+  "eyebrows-trans-up": "makehuman/data/targets/eyebrows/eyebrows-trans-up.target",
+  "nose-point-up": "makehuman/data/targets/nose/nose-point-up.target",
+  "nose-nostrils-width-incr": "makehuman/data/targets/nose/nose-nostrils-width-incr.target",
+  "nose-width": "makehuman/data/targets/nose/nose-scale-horiz-incr.target",
+  "chin-width": "makehuman/data/targets/chin/chin-width-incr.target",
+  "mouth-width": "makehuman/data/targets/mouth/mouth-scale-horiz-incr.target",
+  "female": "makehuman/data/targets/macrodetails/asian-female-young.target",
+  "male": "makehuman/data/targets/macrodetails/caucasian-male-young.target",
+  "r-cheek-bones-incr": "makehuman/data/targets/cheek/r-cheek-bones-incr.target"
+}

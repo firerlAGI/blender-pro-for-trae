@@ -1,10 +1,10 @@
 {
   "name":"blender-pro-for-trae",
   "displayName":"Blender Pro for TRAE",
-  "description":"影视编导支持一键成片、三案选稿、逐镜分镜、断点续渲、视频验收与审片改稿。配合官方 Blender 插件进行角色验收、单张照片建模、纹理还原、浮雕建模、离线 CC0 素材检索、视口光追、实物核查和多视图评审。",
+  "description":"候选版 RC1，二十种人物预设、独立脸型、服装裁剪、肤质与轻量视口。影视编导支持一键成片、三案选稿、逐镜分镜、断点续渲、视频验收与审片改稿。配合官方 Blender 插件进行角色验收、单张照片建模、纹理还原、浮雕建模、离线 CC0 素材检索、视口光追、实物核查和多视图评审。",
   "license":"GPL-3.0-or-later",
   "publisher":"firerlagi",
-  "version":"0.12.1",
+  "version":"0.16.0",
   "engines":{"vscode":"^1.96.0"},
   "main":"./extension.js",
   "files":["LICENSE","README.md","extension.js","projectMcp.js","setup.js","prompt.txt",

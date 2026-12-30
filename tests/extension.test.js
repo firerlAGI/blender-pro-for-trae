@@ -52,7 +52,7 @@ test('paired projects share only the task and never replace local work', t=>{
   fs.writeFileSync(skill(b),'custom edit');
   assert.throws(()=>enable(b),/已有同名/);
   assert.equal(fs.readFileSync(skill(b),'utf8'),'custom edit');
-  fs.symlinkSync(b,path.join(a,'.trae'),'dir');
+  fs.symlinkSync(b,path.join(a,'.trae'),process.platform==='win32'?'junction':'dir');
   assert.throws(()=>enable(a),/普通目录/);
   assert.notEqual(pair(parent)[1],b);
 });
@@ -155,7 +155,7 @@ test('library command opens the selected bundled page without a workspace', asyn
   editor.window.showInputBox=()=>undefined;
   await handlers.get('blenderPro.film')();
   assert.equal(clipboard,'preserve');
-  const sourceBlend=path.join(parent,'我的 "原件".blend');
+  const sourceBlend=path.join(parent,process.platform==='win32'?'我的 “原件”.blend':'我的 "原件".blend');
   fs.writeFileSync(sourceBlend,'original');
   editor.window.showInputBox=()=> '12 秒无声动画';
   await handlers.get('blenderPro.film')({scheme:'file',fsPath:sourceBlend});
@@ -171,7 +171,7 @@ test('library command opens the selected bundled page without a workspace', asyn
   assert.equal(clipboard,'preserve');
   const example = path.join(source,'skills','blender-pro-for-trae','references','director.example.json');
   const plan = JSON.parse(fs.readFileSync(example,'utf8'));
-  const original = {scheme:'file',fsPath:path.join(parent,'分镜 "1".json')};
+  const original = {scheme:'file',fsPath:path.join(parent,process.platform==='win32'?'分镜 “1”.json':'分镜 "1".json')};
   const draft = {scheme:'file',fsPath:path.join(parent,'director.json')};
   fs.writeFileSync(original.fsPath,JSON.stringify(plan));
   fs.writeFileSync(draft.fsPath,JSON.stringify({...plan,revision:2}));
@@ -258,7 +258,7 @@ test('MCP configuration uses fixed server paths and leaves existing files and li
   assert.ok(entry.args.includes(path.resolve(source,'mcp/server.py')));
   assert.throws(()=>settings(root,blender,'/path with spaces/uv',root),/空格/);
   const dir = path.join(root,'.trae');
-  fs.symlinkSync(root,dir,'dir');
+  fs.symlinkSync(root,dir,process.platform==='win32'?'junction':'dir');
   assert.throws(()=>createConfig(root,config),/普通目录/);
   fs.unlinkSync(dir);
   assert.equal(createConfig(root,config),true);

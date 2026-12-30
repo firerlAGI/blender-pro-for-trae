@@ -1,6 +1,10 @@
 # Blender Pro for TRAE
 
-TRAE CN 桌面端 IDE 扩展，配合官方 Blender 插件使用。[下载 0.12.1 VSIX](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.12.1/blender-pro-for-trae-0.12.1.vsix) · [完整安装说明](https://github.com/firerlAGI/blender-pro-for-trae#在-trae-cn-中安装) · [第三方声明](https://github.com/firerlAGI/blender-pro-for-trae/blob/v0.12.1/.trae/skills/blender-pro-for-trae/NOTICE.md)
+## 0.16 RC1 · 人物库
+
+在新项目启用扩展后，在 TRAE CN 的 Agent 对话中输入 `/blender-pro-for-trae 做一个穿松绿连帽衫的成年人，用 Maple 模板`。已在 Windows 和 Blender 5.3.0 验证本地生成与重开。无需额外下载人物推理权重。查看[参数说明](https://github.com/firerlAGI/blender-pro-for-trae/blob/main/.trae/skills/blender-pro-for-trae/references/human.md)。
+
+[下载旧稳定版 0.12.1 VSIX，不含人物库](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.12.1/blender-pro-for-trae-0.12.1.vsix) · [完整安装说明](https://github.com/firerlAGI/blender-pro-for-trae#在-trae-cn-中安装) · [第三方声明](https://github.com/firerlAGI/blender-pro-for-trae/blob/main/.trae/skills/blender-pro-for-trae/NOTICE.md)
 
 在左侧「扩展 → ··· → 从 VSIX 安装」选择安装包。打开可信的本地项目，连接官方 Blender 插件。在命令面板运行 **Blender Pro for TRAE: 为当前项目启用美术增强**，然后在新对话里选择 Blender，试试 `/blender-pro-for-trae 做一个陶瓷杯，先看白模`。基础建模无需另配项目 MCP。
 
@@ -97,7 +101,7 @@ python3 F movie render --wait 30
 3. 两组都选择官方 Blender。B 组通过项目技能自动匹配或用斜杠选择 blender-pro-for-trae。对照时确认 A 组没有全局同名技能。不要在上层文件夹同时打开两组。
 4. 在当前项目启用时，扩展只新建 .trae/skills/blender-pro-for-trae。已有同名目录将保留。停用时在 TRAE 的项目技能管理中禁用。卸载扩展不会删除已写入项目的技能。
 
-独立研究扩展。原创代码与文档采用 GPL-3.0-or-later。完整条款见安装包的 LICENSE，第三方来源和四份 MIT 声明见随附技能的 NOTICE.md 和 licenses 文件夹。
+独立研究扩展。原创代码与文档采用 GPL-3.0-or-later。完整条款见安装包的 LICENSE，第三方来源和MIT、CC0 与测量参考许可见随附技能的 NOTICE.md 和 licenses 文件夹。
 
 0.4.0 增加实物事实核查。在新项目中用 `/blender-pro-for-trae 做一个广州塔` 即可按技能指引核对真实结构。通过「Blender Pro for TRAE: 查阅美术方法」搜索「事实核查」可打开流程和广州塔核对表。其他实物由助手按可用来源查证，资料不足的项目保留为未核。扩展本身不会联网或自动修改场景。已写入旧技能的项目请用新建对照组试用新版。
 

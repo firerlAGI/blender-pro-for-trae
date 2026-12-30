@@ -1,8 +1,22 @@
 # Blender Pro for TRAE
 
-**[下载 0.12.1 安装包（VSIX）](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.12.1/blender-pro-for-trae-0.12.1.vsix)** · [版本说明与校验值](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.12.1) · [使用与升级](extension/README.md) · [从源码构建](CONTRIBUTING.md)
+**[下载稳定版 0.12.1 安装包（VSIX）](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.12.1/blender-pro-for-trae-0.12.1.vsix)** · [版本说明与校验值](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.12.1) · [使用与升级](extension/README.md) · [从源码构建](CONTRIBUTING.md)
 
 Blender Pro for TRAE 是一款独立开发的 **TRAE CN 桌面端 IDE 扩展**。在 TRAE 里输入创意，扩展可配合当前模型完成选稿、分镜和三维动画，输出 MP4 和可编辑的 Blender 工程。它也能帮助你按照片拆分模型、检查轮廓与装配间隙，并从多个角度复查白模。TRAE 官方 Blender 插件负责连接和操作当前场景。
+
+## 0.16 RC1 · 在 TRAE CN 创建可编辑人物
+
+在空项目里生成穿着服装的成人全身模型，保留 49 根 FK 骨骼、20 个面部控制和四视图。可从 20 套造型开始，单独选择脸型、身材、发型、衣裤和肤质。生成器使用本机 Blender 自带的 Python 与 NumPy，无需下载推理权重。TRAE 对话仍需可用的模型服务。
+
+![人物库新增造型](benchmarks/human-016/full.jpg)
+
+**试用候选版**　[下载 main 分支源码](https://github.com/firerlAGI/blender-pro-for-trae/archive/refs/heads/main.zip)，解压后用 TRAE CN 打开含 `.trae` 的仓库根目录，在 Agent 新对话中选择 `/blender-pro-for-trae`。也可将 `.trae/skills/blender-pro-for-trae` 完整复制到可信项目的同一路径。已有同名目录时先保留原件。下方 0.12.1 稳定版不含该人物库。
+
+> 做一个扎栗色双辫、有雀斑、穿松绿连帽衫的成年人，用 Maple 模板，另存为新工程。
+
+本地验证环境为 Windows 和 Blender 5.3.0。20 套预设和 1 个换装样例已生成并重开。没有测试所有动作、搭配或 TRAE 自动选参。尚无 IK、完整口腔、布料与发丝动力学。
+
+[全部人物与命令行参数](.trae/skills/blender-pro-for-trae/references/human.md) · [近景、换装对比和验证方法](benchmarks/human-016/README.md) · [源数据与许可](.trae/skills/blender-pro-for-trae/NOTICE.md)
 
 ## 在 TRAE CN 中安装
 
@@ -143,7 +157,9 @@ TRAE 里的模型分别提交三套故事、差异与排名、入选分镜和逐
 
 ## 许可与致谢
 
-项目原创代码与文档采用 [GPL-3.0-or-later](LICENSE)。感谢以下项目的作者。引入的文献和代码保留各自的 MIT 许可。
+项目原创代码与文档采用 [GPL-3.0-or-later](LICENSE)。人物底模与形变使用 [MakeHuman](https://github.com/makehumancommunity/makehuman) 和 [MPFB2](https://github.com/makehumancommunity/mpfb2) 的 CC0 图形数据。参考 [MediaPipe](https://github.com/google-ai-edge/mediapipe) 标准脸的八项测量比例，未分发其网格和权重。详见[人物数据清单](.trae/skills/blender-pro-for-trae/scripts/human/provenance.json)。
+
+感谢以下项目的作者。引入的文献和代码保留各自的 MIT 许可。
 
 | 上游项目 | 本项目采用的内容 |
 | --- | --- |

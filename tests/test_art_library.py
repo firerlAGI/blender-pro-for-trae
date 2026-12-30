@@ -91,7 +91,7 @@ class ReadingLibrary(unittest.TestCase):
                         {'agents', '.env', '.venv', '.git', '__pycache__', 'mcp.json', 'node_modules'}), member)
                 for path in skill.rglob('*'):
                     if path.is_file() and not {'agents', '__pycache__'}.intersection(path.parts) and path.name!='.DS_Store':
-                        name=base+'skills/'+str(path.relative_to(skill.parent))
+                        name=base+'skills/'+path.relative_to(skill.parent).as_posix()
                         if not base and path.name=='canton-tower.json':
                             self.assertNotIn(name,z.namelist())
                         else:

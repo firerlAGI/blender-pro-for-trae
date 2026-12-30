@@ -55,6 +55,10 @@ python3 "$skill/scripts/director.py" "$skill/references/stories.example.json" --
 
 示例应选中 place，名次和为 5。未排名的候选加 `--out` 只输出候选和空评选表，填好后用 `--ballot` 继续。评选表不能修改候选或指定赢家。二版分镜须保留选稿记录，beats 对应 stop、gap、together。普通 Python 可运行 `python3 .trae/skills/blender-pro-for-trae/scripts/director.py .trae/skills/blender-pro-for-trae/references/director.example.json`。使用 `--previous 上一版.json` 校验改稿、`--review 审片.json` 汇总修改意见、`--out 新目录` 输出分镜与后期时间表。上方 Blender 测试还会实际渲染不同帧、核对已求值网格与场景隔离、另存后重载。用 `-- 绝对技能目录` 可复测 VSIX 中的版本。
 
+## 人物库测试
+
+安装 NumPy 后，运行 `python tests/test_human.py` 核对人物数据的来源清单、许可文件和形变参数。安装 Blender 5.3 后，运行 `python tests/human_smoke.py --blender blender --out work/maple --only maple` 验证 102 组脸型与体型参数，并渲染和重开一份 Maple 工程。移除 `--only maple` 可复测全套造型。每次请指定新的输出目录。
+
 ## 提交改动
 
 - 说明解决的问题、运行过的测试和未覆盖的平台。涉及视觉变化时附同机位对照图，标明样本数量、预算和失败情况。

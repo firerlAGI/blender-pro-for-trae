@@ -1,0 +1,219 @@
+{
+  "version": "0.16.0-rc.1",
+  "checked": "2026-12-30",
+  "notes": [
+    "Git blob SHA-1 values identify files, not commits. Matching rows refer to retained target vectors.",
+    "MediaPipe reference is used only for eight measured ratios. No third-party inference model or external code was added.",
+    "See references/human.md and NOTICE.md for transformations and credits.",
+    "2026-12-31: inherited data, licenses and target source list checked byte for byte against 0.15 RC1. New materials, hair, recipes and garment geometry are procedural."
+  ],
+  "files": [
+    {
+      "repo": "makehumancommunity/mpfb2",
+      "path": "src/mpfb/data/3dobjs/base.obj",
+      "url": "https://github.com/makehumancommunity/mpfb2/blob/master/src/mpfb/data/3dobjs/base.obj",
+      "git_blob_sha1": "d26635e9326e3cca30778fd7b9c00062b03cce09",
+      "license": "CC0-1.0",
+      "type": "base"
+    },
+    {
+      "repo": "google-ai-edge/mediapipe",
+      "path": "mediapipe/modules/face_geometry/data/canonical_face_model.obj",
+      "url": "https://github.com/google-ai-edge/mediapipe/blob/master/mediapipe/modules/face_geometry/data/canonical_face_model.obj",
+      "git_blob_sha1": "0e666d1c4e75949d1639c2bcf347a38da4834164",
+      "license": "Apache-2.0",
+      "type": "reference measurements only"
+    },
+    {
+      "repo": "google-ai-edge/mediapipe",
+      "path": "LICENSE",
+      "url": "https://github.com/google-ai-edge/mediapipe/blob/master/LICENSE",
+      "git_blob_sha1": "0e03e3911e0ac02c72ed527b34efe250f0fb9bef",
+      "license": "Apache-2.0",
+      "type": "license"
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/nose/nose-scale-vert-incr.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/nose/nose-scale-vert-incr.target",
+      "git_blob_sha1": "27e807475d76583e5dfade11c24d6dfd33d7ba1b",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 407,
+      "matched_rows": 407
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/nose/nose-scale-depth-incr.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/nose/nose-scale-depth-incr.target",
+      "git_blob_sha1": "3041ea16b94843a994fd43e40949ca4b6a928c96",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 377,
+      "matched_rows": 377
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/chin/chin-prominent-incr.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/chin/chin-prominent-incr.target",
+      "git_blob_sha1": "06038d8062647d7845c9b14599c969d180062211",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 108,
+      "matched_rows": 108
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/cheek/l-cheek-bones-incr.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/cheek/l-cheek-bones-incr.target",
+      "git_blob_sha1": "b239a7d2b2e186ac39628d30fa085e407e44894e",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 63,
+      "matched_rows": 63
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/mouth/mouth-scale-vert-incr.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/mouth/mouth-scale-vert-incr.target",
+      "git_blob_sha1": "7ed51d95760dc8ab290954e4f4f3a5f171a872a2",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 757,
+      "matched_rows": 757
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/chin/chin-height-incr.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/chin/chin-height-incr.target",
+      "git_blob_sha1": "16600f6a37c7bad1ba4c666d257e90091ad7286b",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 480,
+      "matched_rows": 480
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/macrodetails/asian-male-young.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/macrodetails/asian-male-young.target",
+      "git_blob_sha1": "8cd3ef3e9ddb06ee2d166f75f9ac10871251f938",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 4581,
+      "matched_rows": 4581
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/macrodetails/caucasian-female-young.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/macrodetails/caucasian-female-young.target",
+      "git_blob_sha1": "9d1f0cbeedc9a6a51abe33f1ebb5fa7c5a7edbf1",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 4581,
+      "matched_rows": 4581
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/eyebrows/eyebrows-trans-up.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/eyebrows/eyebrows-trans-up.target",
+      "git_blob_sha1": "0301a19e92fefc665c266ab03ba6fbfa0187ddd3",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 529,
+      "matched_rows": 529
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/nose/nose-point-up.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/nose/nose-point-up.target",
+      "git_blob_sha1": "eed95dc4473457c3b0c83bfb61563fd139d29a5a",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 77,
+      "matched_rows": 77
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/nose/nose-nostrils-width-incr.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/nose/nose-nostrils-width-incr.target",
+      "git_blob_sha1": "a2384cdeabc8742afcb83033d3f5dc9738fe0acd",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 280,
+      "matched_rows": 280
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/nose/nose-scale-horiz-incr.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/nose/nose-scale-horiz-incr.target",
+      "git_blob_sha1": "abc36f4e9813600c89414fd64edcab332332c753",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 494,
+      "matched_rows": 494
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/chin/chin-width-incr.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/chin/chin-width-incr.target",
+      "git_blob_sha1": "ce13cc1c443cf705c5ef50ac6360a73801315fd7",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 198,
+      "matched_rows": 198
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/mouth/mouth-scale-horiz-incr.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/mouth/mouth-scale-horiz-incr.target",
+      "git_blob_sha1": "d066e8ef5312242765c9ca3dd8cbbb04119da278",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 876,
+      "matched_rows": 876
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/macrodetails/asian-female-young.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/macrodetails/asian-female-young.target",
+      "git_blob_sha1": "f862c96add11c31ab1ca75c69e1c67ae5e0e3d5f",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 4581,
+      "matched_rows": 4581
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/macrodetails/caucasian-male-young.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/macrodetails/caucasian-male-young.target",
+      "git_blob_sha1": "c3b82f92c5ced85599199cd184b0faf3b3fc6881",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 4581,
+      "matched_rows": 4581
+    },
+    {
+      "repo": "makehumancommunity/makehuman",
+      "path": "makehuman/data/targets/cheek/r-cheek-bones-incr.target",
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/cheek/r-cheek-bones-incr.target",
+      "git_blob_sha1": "6bfa79028e0a5cae65deb782c733e75c65ae020a",
+      "license": "CC0-1.0",
+      "type": "morph",
+      "local_rows": 63,
+      "matched_rows": 63
+    },
+    {
+      "url": "https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.ASSETS.md",
+      "path": "LICENSE.ASSETS.md",
+      "repo": "makehumancommunity/makehuman",
+      "git_blob_sha1": "f3ede1fc3318f8d794e2cb51924186c62f02f71a",
+      "type": "license",
+      "license": "CC0-1.0"
+    }
+  ],
+  "derived_sha256": {
+    "figure.npz": "9f26bbd4c29701a16243fbcc0eddaace108db45d98afbf2b3e5c739c996f3c9d",
+    "hm08.npz": "7629147771fcea6b954bba32402c291951da3957760b2fdd3476281ce744ebe9",
+    "studio.json": "b986d0405554b793d8c856b4e40c4435f9abe543e0d47809e03d39903db17b00"
+  }
+}

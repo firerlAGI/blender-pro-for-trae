@@ -1,0 +1,36 @@
+{
+  "reference": [
+    0.3161654,
+    0.5524705,
+    0.5305178,
+    0.776634,
+    1.3555371,
+    0.1946845,
+    -0.0539208,
+    0.2208827
+  ],
+  "edit": {
+    "chin_width": -0.34,
+    "bridge": 0.32,
+    "tip_up": 0.32,
+    "lip_width": 0.19,
+    "chin_length": 0.09,
+    "chin_forward": 0.12
+  },
+  "sculpt": {
+    "lip_seal": 0.9,
+    "lid_open": 0.21,
+    "lid_crease": 0.35,
+    "cheek_pad": 0.51,
+    "jaw_line": 0.04,
+    "smile": 0.68,
+    "lip_volume": 0.13,
+    "temple": 0.16
+  },
+  "finish": "skin",
+  "style": "bun",
+  "gaze": [
+    0,
+    1
+  ]
+}
