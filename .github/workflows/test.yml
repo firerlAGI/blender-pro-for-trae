@@ -18,7 +18,7 @@ jobs:
           python-version: '3.12'
       - run: python3 -m pip install Pillow numpy
       - run: npm exec --yes --package=@vscode/vsce@4.1.1 -- python3 tools/package.py
-      - run: node --test tests/extension.test.js
+      - run: node --test tests/*.test.js
       - run: python3 -m unittest discover -s tests -p 'test_*.py'
       - name: Prepare tested RC1 installer
         if: github.event_name == 'push' && github.ref == 'refs/tags/v0.16.0-rc.1'

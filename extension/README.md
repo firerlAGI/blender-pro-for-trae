@@ -1,14 +1,31 @@
 # Blender Pro for TRAE
 
-## 0.16 RC1 · 人物库
+## 技能热更新
+
+0.16.1 是首个包含更新器的预发布版。旧版用户需手动安装一次。打开 TRAE CN 命令面板，搜索 **Blender Pro for TRAE**。
+
+| 命令 | 用法 |
+| --- | --- |
+| 检查更新 | 显示可用的插件和技能包，确认后下载。技能更新后新命令立即使用新版本。安装插件本体可能需要重载窗口。 |
+| 选择更新渠道 | 默认「稳定版」。选择「体验版」可一并接收预发布。切换渠道不会降级。 |
+| 管理项目热更新 | 每个项目单独开启。可立即同步，或恢复启用前的入口并停止同步。 |
+| 回退技能版本 | 离线切回上一份本地技能。只影响技能，不卸载插件本体。 |
+
+**项目同步**　已启用技能的可信本地项目，选择「备份并开启同步」。支持原版 0.12.1、0.16 RC1 和新版启用的技能。若项目已有自定义改动、未知版本或链接，扩展会停止切换并保留原件。可以继续用命令面板调用新工具，也可以在新项目启用。请勿删除自定义目录来强制同步。
+
+扩展将原入口和各版本文件存入 `.trae/blender-pro-versions/`，只切换 `.trae/skills/blender-pro-for-trae/SKILL.md`。开启同步的项目在本窗口更新、回退或下次打开时跟随切换。新建 Agent 对话使用新入口。若要分享已同步项目，请一并保留入口指向的目录。停用扩展前可选择「恢复原版并停止同步」。旧版本目录会保留，避免中断已有任务。
+
+**检查与安装**　默认每 24 小时向本仓库的 GitHub Releases 检查一次，不发送项目内容。用户设置中关闭 `blenderPro.checkForUpdates` 可仅手动检查。更新器根据 GitHub 附件元数据核对长度和 SHA-256，校验失败不切换。内置安装不可用时可手动安装下载好的 VSIX。升级插件本体前，建议先完成正在运行的任务。独立安装的 Blender Live 插件、MCP 配置和 CC0 素材包不随技能更新。
+
+## 人物库
 
 在新项目启用扩展后，在 TRAE CN 的 Agent 对话中输入 `/blender-pro-for-trae 做一个穿松绿连帽衫的成年人，用 Maple 模板`。已在 Windows 和 Blender 5.3.0 验证本地生成与重开。无需额外下载人物推理权重。查看[参数说明](https://github.com/firerlAGI/blender-pro-for-trae/blob/main/.trae/skills/blender-pro-for-trae/references/human.md)。
 
-[下载人物版 0.16 RC1 VSIX](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.16.0-rc.1/blender-pro-for-trae-0.16.0-rc.1.vsix) · [完整安装说明](https://github.com/firerlAGI/blender-pro-for-trae#在-trae-cn-中安装) · [第三方声明](https://github.com/firerlAGI/blender-pro-for-trae/blob/main/.trae/skills/blender-pro-for-trae/NOTICE.md) · [旧稳定版 0.12.1](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.12.1)
+[下载预发布版 0.16.1 VSIX](https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.16.1/blender-pro-for-trae-0.16.1.vsix) · [完整安装说明](https://github.com/firerlAGI/blender-pro-for-trae#在-trae-cn-中安装) · [第三方声明](https://github.com/firerlAGI/blender-pro-for-trae/blob/main/.trae/skills/blender-pro-for-trae/NOTICE.md) · [旧稳定版 0.12.1](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.12.1)
 
 在左侧「扩展 → ··· → 从 VSIX 安装」选择安装包。打开可信的本地项目，连接官方 Blender 插件。在命令面板运行 **Blender Pro for TRAE: 为当前项目启用美术增强**，然后在新对话里选择 Blender，试试 `/blender-pro-for-trae 做一个陶瓷杯，先看白模`。基础建模无需另配项目 MCP。
 
-升级时请先备份并移走旧项目的 `.trae/skills/blender-pro-for-trae/`，再运行启用命令。若同名目录仍在，扩展会保留原件并停止写入。也可以直接在新项目中启用新版。
+已有同名技能时，启用命令会保留原件。请参阅上方的项目同步说明。
 
 ## 0.12.1 一键成片
 
@@ -40,7 +57,7 @@ python3 F movie render --wait 30
 
 例如「只用一台收音机和一间空房拍一段 10 秒广告，让人感到陪伴。」从零创作默认先写三套故事，逐对检查更换关键动作后因果是否成立，重写雷同方案。当前模型按切题、因果、记忆点和可拍性排名，工具汇总后只拍入选故事。只写导演稿时在对话里完成评选。
 
-已有剧本或分镜可随指令附上。旧项目已有同名技能时，命令直接引用随扩展安装的指南和工具，保留项目里的自定义版本。
+已有剧本或分镜可随指令附上。旧项目已有同名技能时，命令直接引用当前生效的指南和工具，保留项目里的自定义版本。
 
 已有 `director.json` 时，右键选 **Blender Pro for TRAE: 用分镜文件预演**。选择关键剪点、整片分镜、关键镜连续预演或全片连续预演，将指令粘贴到已连接 Blender 的 TRAE 对话。第二稿起会要求提供上一版以核对锁定镜头。预演工具创建独立场景、相机标记与关键帧，在分镜文件旁新建输出目录。
 
@@ -103,7 +120,7 @@ python3 F movie render --wait 30
 
 独立研究扩展。原创代码与文档采用 GPL-3.0-or-later。完整条款见安装包的 LICENSE，第三方来源和MIT、CC0 与测量参考许可见随附技能的 NOTICE.md 和 licenses 文件夹。
 
-0.4.0 增加实物事实核查。在新项目中用 `/blender-pro-for-trae 做一个广州塔` 即可按技能指引核对真实结构。通过「Blender Pro for TRAE: 查阅美术方法」搜索「事实核查」可打开流程和广州塔核对表。其他实物由助手按可用来源查证，资料不足的项目保留为未核。扩展本身不会联网或自动修改场景。已写入旧技能的项目请用新建对照组试用新版。
+0.4.0 增加实物事实核查。在新项目中用 `/blender-pro-for-trae 做一个广州塔` 即可按技能指引核对真实结构。通过「Blender Pro for TRAE: 查阅美术方法」搜索「事实核查」可打开流程和广州塔核对表。其他实物由助手按可用来源查证，资料不足的项目保留为未核。此核查命令不会自动修改场景。已写入旧技能的项目请用新建对照组试用新版。
 
 0.3.0 新增「Blender Pro for TRAE: 查阅美术方法」。输入中文主题、分类或英文模块名，在编辑器里查阅资料。扩展内有一个可调用的技能和 165 篇专业主文。项目技能自动按任务选择中文流程，索引中的英文引文仅供参考。上游示例可能依赖其他宿主和 Blender 版本。独立原始资料包无需安装。
 

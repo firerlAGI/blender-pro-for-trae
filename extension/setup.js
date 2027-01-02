@@ -2,7 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const skill = 'blender-pro-for-trae';
-const source = path.join(__dirname, 'skills', skill);
+const bundled = path.join(__dirname, 'skills', skill);
 const prompt = fs.readFileSync(path.join(__dirname, 'prompt.txt'), 'utf8').trim();
 
 function ensureDir(p) {
@@ -10,7 +10,7 @@ function ensureDir(p) {
   if (!fs.lstatSync(p).isDirectory()) throw Error('请使用普通目录，不能写入链接或文件：' + p);
 }
 
-function enable(root) {
+function enable(root, source=bundled) {
   const folder = path.join(root, '.trae');
   const skills = path.join(folder, 'skills');
   const dest = path.join(skills, skill);
@@ -33,17 +33,17 @@ function enable(root) {
   return dest;
 }
 
-function pair(parent) {
+function pair(parent, source=bundled) {
   const root = fs.mkdtempSync(path.join(parent,'Blender-Pro-'));
   const dirs = ['A-Official','B-Pro'].map(name=>path.join(root,name));
   for(const dir of dirs) {
     fs.mkdirSync(dir);
     fs.writeFileSync(path.join(dir,'prompt.txt'),prompt+'\n',{flag:'wx'});
   }
-  enable(dirs[1]);
+  enable(dirs[1],source);
   return dirs;
 }
-module.exports = {pair, enable, prompt};
+module.exports = {pair, enable, prompt, ensureDir, bundled};
 if(require.main===module && process.argv[2]==='pair' && process.argv[3]){
   console.log(JSON.stringify(pair(path.resolve(process.argv[3]))));
 }

@@ -10,7 +10,7 @@
 python3 -m venv .venv
 .venv/bin/python -m pip install Pillow numpy
 npm exec --yes --package=@vscode/vsce@4.1.1 -- python3 tools/package.py
-node --test tests/extension.test.js
+node --test tests/*.test.js
 .venv/bin/python -m unittest discover -s tests -p 'test_*.py'
 ```
 
@@ -21,6 +21,14 @@ node --test tests/extension.test.js
 扩展源码位于 `extension/`。技能只维护 [.trae 中的源目录](.trae/skills/blender-pro-for-trae/)。打包时会复制技能、项目许可证和装配检查脚本。请保留[第三方声明](.trae/skills/blender-pro-for-trae/NOTICE.md)，更新上游资料时同步提交来源版本与校验清单。
 
 默认构建无需下载四个上游仓库。没有 `dist/blender-art-sources.zip` 时仅跳过原文归档校验，仍会核对文献版本、索引、许可和打包内容。要验证原文，请按[资料提取说明](research/art-library.md)在独立副本重新提取后再次运行测试。
+
+## 发布更新包
+
+完整构建同时生成 `blender-pro-for-trae-X.Y.Z.vsix` 和 `blender-pro-skills-api1-X.Y.Z.json.gz`。在本仓库以 `vX.Y.Z` 创建 GitHub Release 并上传两份附件及 SHA-256 清单。体验版勾选 Pre-release，保留现有 Latest。版本使用递增的三段数字，同一版本号的技能内容必须一致。
+
+只更新技能时，先完整构建并运行测试，再用 `BLENDER_PRO_SKILLS_VERSION=X.Y.Z python3 tools/package.py` 生成独立包，标签使用 `skills-vX.Y.Z`。将 X.Y.Z 替换为高于已发技能的版本号。仅上传技能包与校验清单，不将技能专用发布设为 Latest。后续完整发布使用更高的版本号。
+
+API 1 仅用于向后兼容的技能目录。保持现有文件、命令行接口、技能入口和资料索引兼容。变更扩展代码、MCP 服务或需要新宿主接口时，单独发 VSIX，勿把不兼容的脚本发到旧接口。客户端只接受当前仓库最近 100 个发布里符合命名约定且带 SHA-256 摘要的附件。
 
 ## Blender 验证
 

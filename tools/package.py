@@ -1,5 +1,5 @@
 """Build the IDE extension and an independent Agent-format archive from one skill."""
-import json, shutil, tempfile, subprocess, zipfile, sys
+import base64, gzip, json, os, re, shutil, tempfile, subprocess, zipfile, sys
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
@@ -21,6 +21,17 @@ with tempfile.TemporaryDirectory() as tmp:
     shutil.copytree(skill, bundled, ignore=ignore)
     # Project activation copies just the skill, so it needs its own license.
     shutil.copyfile(root/'LICENSE', bundled/'LICENSE')
+    # The hot-update payload carries regular files only, with no archive link semantics.
+    release = os.environ.get('BLENDER_PRO_SKILLS_VERSION', version)
+    if not re.fullmatch(r'(0|[1-9][0-9]{0,7})(\.(0|[1-9][0-9]{0,7})){2}', release):
+        raise ValueError('Expected X.Y.Z for the skill version')
+    payload = dict(name=pkg['name'], api=1, version=release, files=[
+        [f.relative_to(bundled).as_posix(), base64.b64encode(f.read_bytes()).decode('ascii')]
+        for f in sorted(bundled.rglob('*')) if f.is_file()])
+    compressed = gzip.compress(json.dumps(payload, separators=(',', ':')).encode(), mtime=0)
+    (out/f'blender-pro-skills-api1-{release}.json.gz').write_bytes(compressed)
+    if 'BLENDER_PRO_SKILLS_VERSION' in os.environ:
+        sys.exit(0)
     subprocess.run([vsce, 'package', '--no-dependencies', '--allow-missing-repository',
                     '-o',str(out/(base+'.vsix'))],check=True,cwd=build)
     shutil.copyfile(skill/'scripts/blender_pro_live.py',out/'blender_pro_live.py')

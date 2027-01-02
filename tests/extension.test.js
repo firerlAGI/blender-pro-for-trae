@@ -68,8 +68,9 @@ test('library command opens the selected bundled page without a workspace', asyn
   const handlers = new Map();
   let opened;
   const editor = {
-    Uri:{joinPath:path.join},
+    Uri:{joinPath:path.join,file:x=>x},
     commands:{registerCommand:(id,fn)=>handlers.set(id,fn)},
+    workspace:{isTrusted:false},
     window:{
       showQuickPick:items=>items.find(i=>i.detail==='A/prop-artist'),
       showTextDocument:uri=>{opened=fs.readFileSync(uri,'utf8');},
@@ -82,11 +83,18 @@ test('library command opens the selected bundled page without a workspace', asyn
     fs.readFileSync(path.join(source,'extension.js'),'utf8')+'\n})');
   run(id=>id==='vscode'?editor:local(id),mod);
   const memory=new Map();
-  mod.activate({extensionUri:source,subscriptions:[],globalState:{
+  const storage=path.join(parent,'storage');
+  const subscriptions=[];
+  t.after(()=>subscriptions.forEach(s=>s?.dispose?.()));
+  mod.activate({extensionUri:source,subscriptions,globalStorageUri:{fsPath:storage},
+    extension:{packageJSON:require(path.join(source,'package.json'))},globalState:{
     get:k=>memory.get(k),update:(k,v)=>memory.set(k,v)
   }});
   await handlers.get('blenderPro.library')();
   assert.match(opened,/日用道具/);
+  const versions=path.join(storage,'skills-api1');
+  const snapshot=path.join(versions,fs.readdirSync(versions)[0]);
+  assert.ok(fs.existsSync(path.join(snapshot,'SKILL.md')));
   editor.window.showQuickPick = items=>items.find(i=>i.label==='实物事实核查');
   await handlers.get('blenderPro.library')();
   assert.match(opened,/check_facts.py/);
@@ -126,7 +134,7 @@ test('library command opens the selected bundled page without a workspace', asyn
     if (mode==='film'){
       const check=clipboard;
       for(const name of ['references/film-run.md','scripts/film.py']){
-        assert.ok(clipboard.includes(JSON.stringify(path.join(source,'skills','blender-pro-for-trae',name))));
+        assert.ok(clipboard.includes(JSON.stringify(path.join(snapshot,name))));
       }
       assert.match(clipboard,/三套.*评选.*逐镜.*render.*status/);
       assert.doesNotMatch(clipboard,/调用.*director[.]py|stories[.]blank|check_options/);
@@ -135,7 +143,7 @@ test('library command opens the selected bundled page without a workspace', asyn
       assert.equal(clipboard,check);
       continue;
     }
-    assert.ok(clipboard.includes(JSON.stringify(path.join(source,'skills','blender-pro-for-trae','scripts','director.py'))));
+    assert.ok(clipboard.includes(JSON.stringify(path.join(snapshot,'scripts','director.py'))));
     assert.match(clipboard,/film-direction\.md/);
     if(mode==='review'){
       assert.match(clipboard,/锁定镜头/);
@@ -222,7 +230,7 @@ test('library command opens the selected bundled page without a workspace', asyn
   assert.equal(clipboard,'previous');
   editor.window.showQuickPick = items=>items.find(i=>i.id==='MODEL'||i.id==='SCENE');
   await handlers.get('blenderPro.live')();
-  assert.ok(clipboard.includes(JSON.stringify(path.join(source,'skills','blender-pro-for-trae','scripts','blender_pro_live.py'))));
+  assert.ok(clipboard.includes(JSON.stringify(path.join(snapshot,'scripts','blender_pro_live.py'))));
   assert.ok(clipboard.includes('["control"]("MODEL", "SCENE")'));
   editor.window.showQuickPick = items=>items.find(i=>i.id==='STOP');
   await handlers.get('blenderPro.live')();
@@ -235,7 +243,7 @@ test('library command opens the selected bundled page without a workspace', asyn
   editor.window.showQuickPick=items=>items.find(i=>i.detail?.includes('椅子'));
   await handlers.get('blenderPro.assets')();
   assert.ok(clipboard.includes('["insert"]('+JSON.stringify(index)+', "furniture-kit/chair")'));
-  assert.ok(clipboard.includes(JSON.stringify(path.join(source,'skills','blender-pro-for-trae','scripts','assets.py'))));
+  assert.ok(clipboard.includes(JSON.stringify(path.join(snapshot,'scripts','assets.py'))));
   editor.window.showOpenDialog=async()=>assert.fail('should reuse trusted local index');
   editor.window.showQuickPick=items=>items.find(i=>i.id==='pbr/Wood049');
   await handlers.get('blenderPro.assets')();

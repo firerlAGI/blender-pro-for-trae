@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.16.0-rc.1/blender-pro-for-trae-0.16.0-rc.1.vsix"><img src="docs/images/download-rc.svg" alt="下载人物版 0.16 RC1（VSIX）"></a>
+  <a href="https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.16.1/blender-pro-for-trae-0.16.1.vsix"><img src="docs/images/download-rc.svg" alt="下载预发布版 0.16.1（VSIX）"></a>
   <a href="https://github.com/firerlAGI/blender-pro-for-trae/releases/download/v0.12.1/blender-pro-for-trae-0.12.1.vsix"><img src="docs/images/download-stable.svg" alt="下载稳定版 0.12.1（VSIX）"></a>
 </p>
 
@@ -20,27 +20,33 @@
 
 ## 在 TRAE CN 中安装
 
-Blender Pro for TRAE 是独立开发的 **TRAE CN 桌面端 IDE 扩展**。创建可编辑人物选 [0.16 RC1 候选版](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.16.0-rc.1)。建模、预演和一键成片可选 [0.12.1 稳定版](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.12.1)，该版不含人物库。两个发布页都提供 SHA-256 校验值。
+Blender Pro for TRAE 是独立开发的 **TRAE CN 桌面端 IDE 扩展**。需要人物库和热更新选 [0.16.1 预发布版](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.16.1)。建模、预演和一键成片可选 [0.12.1 稳定版](https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.12.1)，该版不含人物库和更新器。两个发布页都提供 SHA-256 校验值。
 
 1. **安装扩展**　下载 VSIX，在 TRAE CN 选择「扩展 → ··· → 从 VSIX 安装」，选中文件并重新加载窗口。
 2. **启用技能**　打开一个可信的本地项目，在命令面板运行 **Blender Pro for TRAE: 为当前项目启用美术增强**。
 3. **开始创作**　新建 Agent 对话，发送下方任一示例。操作当前场景或单独预演时，先连接 TRAE 官方 Blender 插件。
 
 <details>
-<summary>让 TRAE 帮你安装人物版，或升级已有项目</summary>
+<summary>让 TRAE 帮你安装 0.16.1，或下载源码</summary>
 
-把这句话发给 TRAE 即可。扩展管理器显示版本号 0.16.0，描述中标明 RC1。
+把下面的指令发给 TRAE 即可。
 
 ```text
-请从以下发布页安装人物版 VSIX，在当前项目中启用它，保留已有自定义技能。
-https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.16.0-rc.1
+请从以下发布页安装 0.16.1 VSIX，在当前项目中启用它，保留已有自定义技能。
+https://github.com/firerlAGI/blender-pro-for-trae/releases/tag/v0.16.1
 ```
 
-扩展会保留已有的同名技能。升级旧项目时，先备份并移走 `.trae/skills/blender-pro-for-trae`，再运行启用命令。停用扩展后，写入项目的技能仍然保留。
-
-也可以[下载候选版源码](https://github.com/firerlAGI/blender-pro-for-trae/archive/refs/tags/v0.16.0-rc.1.zip)，解压后在 TRAE CN 打开含 `.trae` 的仓库根目录。[更多安装与升级说明](extension/README.md)
+也可以[下载预发布版源码](https://github.com/firerlAGI/blender-pro-for-trae/archive/refs/tags/v0.16.1.zip)，解压后在 TRAE CN 打开含 `.trae` 的仓库根目录。[更多安装与升级说明](extension/README.md)
 
 </details>
+
+### 技能热更新
+
+旧版用户先手动安装一次 **0.16.1**。以后在命令面板选择 **Blender Pro for TRAE: 检查更新**，可单独更新技能和 Python 脚本。新命令立即生效，已有任务继续使用原文件。插件本体升级可能需要重新加载窗口。
+
+- **选择更新渠道**　默认每天检查稳定版。想收到预发布提示，改选「体验版」。下载前会询问。
+- **管理项目热更新**　已有项目无需重复启用技能。选择「备份并开启同步」，再新建对话使用斜杠技能。检测到自定义改动时会暂停同步。
+- **回退技能版本**　切回上一份本地技能。也可以在项目管理中单独恢复原入口。[更新与备份说明](extension/README.md#技能热更新)
 
 ## 人物造型
 

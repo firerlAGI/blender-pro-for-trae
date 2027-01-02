@@ -1,22 +1,35 @@
 {
   "name":"blender-pro-for-trae",
   "displayName":"Blender Pro for TRAE",
-  "description":"候选版 RC1，二十种人物预设、独立脸型、服装裁剪、肤质与轻量视口。影视编导支持一键成片、三案选稿、逐镜分镜、断点续渲、视频验收与审片改稿。配合官方 Blender 插件进行角色验收、单张照片建模、纹理还原、浮雕建模、离线 CC0 素材检索、视口光追、实物核查和多视图评审。",
+  "description":"预发布版，支持技能热更新、项目同步、版本回退。二十种人物预设、独立脸型、服装裁剪、肤质与轻量视口。影视编导支持一键成片、三案选稿、逐镜分镜、断点续渲、视频验收与审片改稿。配合官方 Blender 插件进行角色验收、单张照片建模、纹理还原、浮雕建模、离线 CC0 素材检索、视口光追、实物核查和多视图评审。",
   "license":"GPL-3.0-or-later",
   "publisher":"firerlagi",
-  "version":"0.16.0",
+  "version":"0.16.1",
   "engines":{"vscode":"^1.96.0"},
   "main":"./extension.js",
-  "files":["LICENSE","README.md","extension.js","projectMcp.js","setup.js","prompt.txt",
+  "activationEvents":["onStartupFinished"],
+  "files":["updates.js","projectUpdates.js","releases.js","snapshots.js","LICENSE","README.md","extension.js","projectMcp.js","setup.js","prompt.txt",
            "mcp/*.py","mcp/pyproject.toml","mcp/uv.lock","skills/blender-pro-for-trae/**"],
   "categories":["Other"],
   "repository":{"type":"git","url":"https://github.com/firerlAGI/blender-pro-for-trae.git"},
   "capabilities":{"untrustedWorkspaces":{"supported":false}},
-  "contributes":{"menus":{"explorer/context":[
+  "contributes":{
+    "configuration":{"title":"Blender Pro for TRAE","properties":{
+      "blenderPro.checkForUpdates":{"type":"boolean","scope":"application","default":true,
+        "description":"每天检查一次 GitHub Releases。确认后才下载并安装。"},
+      "blenderPro.updateChannel":{"type":"string","scope":"application","default":"stable",
+        "enum":["stable","preview"],"enumDescriptions":["仅稳定版","含预发布的体验版"],
+        "description":"选择更新渠道。不会自动降级或切换已安装版本。"}
+    }},
+    "menus":{"explorer/context":[
     {"command":"blenderPro.film","when":"resourceScheme == file && resourceExtname =~ /\\.blend$/i","group":"navigation@48"},
     {"command":"blenderPro.previs","when":"resourceScheme == file && resourceFilename == director.json","group":"navigation@49"},
     {"command":"blenderPro.photo","when":"resourceScheme == file && resourceExtname =~ /\\.(png|jpe?g|webp)$/i","group":"navigation@50"}
   ]},"commands":[
+    {"command":"blenderPro.checkUpdates","title":"Blender Pro for TRAE: 检查更新"},
+    {"command":"blenderPro.channel","title":"Blender Pro for TRAE: 选择更新渠道"},
+    {"command":"blenderPro.syncProject","title":"Blender Pro for TRAE: 管理项目热更新"},
+    {"command":"blenderPro.rollback","title":"Blender Pro for TRAE: 回退技能版本"},
     {"command":"blenderPro.film","title":"Blender Pro for TRAE: 一键成片"},
     {"command":"blenderPro.director","title":"Blender Pro for TRAE: 影视编导"},
     {"command":"blenderPro.previs","title":"Blender Pro for TRAE: 用分镜文件预演"},
